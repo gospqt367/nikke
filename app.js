@@ -1,6 +1,6 @@
 const OV_KEY = "nikke_gospqt_overrides_v2";
-const L2D_URL = "https://raw.githubusercontent.com/Nikke-db/Nikke-db.github.io/main/l2d.json";
-const ICON_BASE = "https://nikke-db.github.io/images/sprite/si_";
+const L2D_URL = "https://raw.githubusercontent.com/Nikke-db/Nikke-db.github.io/main/src/utils/json/l2d.json";
+const ICON_BASE = "https://nikke-db-legacy.pages.dev/images/sprite/si_";
 const NAME_ALIASES = {
   "anis (sr)": "anis",
   "n102 (sr)": "n102",
