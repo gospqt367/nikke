@@ -17,7 +17,7 @@
     </div>
     <div class="actions">
       <button class="btn primary" onclick="openAddModal()">+ Add Nikke</button>
-      <button class="btn subtle" onclick="resetLocalEdits()">Reset Local Edits</button>
+      <button class="btn subtle" id="resetBtn" onclick="resetLocalEdits()">Reset Local Edits</button>
     </div>
   </div>
 </header>
@@ -28,7 +28,7 @@
     <button class="tab" onclick="switchTab('gear', this)">🛡️ Gear Priority</button>
     <button class="tab" onclick="switchTab('wishlist', this)">⭐ Wishlist (20)</button>
     <button class="tab" onclick="switchTab('roster', this)">📋 Roster (<span id="rosterCount">0</span>)</button>
-    <button class="tab" onclick="switchTab('overview', this)">📊 Overview</button>
+    <button class="tab" onclick="switchTab('priorities', this)">🎯 Priorities</button>
   </div>
 </div>
 
@@ -99,12 +99,9 @@
     <div class="roster-grid" id="rosterContainer"></div>
   </section>
 
-  <!-- TAB 5: OVERVIEW (FROM profile.json) -->
-  <section id="tab-overview" class="section">
-    <div class="info-banner">
-      📊 <b>Commander Context (<code>data/profile.json</code>):</b> Tracks Progression, Cubes, Bag Dolls, Currencies, and Preferences so every new AI conversation immediately knows your full account state.
-    </div>
-    <div id="overviewContainer" class="overview-grid"></div>
+  <!-- TAB 5: PRIORITIES (data/priorities.json + roster) -->
+  <section id="tab-priorities" class="section">
+    <div id="prioritiesContainer"></div>
   </section>
 </main>
 

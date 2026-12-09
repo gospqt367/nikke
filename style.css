@@ -245,16 +245,26 @@ button { cursor: pointer; }
 }
 .search-input:focus { outline: none; border-color: var(--accent); }
 
-/* Overview */
-.overview-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
-.ov-card {
-  background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 15px;
+/* Priorities */
+.pri-list { display: grid; gap: 10px; }
+.pri-row {
+  background: var(--bg-elev); border: 1px solid var(--border); border-radius: 10px;
+  padding: 11px 13px; display: grid; grid-template-columns: 42px 1.1fr 1.5fr 1.4fr; gap: 12px; align-items: center;
 }
-.ov-card h3 { font-size: 14px; font-weight: 800; color: var(--accent); margin-bottom: 10px; }
-.ov-item { font-size: 12px; margin-bottom: 7px; color: var(--text); }
-.ov-label { color: var(--muted); font-weight: 700; margin-right: 4px; }
-.ov-list { list-style: none; display: grid; gap: 6px; font-size: 12px; }
-.ov-list li { background: var(--bg-elev); padding: 7px 10px; border-radius: 8px; border: 1px solid var(--border); }
+@media (max-width: 900px) { .pri-row { grid-template-columns: 1fr; gap: 9px; } }
+.pri-click { cursor: pointer; }
+.pri-name { font-weight: 800; font-size: 14px; }
+.pri-sub { font-size: 11px; color: var(--muted); }
+.pri-mid { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.pri-arrow { color: var(--muted); }
+.pri-why { font-size: 11px; color: var(--muted); }
+.pri-steps { display: flex; flex-wrap: wrap; gap: 6px; }
+.pri-step { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 7px; border: 1px solid var(--border); color: var(--muted); }
+.pri-step.done { color: #86efac; border-color: rgba(34,197,94,.5); background: rgba(34,197,94,.1); }
+.pri-tag { font-size: 11px; font-weight: 800; padding: 2px 8px; border-radius: 6px; background: rgba(56,189,248,.12); color: var(--accent); border: 1px solid rgba(56,189,248,.3); }
+.pri-tag.ok { color: #86efac; background: rgba(34,197,94,.12); border-color: rgba(34,197,94,.45); }
+.pri-tag.warn { color: #fca5a5; background: rgba(239,68,68,.1); border-color: rgba(239,68,68,.4); }
+.pri-empty { font-size: 12px; color: var(--muted); padding: 6px 2px; }
 
 /* Modal */
 .modal-bg {
