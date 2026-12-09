@@ -1,5 +1,5 @@
 const OV_KEY = "nikke_gospqt_overrides_v2";
-const L2D_URL = "https://raw.githubusercontent.com/Nikke-db/Nikke-db.github.io/main/src/utils/json/l2d.json";
+const L2D_URL = "https://raw.githubusercontent.com/Nikke-db/Nikke-db.github.io/main/src/utils/json/l2d.ts";
 const ICON_BASE = "https://nikke-db-legacy.pages.dev/images/sprite/si_";
 const NAME_ALIASES = {
   "anis (sr)": "anis",
@@ -77,12 +77,17 @@ async function initApp() {
     try {
       const l2dRes = await fetch(L2D_URL);
       if (l2dRes.ok) {
-        const list = await l2dRes.json();
-        list.forEach(item => {
-          if (item.name && item.id) {
-            nikkeIdMap[item.name.toLowerCase().trim()] = item.id;
+        const text = await l2dRes.text();
+        const blockRe = /\{[^{}]*\}/g;
+        let m;
+        while ((m = blockRe.exec(text)) !== null) {
+          const block = m[0];
+          const idMatch = block.match(/["']?id["']?\s*:\s*['"]([^'"]+)['"]/);
+          const nameMatch = block.match(/["']?name["']?\s*:\s*['"]([^'"]+)['"]/);
+          if (idMatch && nameMatch) {
+            nikkeIdMap[nameMatch[1].toLowerCase().trim()] = idMatch[1].trim();
           }
-        });
+        }
       }
     } catch (e) {}
 
@@ -127,7 +132,8 @@ function getIconUrl(name) {
   const key = name.toLowerCase().trim();
   const id = nikkeIdMap[key] || nikkeIdMap[NAME_ALIASES[key]];
   if (!id) return "";
-  return `${ICON_BASE}${id}_00_s.png`;
+  const fullId = String(id).startsWith("c") ? id : `c${id}`;
+    return `${ICON_BASE}${fullId}_00_s.png`;
 }
 
 function getInitials(name) {
