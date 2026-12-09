@@ -8,8 +8,8 @@ const NAME_ALIASES = {
   "asuka": "asuka shikinami langley"
 };
 
-// Set to true if you later download PNGs into ./icons/ (e.g. ./icons/Liter.png)
-const USE_LOCAL_ICONS = false;
+// Icons are downloaded into ./icons/ by .github/workflows/fetch-icons.yml (same origin, never blocked)
+const USE_LOCAL_ICONS = true;
 
 let repoData = null;
 let state = null;
@@ -74,7 +74,7 @@ async function initApp() {
     }
 
     // Load Nikke-db ID index for icons (fail-safe so app still loads if offline)
-    try {
+    if (!USE_LOCAL_ICONS) try {
       const l2dRes = await fetch(L2D_URL);
       if (l2dRes.ok) {
         const text = await l2dRes.text();
