@@ -1,0 +1,45 @@
+{
+  "commander": "GOSPQT",
+  "lastUpdated": "2026-12-09",
+  "progression": {
+    "normalCampaign": "Chapter 16-28+ (EX Interception unlocked; pushing toward 22-36 Anomaly)",
+    "hardCampaign": "Chapter 3-4+",
+    "wall160": "Cleared (5/5 MLB: Liter, Centi, Maxwell, Rei, Yan)",
+    "synchroLevel": 162,
+    "lostSector": "Sector 9 cleared",
+    "liberation": "Guilty (~2,000+ / 3,600)"
+  },
+  "resources": {
+    "gems": "~9,000 (saving for Quiry check Dec 10 & New Year Jan 1)",
+    "goldMileage": "200+ (locked for Jan 1 New Year Pilgrim / Over-Spec)",
+    "silverMileage": "Low (used on Centi 3★; next save for 2★ Treasure dupes)",
+    "unionChips": "~23,000 (spend ONLY on Resilience -> Bastion Cube Batteries)",
+    "bonusRecruit": "Redeemed Naga (next priority if reaching 100 again: Helm)"
+  },
+  "cubes": [
+    { "name": "Bastion", "slots": 2, "assigned": ["Modernia", "Crown"], "priority": "Union Shop Lv.7+" },
+    { "name": "Resilience", "slots": 2, "assigned": ["Asuka", "Privaty (or Helm)"], "priority": "#1 Union Shop Lv.7 -> Lv.15" },
+    { "name": "Assault", "slots": 2, "assigned": ["Liter", "Drake (or Maid Privaty)"], "priority": "Secondary" },
+    { "name": "Onslaught", "slots": 2, "assigned": ["Milk: Blooming Bunny", "Sin: Swift Bunny"], "priority": "Secondary" },
+    { "name": "Adjutant", "slots": 1, "assigned": ["Laplace: Ultimate Hero"], "priority": "Secondary" }
+  ],
+  "dollsAndTreasures": {
+    "equipped": [
+      "Helm (0★): Purple SR Sniper Doll equipped (waiting for 2★ + Bond 30 for SSS Treasure)",
+      "Crown (0★): Blue R MG Doll equipped (push to Lv.15 with Blue Kits)"
+    ],
+    "bagSpares": [
+      "1x Purple SR Shotgun Doll (Battling Commander) — HOLD for Drake (2★) once a Blue R Shotgun Doll drops"
+    ],
+    "treasureTargets": [
+      "Privaty (2★): Ready for Bond 30 + AR Blue->Purple Doll 15",
+      "Drake (2★): Ready for Bond 30 + SG Blue->Purple Doll 15",
+      "Helm (0★): Needs 2 more dupes + Bond 30 + SR Doll Lv.15"
+    ]
+  },
+  "preferences": {
+    "playstyle": "Auto-friendly first (manual only for hard boss QTEs / Train)",
+    "priority": "PvE (Campaign 22-36 & EX Interception) first, while maintaining solid Rookie & Special Arena teams",
+    "waifus": ["Nayuta", "Guilty"]
+  }
+}

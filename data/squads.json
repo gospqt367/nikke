@@ -1,0 +1,75 @@
+[
+  {
+    "id": "campaign", "cat": "pve", "title": "Campaign / Sim Room / Lost Sector", "badge": "Main PvE (Auto)", "activeIdx": 0,
+    "variants": [
+      { "label": "Sustain & Boss (Naga)", "members": ["Liter", "Crown", "Modernia", "Asuka", "Naga"], "note": "Default daily setup: Naga sits off-burst at P5, healing constantly to proc Crown's S2 ATK buff + boosting Core DMG." },
+      { "label": "Wave Clear & Stun (Privaty)", "members": ["Liter", "Crown", "Modernia", "Asuka", "Privaty"], "note": "Swap in Privaty on easier stages with dense mob waves for full-screen AoE stun & faster reload." }
+    ]
+  },
+  {
+    "id": "interception", "cat": "pve", "title": "Special Interception (EX)", "badge": "T9M Gear Farm", "activeIdx": 0,
+    "variants": [
+      { "label": "4/5 Bosses (Naga)", "members": ["Liter", "Crown", "Modernia", "Asuka", "Naga"], "note": "Use for Blacksmith, Chatterbox, Modernia & Alteisen. On Modernia, wait for her close-up face before hitting Skip!" },
+      { "label": "Emergency Heal (Helm)", "members": ["Liter", "Crown", "Modernia", "Asuka", "Helm"], "note": "Swap Helm in if Train or Chatterbox chunks your HP and you need a full team Burst heal." },
+      { "label": "Speed Clear (Laplace: UH)", "members": ["Liter", "Crown", "Modernia", "Asuka", "Laplace: Ultimate Hero"], "note": "Once you out-gear the boss and don't need healing, swap in Laplace: UH for faster clears." },
+      { "label": "Gravedigger (Shotgun)", "members": ["Liter", "Crown", "Modernia", "Privaty: Unkind Maid", "Drake"], "note": "Double Shotguns + MG widen pellet spread so Auto breaks Gravedigger's shaking red circles reliably." }
+    ]
+  },
+  {
+    "id": "arena1", "cat": "pvp", "title": "Rookie Arena (1 Team)", "badge": "PvP 1-Team", "activeIdx": 0,
+    "variants": [
+      { "label": "Fast Burst Stun + Indomitable", "members": ["Moran", "Blanc", "Privaty", "Centi", "Jackal"], "note": "Strict P1->P5 order: Moran tanks P1, Jackal+Centi hit ~2RL burst speed, Blanc protects, Privaty stuns for 3s." }
+    ]
+  },
+  {
+    "id": "arena3_1", "cat": "pvp", "title": "Special Arena — Team 1", "badge": "PvP Anchor", "activeIdx": 0,
+    "variants": [
+      { "label": "Guaranteed Win #1", "members": ["Moran", "Blanc", "Privaty", "Centi", "Jackal"], "note": "Strongest comp. If a tanky match goes to Burst II, Jackal (20s) + Centi (20s) seamlessly take over." }
+    ]
+  },
+  {
+    "id": "arena3_2", "cat": "pvp", "title": "Special Arena — Team 2", "badge": "PvP Fast Gen", "activeIdx": 0,
+    "variants": [
+      { "label": "Max Burst Speed (Anis SR)", "members": ["Noise", "Trina", "Anis (SR)", "Laplace", "Drake"], "note": "4 RL + 1 SG for blazing burst speed, while Noise + Trina keep the frontline healed." },
+      { "label": "High CP Mode (Rumani)", "members": ["Noise", "Trina", "Laplace", "Drake", "Rumani"], "note": "Use Rumani over SR Anis against equal-CP opponents to avoid CP stat penalties while keeping fast RL burst gen." }
+    ]
+  },
+  {
+    "id": "arena3_3", "cat": "pvp", "title": "Special Arena — Team 3", "badge": "PvP High CP", "activeIdx": 0,
+    "variants": [
+      { "label": "PvE Gear Flex", "members": ["Liter", "Crown", "Modernia", "Asuka", "Laplace: Ultimate Hero"], "note": "Leverages your highest-invested PvE gear/CP + Laplace: UH's Rocket Launcher for better burst gen." }
+    ]
+  },
+  {
+    "id": "tower_missilis", "cat": "tower", "title": "Missilis Tribe Tower", "badge": "Missilis", "activeIdx": 0,
+    "variants": [
+      { "label": "Standard 20s (Naga)", "members": ["Liter", "Naga", "Sin: Swift Bunny", "Laplace: Ultimate Hero", "Maxwell"], "note": "Very strong rotation: Sin Bunny clears waves, Laplace UH melts elites/bosses, Maxwell buffs off-burst at P5." },
+      { "label": "Need Shields (Centi)", "members": ["Liter", "Centi", "Sin: Swift Bunny", "Laplace: Ultimate Hero", "Maxwell"], "note": "Swap in Centi when mobs burst too hard at the very start of the stage." }
+    ]
+  },
+  {
+    "id": "tower_tetra", "cat": "tower", "title": "Tetra Tribe Tower", "badge": "Tetra", "activeIdx": 0,
+    "variants": [
+      { "label": "Max DPS (Sugar P5)", "members": ["Volume", "Bready: Santa Stollen", "Milk: Blooming Bunny", "Alice", "Sugar"], "note": "Use when stages clear cleanly within 1–2 Burst rotations." },
+      { "label": "Safe 20s B2 (Rupee P5)", "members": ["Volume", "Bready: Santa Stollen", "Milk: Blooming Bunny", "Alice", "Rupee"], "note": "Include Rupee if the fight drags on and needs consistent 20s Burst II rotations." }
+    ]
+  },
+  {
+    "id": "tower_elysion", "cat": "tower", "title": "Elysion Tribe Tower", "badge": "Elysion", "activeIdx": 0,
+    "variants": [
+      { "label": "Offense (Brid: Silent Track)", "members": ["Emma", "Brid: Silent Track", "Privaty", "Helm", "Privaty: Unkind Maid"], "note": "Best offensive setup. Swap P5 for SR Neon if Emma's 40s Burst I stalls a DPS-check stage." },
+      { "label": "Tanky (Diesel)", "members": ["Emma", "Diesel", "Privaty", "Helm", "Guillotine"], "note": "Use on heavy-hitting stages or long-range targets." }
+    ]
+  },
+  {
+    "id": "tower_pilgrim", "cat": "tower", "title": "Pilgrim Tribe Tower", "badge": "Pilgrim", "activeIdx": 0,
+    "variants": [
+      { "label": "4 Pilgrims Owned", "members": ["Dorothy", "Crown", "Modernia", "Isabel", "Anis: Star (Target)"], "note": "Waiting on your 5th Pilgrim/Over-Spec from Wishlist or Jan 1 New Year banner." }
+    ]
+  },
+  { "id": "raid1", "cat": "raid", "title": "Solo Raid — Team 1 (Main / Fire)", "badge": "Raid #1", "activeIdx": 0, "variants": [{ "label": "Default", "members": ["Liter", "Crown", "Modernia", "Asuka", "Naga"], "note": "Strongest team — equip your #1 gear set during Raid runs." }] },
+  { "id": "raid2", "cat": "raid", "title": "Solo Raid — Team 2 (Iron / Pierce)", "badge": "Raid #2", "activeIdx": 0, "variants": [{ "label": "Default", "members": ["Pepper", "Centi", "Laplace: Ultimate Hero", "Milk: Blooming Bunny", "Maxwell"], "note": "Pepper (20s healer) + Centi shields sustain 3 strong Pierce carries." }] },
+  { "id": "raid3", "cat": "raid", "title": "Solo Raid — Team 3 (Water / Core)", "badge": "Raid #3", "activeIdx": 0, "variants": [{ "label": "Default", "members": ["Dorothy", "Diesel", "Sin: Swift Bunny", "Helm", "Privaty"], "note": "Dorothy + Privaty Last Bullet synergy + Sin Bunny & Helm." }] },
+  { "id": "raid4", "cat": "raid", "title": "Solo Raid — Team 4 (Shotgun / Electric)", "badge": "Raid #4", "activeIdx": 0, "variants": [{ "label": "Default", "members": ["Volume", "Trina", "Privaty: Unkind Maid", "Drake", "Sugar"], "note": "Trina heals and buffs Electric/Shotgun squad." }] },
+  { "id": "raid5", "cat": "raid", "title": "Solo Raid — Team 5 (Wind / Cleanup)", "badge": "Raid #5", "activeIdx": 0, "variants": [{ "label": "Default", "members": ["N102 (SR)", "Brid: Silent Track", "Alice", "Bready: Santa Stollen", "Guillotine"], "note": "Wind buffer duo + Alice/Guillotine to finish off leftover boss HP." }] }
+]

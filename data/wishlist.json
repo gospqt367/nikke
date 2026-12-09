@@ -1,0 +1,30 @@
+{
+  "Pilgrim / Over-Spec": [
+    { "name": "Anis: Star", "note": "#1 Burst I overall" },
+    { "name": "Rapi: Red Hood", "note": "SSS Burst III / I" },
+    { "name": "Marian: Queen", "note": "SSS 4th Anni carry" },
+    { "name": "Scarlet: Goddeath", "note": "SSS 4th Anni carry" },
+    { "name": "Nayuta", "note": "Waifu pick (or Snow White: HA)" }
+  ],
+  "Elysion": [
+    { "name": "Helm", "note": "Get 2★ for SSS Treasure" },
+    { "name": "D: Killer Wife", "note": "20s CDR B1 for Elysion Tower" },
+    { "name": "Mast: Romantic Maid", "note": "Duo with Anchor" },
+    { "name": "Anchor: Innocent Maid", "note": "Duo with Mast" },
+    { "name": "Vesti: Tactical Upgrade", "note": "SSS Story & PvP" }
+  ],
+  "Missilis": [
+    { "name": "Tia", "note": "Duo with Naga" },
+    { "name": "Ein", "note": "Top Missilis Electric DPS" },
+    { "name": "Quency: Escape Queen", "note": "Water DPS carry" },
+    { "name": "Laplace: Ultimate Hero", "note": "DPS dupes" },
+    { "name": "Sin: Swift Bunny", "note": "Or swap to Mana" }
+  ],
+  "Tetra": [
+    { "name": "Rouge", "note": "Enables Blanc in PvE" },
+    { "name": "Ade: Agent Bunny", "note": "Top Raid B2 buffer" },
+    { "name": "Biscuit", "note": "PvP Immortal staple" },
+    { "name": "Mint", "note": "MiKa Idol B2 duo" },
+    { "name": "Prika", "note": "MiKa Idol B2 duo" }
+  ]
+}

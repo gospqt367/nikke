@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NIKKE Commander Tracker — GOSPQT</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="logo">NK</div>
+      <h1>NIKKE Commander Tracker <span>• GOSPQT</span></h1>
+    </div>
+    <div class="actions">
+      <button class="btn primary" onclick="openAddModal()">+ Add Nikke</button>
+      <button class="btn subtle" onclick="resetLocalEdits()">Reset Local Edits</button>
+    </div>
+  </div>
+</header>
+
+<div class="nav-wrap">
+  <div class="tabs">
+    <button class="tab active" onclick="switchTab('squads', this)">⚔️ Squads</button>
+    <button class="tab" onclick="switchTab('gear', this)">🛡️ Gear Priority</button>
+    <button class="tab" onclick="switchTab('wishlist', this)">⭐ Wishlist (20)</button>
+    <button class="tab" onclick="switchTab('roster', this)">📋 Roster (<span id="rosterCount">0</span>)</button>
+    <button class="tab" onclick="switchTab('overview', this)">📊 Overview</button>
+  </div>
+</div>
+
+<main class="container" id="mainContainer">
+  <!-- TAB 1: SQUADS -->
+  <section id="tab-squads" class="section active">
+    <div class="info-banner">
+      💡 <b>Quick Tip:</b> Toggle situation buttons to switch variants cleanly. <b>Click any Nikke card</b> to inspect Target Skills, Cube, Doll status, or update their stars/skills.
+    </div>
+    <div class="filter-bar" id="squadFilterBar">
+      <button class="chip active" onclick="filterSquadCat('all', this)">All Modes</button>
+      <button class="chip" onclick="filterSquadCat('pve', this)">Campaign / EX</button>
+      <button class="chip" onclick="filterSquadCat('pvp', this)">Arena (PvP)</button>
+      <button class="chip" onclick="filterSquadCat('tower', this)">Tribe Tower</button>
+      <button class="chip" onclick="filterSquadCat('raid', this)">Solo Raid (5 Teams)</button>
+    </div>
+    <div class="squad-grid" id="squadContainer"></div>
+  </section>
+
+  <!-- TAB 2: GEAR PRIORITY -->
+  <section id="tab-gear" class="section">
+    <div class="info-banner">
+      💡 <b>Rule:</b> Equip T7–T9 normal gear without upgrading. Only upgrade <b>+5 → Overload</b> on matching <b>T9M</b> pieces for top priorities. <b>Click any slot</b> to cycle: <code>T7-8</code> → <code style="color:#d8b4fe">T9</code> → <code style="color:#fef08a">T9M</code> → <code style="color:#fca5a5">OL</code>.
+    </div>
+    <div class="gear-summary" id="gearSummary"></div>
+    <div class="filter-bar">
+      <button class="chip active" onclick="filterGearClass('All', this)">All Classes</button>
+      <button class="chip" onclick="filterGearClass('Attacker', this)">🔥 Attacker (#1 Priority)</button>
+      <button class="chip" onclick="filterGearClass('Defender', this)">🛡️ Defender</button>
+      <button class="chip" onclick="filterGearClass('Supporter', this)">💉 Supporter</button>
+    </div>
+    <div class="gear-list" id="gearContainer"></div>
+  </section>
+
+  <!-- TAB 3: WISHLIST -->
+  <section id="tab-wishlist" class="section">
+    <div class="info-banner">
+      ⭐ <b>Endgame Wishlist (Post-160 Wall):</b> Edit any slot inline whenever you pull a target and swap in a new Nikke (auto-saved locally).
+    </div>
+    <div id="wishlistContainer"></div>
+  </section>
+
+  <!-- TAB 4: ROSTER -->
+  <section id="tab-roster" class="section">
+    <div class="filter-bar">
+      <input type="text" class="search-input" id="rosterSearch" placeholder="Search Nikke name..." oninput="renderRoster()" />
+      <select class="chip" id="filterMfg" onchange="renderRoster()">
+        <option value="All">All Manufacturers</option>
+        <option value="Pilgrim">Pilgrim</option>
+        <option value="Elysion">Elysion</option>
+        <option value="Missilis">Missilis</option>
+        <option value="Tetra">Tetra</option>
+        <option value="Abnormal">Abnormal</option>
+      </select>
+      <select class="chip" id="filterBurst" onchange="renderRoster()">
+        <option value="All">All Bursts</option>
+        <option value="I">Burst I</option>
+        <option value="II">Burst II</option>
+        <option value="III">Burst III</option>
+      </select>
+      <select class="chip" id="filterClass" onchange="renderRoster()">
+        <option value="All">All Classes</option>
+        <option value="Attacker">Attacker</option>
+        <option value="Defender">Defender</option>
+        <option value="Supporter">Supporter</option>
+      </select>
+    </div>
+    <div class="roster-grid" id="rosterContainer"></div>
+  </section>
+
+  <!-- TAB 5: OVERVIEW (FROM profile.json) -->
+  <section id="tab-overview" class="section">
+    <div class="info-banner">
+      📊 <b>Commander Context (<code>data/profile.json</code>):</b> Tracks Progression, Cubes, Bag Dolls, Currencies, and Preferences so every new AI conversation immediately knows your full account state.
+    </div>
+    <div id="overviewContainer" class="overview-grid"></div>
+  </section>
+</main>
+
+<!-- UNIT MODAL -->
+<div class="modal-bg" id="unitModal">
+  <div class="modal">
+    <div class="modal-head">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <div id="umAvatar"></div>
+        <div>
+          <h3 id="umTitle">Nikke Details</h3>
+          <div id="umMeta" style="font-size:12px;color:var(--muted);"></div>
+        </div>
+      </div>
+      <button class="btn" onclick="closeModal('unitModal')">✕</button>
+    </div>
+    <div class="grid2">
+      <div class="form-row">
+        <label>Limit Break (0★ – 3★)</label>
+        <select id="umStars">
+          <option value="0">0★ (☆☆☆)</option>
+          <option value="1">1★ (★☆☆)</option>
+          <option value="2">2★ (★★☆)</option>
+          <option value="3">3★ (★★★ MLB)</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label>Doll / Treasure</label>
+        <select id="umDoll">
+          <option value="None">None</option>
+          <option value="R">Blue Doll (R)</option>
+          <option value="SR">Purple Doll (SR)</option>
+          <option value="Treasure">Gold Treasure</option>
+        </select>
+      </div>
+    </div>
+    <div class="grid2">
+      <div class="form-row"><label>Current Skills</label><input type="text" id="umSkillCur" /></div>
+      <div class="form-row"><label>Target Skills</label><input type="text" id="umSkillTarget" /></div>
+    </div>
+    <div class="grid2">
+      <div class="form-row"><label>Recommended Cube</label><input type="text" id="umCube" /></div>
+      <div class="form-row"><label>Custom Icon URL (optional)</label><input type="text" id="umImg" placeholder="Auto Fandom _MI.png if empty" /></div>
+    </div>
+    <div class="form-row"><label>Build / Role Notes</label><textarea id="umNote" rows="2"></textarea></div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:12px;">
+      <button class="btn" onclick="closeModal('unitModal')">Close</button>
+      <button class="btn primary" onclick="saveUnitEdit()">Save Changes</button>
+    </div>
+  </div>
+</div>
+
+<!-- ADD NIKKE MODAL -->
+<div class="modal-bg" id="addModal">
+  <div class="modal">
+    <div class="modal-head">
+      <h3>+ Add New Nikke</h3>
+      <button class="btn" onclick="closeModal('addModal')">✕</button>
+    </div>
+    <div class="form-row"><label>Nikke Name</label><input id="addName" placeholder="e.g. Quiry: Blind Rudolph" /></div>
+    <div class="grid2">
+      <div class="form-row"><label>Manufacturer</label>
+        <select id="addMfg"><option>Elysion</option><option>Missilis</option><option>Tetra</option><option>Pilgrim</option><option>Abnormal</option></select>
+      </div>
+      <div class="form-row"><label>Element</label>
+        <select id="addEl"><option>Fire</option><option>Water</option><option>Wind</option><option>Electric</option><option>Iron</option></select>
+      </div>
+    </div>
+    <div class="grid2">
+      <div class="form-row"><label>Burst</label><select id="addBurst"><option value="I">Burst I</option><option value="II">Burst II</option><option value="III">Burst III</option></select></div>
+      <div class="form-row"><label>Class</label><select id="addClass"><option>Attacker</option><option>Defender</option><option>Supporter</option></select></div>
+    </div>
+    <div class="grid2">
+      <div class="form-row"><label>Stars</label><select id="addStars"><option value="0">0★</option><option value="1">1★</option><option value="2">2★</option><option value="3">3★</option></select></div>
+      <div class="form-row"><label>Current Skills</label><input id="addSkill" value="4/4/4" /></div>
+    </div>
+    <div class="form-row"><label>Custom Icon URL (optional)</label><input id="addImg" placeholder="Auto Fandom _MI.png if blank" /></div>
+    <div class="form-row"><label>Cube / Notes</label><input id="addNote" placeholder="e.g. Resilience • Tower / Raid carry" /></div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:12px;">
+      <button class="btn" onclick="closeModal('addModal')">Cancel</button>
+      <button class="btn primary" onclick="confirmAddNikke()">Add to Roster</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast">Saved!</div>
+<script src="./app.js"></script>
+</body>
+</html>
