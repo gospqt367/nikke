@@ -19,17 +19,34 @@ let currentSquadCat = "all";
 let currentGearCls = "All";
 let editingUnitName = null;
 
+function emptyOverrides() {
+  return { base: "", squadActive: {}, gearSlots: {}, rosterEdits: {}, customRoster: [], wishlistEdits: {} };
+}
+
 function loadOverrides() {
   try {
     const raw = localStorage.getItem(OV_KEY);
-    if (raw) return JSON.parse(raw);
+    if (raw) return { ...emptyOverrides(), ...JSON.parse(raw) };
   } catch (e) {}
-  return { squadActive: {}, gearSlots: {}, rosterEdits: {}, customRoster: [], wishlistEdits: {} };
+  return emptyOverrides();
 }
 
 function saveOverrides(msg = "Saved!") {
-  localStorage.setItem(OV_KEY, JSON.stringify(overrides));
+  try { localStorage.setItem(OV_KEY, JSON.stringify(overrides)); } catch (e) {}
   showToast(msg);
+}
+
+function countLocalEdits() {
+  const o = overrides;
+  return Object.keys(o.rosterEdits || {}).length + (o.customRoster || []).length +
+    Object.keys(o.gearSlots || {}).length + Object.keys(o.squadActive || {}).length +
+    Object.keys(o.wishlistEdits || {}).length;
+}
+
+function hashText(str) {
+  let h = 5381;
+  for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) | 0;
+  return String(h);
 }
 
 function applyOverrides(base, ov) {
@@ -62,16 +79,12 @@ function applyOverrides(base, ov) {
 async function initApp() {
   try {
     const opts = { cache: "no-store" };
-    const [profileRes, rosterRes, squadsRes, gearRes, wishlistRes] = await Promise.all([
-      fetch("./data/profile.json", opts),
-      fetch("./data/roster.json", opts),
-      fetch("./data/squads.json", opts),
-      fetch("./data/gear.json", opts),
-      fetch("./data/wishlist.json", opts)
-    ]);
-    if (!profileRes.ok || !rosterRes.ok || !squadsRes.ok || !gearRes.ok || !wishlistRes.ok) {
+    const files = ["roster", "squads", "gear", "wishlist", "priorities"];
+    const responses = await Promise.all(files.map(f => fetch(`./data/${f}.json`, opts)));
+    if (responses.slice(0, 4).some(r => !r.ok)) {
       throw new Error("Failed to load one or more JSON files in ./data/");
     }
+    const texts = await Promise.all(responses.map(r => (r.ok ? r.text() : Promise.resolve("{}"))));
 
     // Load Nikke-db ID index for icons (fail-safe so app still loads if offline)
     if (!USE_LOCAL_ICONS) try {
@@ -92,12 +105,22 @@ async function initApp() {
     } catch (e) {}
 
     repoData = {
-      profile: await profileRes.json(),
-      roster: await rosterRes.json(),
-      squads: await squadsRes.json(),
-      gearPriority: await gearRes.json(),
-      wishlist: await wishlistRes.json()
+      roster: JSON.parse(texts[0]),
+      squads: JSON.parse(texts[1]),
+      gearPriority: JSON.parse(texts[2]),
+      wishlist: JSON.parse(texts[3]),
+      priorities: JSON.parse(texts[4])
     };
+
+    // The repo is the source of truth. If data/*.json changed since the last visit,
+    // drop browser-only edits so they can never hide an update made in the repo.
+    const stamp = hashText(texts.join("|"));
+    if (overrides.base !== stamp) {
+      const hadEdits = countLocalEdits() > 0;
+      overrides = { ...emptyOverrides(), base: stamp };
+      if (hadEdits) saveOverrides("Repo data updated. Browser-only edits were cleared.");
+      else { try { localStorage.setItem(OV_KEY, JSON.stringify(overrides)); } catch (e) {} }
+    }
     state = applyOverrides(repoData, overrides);
     renderAll();
   } catch (err) {
@@ -370,48 +393,84 @@ function renderRoster() {
   `).join("");
 }
 
-function renderOverview() {
-  const p = state.profile;
-  if (!p) return;
-  const wrap = document.getElementById("overviewContainer");
-  wrap.innerHTML = `
-    <div class="ov-card">
-      <h3>🧭 Progression & Playstyle</h3>
-      <div class="ov-item"><span class="ov-label">Normal Campaign:</span> ${p.progression.normalCampaign}</div>
-      <div class="ov-item"><span class="ov-label">Hard Campaign:</span> ${p.progression.hardCampaign}</div>
-      <div class="ov-item"><span class="ov-label">160 Wall:</span> ${p.progression.wall160}</div>
-      <div class="ov-item"><span class="ov-label">Synchro Level:</span> Lv. ${p.progression.synchroLevel}</div>
-      <div class="ov-item"><span class="ov-label">Lost Sector:</span> ${p.progression.lostSector}</div>
-      <div class="ov-item"><span class="ov-label">Liberation:</span> ${p.progression.liberation}</div>
-      <div class="ov-item"><span class="ov-label">Playstyle:</span> ${p.preferences.playstyle}</div>
-    </div>
+const escHTML = x => String(x ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const jsq = x => String(x).replace(/\\/g, "\\\\").replace(/'/g, "\\'");
 
-    <div class="ov-card">
-      <h3>💎 Resources & Pull Plan</h3>
-      <div class="ov-item"><span class="ov-label">Gems:</span> ${p.resources.gems}</div>
-      <div class="ov-item"><span class="ov-label">Gold Mileage:</span> ${p.resources.goldMileage}</div>
-      <div class="ov-item"><span class="ov-label">Silver Mileage:</span> ${p.resources.silverMileage}</div>
-      <div class="ov-item"><span class="ov-label">Union Chips:</span> ${p.resources.unionChips}</div>
-      <div class="ov-item"><span class="ov-label">Bonus Recruit:</span> ${p.resources.bonusRecruit}</div>
-      <div class="ov-item"><span class="ov-label">Main Goal:</span> ${p.preferences.priority}</div>
-    </div>
+function skillGap(u) {
+  const nums = t => (String(t).match(/\d+/g) || []).slice(0, 3).map(Number);
+  const c = nums(u.skillCur), t = nums(u.skillTarget);
+  if (c.length < 3 || t.length < 3) return null;
+  const gaps = t.map((x, i) => Math.max(0, x - c[i]));
+  const total = gaps.reduce((a, b) => a + b, 0);
+  return total ? { c, t, gaps, total } : null;
+}
 
-    <div class="ov-card">
-      <h3>🧊 Harmony Cubes</h3>
-      <ul class="ov-list">
-        ${p.cubes.map(c => `<li><b>${c.name}</b> (${c.slots} slots) → ${c.assigned.join(", ")} <span style="color:var(--muted)">• ${c.priority}</span></li>`).join("")}
-      </ul>
-    </div>
+function priUnit(name) {
+  const u = findUnit(name);
+  if (!u) {
+    return `<div class="gear-unit">${avatarHTML(name, "Iron")}<div><div class="pri-name">${escHTML(name)}</div><div class="pri-sub">Not owned yet</div></div></div>`;
+  }
+  return `<div class="gear-unit pri-click" onclick="openUnitModal('${jsq(u.name)}')">${avatarHTML(u.name, u.el)}
+    <div><div class="pri-name">${escHTML(u.name)} <span class="pri-sub">(${escHTML(u.mfg)})</span></div>
+    <div class="pri-sub">${escHTML(u.cls)} ${burstHTML(u.burst)}</div></div></div>`;
+}
 
-    <div class="ov-card">
-      <h3>🧸 Dolls & Treasure Roadmap</h3>
-      <ul class="ov-list">
-        ${p.dollsAndTreasures.equipped.map(x => `<li>✅ <b>Equipped:</b> ${x}</li>`).join("")}
-        ${p.dollsAndTreasures.bagSpares.map(x => `<li>🎒 <b>Bag Spare:</b> ${x}</li>`).join("")}
-        ${p.dollsAndTreasures.treasureTargets.map(x => `<li>⭐ <b>Treasure Target:</b> ${x}</li>`).join("")}
-      </ul>
-    </div>
-  `;
+function renderPriorities() {
+  const wrap = document.getElementById("prioritiesContainer");
+  const pr = state.priorities || {};
+  const empty = `<div class="pri-empty">Nothing here yet. Ask the AI to add targets in <code>data/priorities.json</code>.</div>`;
+
+  const lb = (pr.limitBreak || []).map((it, i) => {
+    const u = findUnit(it.name);
+    const cur = u ? u.stars : 0;
+    const left = Math.max(0, it.toStars - cur);
+    const status = !u ? `<span class="pri-tag warn">Not owned</span>`
+      : left === 0 ? `<span class="pri-tag ok">Done</span>`
+      : `<span class="pri-tag">Needs ${left} more</span>`;
+    return `<div class="pri-row">
+      <div class="rank-num">#${i + 1}</div>${priUnit(it.name)}
+      <div class="pri-mid">${starsHTML(cur)} <span class="pri-arrow">→</span> ${starsHTML(it.toStars)} ${status}</div>
+      <div class="pri-why">${escHTML(it.why || "")}</div>
+    </div>`;
+  }).join("");
+
+  const tr = (pr.treasure || []).map((it, i) => {
+    const u = findUnit(it.name);
+    const steps = (it.steps || []).map(st => {
+      const done = st.minStars !== undefined ? !!u && u.stars >= st.minStars : !!st.done;
+      return { label: st.label, done };
+    });
+    const n = steps.filter(x => x.done).length;
+    const ready = steps.length > 0 && n === steps.length;
+    return `<div class="pri-row">
+      <div class="rank-num">#${i + 1}</div>${priUnit(it.name)}
+      <div class="pri-mid">
+        <div class="pri-steps">${steps.map(x => `<span class="pri-step ${x.done ? "done" : ""}">${x.done ? "✓" : "○"} ${escHTML(x.label)}</span>`).join("")}</div>
+        <span class="pri-tag ${ready ? "ok" : ""}">${ready ? "Ready for Treasure" : `${n}/${steps.length}`}</span>
+      </div>
+      <div class="pri-why">${escHTML(it.why || "")}</div>
+    </div>`;
+  }).join("");
+
+  const sk = state.roster.map(u => ({ u, g: skillGap(u) })).filter(x => x.g).map(({ u, g }) => `
+    <div class="nikke-card el-${u.el}" onclick="openUnitModal('${jsq(u.name)}')">
+      <div class="nc-body">${avatarHTML(u.name, u.el)}
+        <div class="nc-info"><div class="nc-name">${escHTML(u.name)}</div>
+          <div class="nc-meta">${burstHTML(u.burst)}<span>${escHTML(u.cls)}</span></div></div>
+      </div>
+      <div class="nc-bottom"><span class="skill-tag">${g.c.join("/")} → ${g.t.join("/")}</span><span class="pri-tag">+${g.total}</span></div>
+    </div>`).join("");
+
+  const group = (title, note, body) => `
+    <div class="wl-group">
+      <div class="wl-title"><span>${title}</span><span style="font-size:11px;color:var(--muted);font-weight:600">${note}</span></div>
+      ${body || empty}
+    </div>`;
+
+  wrap.innerHTML =
+    group("Treasure Targets", "Ordered by priority. Stars update from your roster.", `<div class="pri-list">${tr}</div>`) +
+    group("Limit Break Targets", "Ordered by priority", `<div class="pri-list">${lb}</div>`) +
+    group("Skill Upgrades Needed", "Roster order. Current → target, +N = levels missing", sk ? `<div class="roster-grid">${sk}</div>` : "");
 }
 
 function openUnitModal(name) {
@@ -487,8 +546,8 @@ function confirmAddNikke() {
 }
 
 function resetLocalEdits() {
-  if (confirm("Clear your local browser edits and sync cleanly with ./data/*.json?")) {
-    overrides = { squadActive: {}, gearSlots: {}, rosterEdits: {}, customRoster: [], wishlistEdits: {} };
+  if (confirm("Clear your browser-only edits and show exactly what is in ./data/*.json?")) {
+    overrides = { ...emptyOverrides(), base: overrides.base };
     saveOverrides("Synced cleanly with repo data!");
     state = applyOverrides(repoData, overrides);
     renderAll();
@@ -504,7 +563,15 @@ function renderAll() {
   renderGear();
   renderWishlist();
   renderRoster();
-  renderOverview();
+  renderPriorities();
+  updateEditBadge();
+}
+
+function updateEditBadge() {
+  const btn = document.getElementById("resetBtn");
+  const n = countLocalEdits();
+  btn.textContent = n ? `Reset Local Edits (${n})` : "Reset Local Edits";
+  btn.title = n ? "These edits exist only in this browser, not in the repo. Ask the AI to save them to data/*.json." : "Browser matches the repo.";
 }
 
 initApp();
