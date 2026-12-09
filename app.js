@@ -1,10 +1,11 @@
 const OV_KEY = "nikke_gospqt_overrides_v2";
-const FANDOM_BASE = "https://nikke-goddess-of-victory-international.fandom.com/wiki/Special:FilePath/";
-const FANDOM_SPECIAL = {
-  "Asuka": "Asuka_Shikinami_Langley",
-  "Anis (SR)": "Anis",
-  "N102 (SR)": "N102",
-  "Neon (SR)": "Neon"
+const L2D_URL = "https://raw.githubusercontent.com/Nikke-db/Nikke-db.github.io/main/l2d.json";
+const ICON_BASE = "https://nikke-db.github.io/images/sprite/si_";
+const NAME_ALIASES = {
+  "anis (sr)": "anis",
+  "n102 (sr)": "n102",
+  "neon (sr)": "neon",
+  "asuka": "asuka shikinami langley"
 };
 
 // Set to true if you later download PNGs into ./icons/ (e.g. ./icons/Liter.png)
@@ -12,6 +13,7 @@ const USE_LOCAL_ICONS = false;
 
 let repoData = null;
 let state = null;
+let nikkeIdMap = {};
 let overrides = loadOverrides();
 let currentSquadCat = "all";
 let currentGearCls = "All";
@@ -70,6 +72,20 @@ async function initApp() {
     if (!profileRes.ok || !rosterRes.ok || !squadsRes.ok || !gearRes.ok || !wishlistRes.ok) {
       throw new Error("Failed to load one or more JSON files in ./data/");
     }
+
+    // Load Nikke-db ID index for icons (fail-safe so app still loads if offline)
+    try {
+      const l2dRes = await fetch(L2D_URL);
+      if (l2dRes.ok) {
+        const list = await l2dRes.json();
+        list.forEach(item => {
+          if (item.name && item.id) {
+            nikkeIdMap[item.name.toLowerCase().trim()] = item.id;
+          }
+        });
+      }
+    } catch (e) {}
+
     repoData = {
       profile: await profileRes.json(),
       roster: await rosterRes.json(),
@@ -84,7 +100,6 @@ async function initApp() {
       <div class="error-box">
         <h3>Could not load <code>./data/*.json</code></h3>
         <p style="margin-top:8px;font-size:13px;">
-          Browsers block loading local JSON files via <code>file://</code>.<br/>
           Open this page on <b>GitHub Pages</b> (<code>https://gospqt367.github.io/nikke/</code>) or VS Code <b>Live Server</b>!
         </p>
       </div>`;
@@ -105,10 +120,14 @@ function findUnit(name) {
 
 function getIconUrl(name) {
   if (!name || name.includes("(Target)")) return "";
-  const mapped = FANDOM_SPECIAL[name];
-  const base = mapped || name.replace(/\(.*?\)/g, "").replace(/:/g, "").trim().replace(/\s+/g, "_");
-  if (USE_LOCAL_ICONS) return `./icons/${encodeURIComponent(base + ".png")}`;
-  return FANDOM_BASE + encodeURIComponent(base + "_MI.png");
+  if (USE_LOCAL_ICONS) {
+    const clean = name.replace(/\(.*?\)/g, "").replace(/:/g, "").trim().replace(/\s+/g, "_");
+    return `./icons/${encodeURIComponent(clean + ".png")}`;
+  }
+  const key = name.toLowerCase().trim();
+  const id = nikkeIdMap[key] || nikkeIdMap[NAME_ALIASES[key]];
+  if (!id) return "";
+  return `${ICON_BASE}${id}_00_s.png`;
 }
 
 function getInitials(name) {
