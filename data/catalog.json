@@ -1,0 +1,532 @@
+[
+ {
+  "name": "Liter",
+  "mfg": "Missilis",
+  "el": "Iron",
+  "burst": "I",
+  "cls": "Supporter",
+  "skillBudget": "7/4/10",
+  "skillMax": "10/4/10",
+  "skillSrc": "prydwen"
+ },
+ {
+  "name": "Naga",
+  "mfg": "Missilis",
+  "el": "Electric",
+  "burst": "II",
+  "cls": "Supporter",
+  "skillBudget": "10/7/10",
+  "skillMax": "10/7/10",
+  "skillSrc": "prydwen"
+ },
+ {
+  "name": "Emma",
+  "mfg": "Elysion",
+  "el": "Fire",
+  "burst": "I",
+  "cls": "Supporter",
+  "skillBudget": "4/4/4",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Dorothy",
+  "mfg": "Pilgrim",
+  "el": "Water",
+  "burst": "I",
+  "cls": "Supporter",
+  "skillBudget": "5/5/5",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Noise",
+  "mfg": "Tetra",
+  "el": "Electric",
+  "burst": "I",
+  "cls": "Supporter",
+  "skillBudget": "4/4/4",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Yan",
+  "mfg": "Tetra",
+  "el": "Fire",
+  "burst": "I",
+  "cls": "Supporter",
+  "skillBudget": "4/4/4",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Pepper",
+  "mfg": "Missilis",
+  "el": "Wind",
+  "burst": "I",
+  "cls": "Supporter",
+  "skillBudget": "4/4/4",
+  "skillMax": "4/4/4",
+  "skillSrc": "prydwen"
+ },
+ {
+  "name": "Trina",
+  "mfg": "Missilis",
+  "el": "Electric",
+  "burst": "II",
+  "cls": "Supporter",
+  "skillBudget": "4/7/7",
+  "skillMax": "4/10/10",
+  "skillSrc": "prydwen"
+ },
+ {
+  "name": "Brid: Silent Track",
+  "mfg": "Elysion",
+  "el": "Fire",
+  "burst": "II",
+  "cls": "Supporter",
+  "skillBudget": "4/4/4",
+  "skillMax": "4/7/7",
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Anne: Miracle Fairy",
+  "mfg": "Missilis",
+  "el": "Wind",
+  "burst": "II",
+  "cls": "Supporter",
+  "skillBudget": "4/4/4",
+  "skillMax": "4/4/7",
+  "skillSrc": "prydwen"
+ },
+ {
+  "name": "Admi",
+  "mfg": "Missilis",
+  "el": "Wind",
+  "burst": "II",
+  "cls": "Supporter",
+  "skillBudget": null,
+  "skillMax": null,
+  "skillSrc": "missing"
+ },
+ {
+  "name": "Mary",
+  "mfg": "Tetra",
+  "el": "Water",
+  "burst": "I",
+  "cls": "Supporter",
+  "skillBudget": null,
+  "skillMax": null,
+  "skillSrc": "missing"
+ },
+ {
+  "name": "Exia",
+  "mfg": "Tetra",
+  "el": "Electric",
+  "burst": "I",
+  "cls": "Supporter",
+  "skillBudget": null,
+  "skillMax": null,
+  "skillSrc": "missing"
+ },
+ {
+  "name": "Frima",
+  "mfg": "Tetra",
+  "el": "Iron",
+  "burst": "I",
+  "cls": "Supporter",
+  "skillBudget": null,
+  "skillMax": null,
+  "skillSrc": "missing"
+ },
+ {
+  "name": "Cocoa",
+  "mfg": null,
+  "el": "Fire",
+  "burst": "I",
+  "cls": "Supporter",
+  "skillBudget": null,
+  "skillMax": null,
+  "skillSrc": "missing"
+ },
+ {
+  "name": "Elegg",
+  "mfg": "Missilis",
+  "el": "Electric",
+  "burst": "II",
+  "cls": "Supporter",
+  "skillBudget": "4/4/4",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Crown",
+  "mfg": "Pilgrim",
+  "el": "Iron",
+  "burst": "II",
+  "cls": "Defender",
+  "skillBudget": "10/10/10",
+  "skillMax": "10/10/10",
+  "skillSrc": "prydwen"
+ },
+ {
+  "name": "Centi",
+  "mfg": "Missilis",
+  "el": "Iron",
+  "burst": "II",
+  "cls": "Defender",
+  "skillBudget": "5/5/5",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Blanc",
+  "mfg": "Tetra",
+  "el": "Wind",
+  "burst": "II",
+  "cls": "Defender",
+  "skillBudget": "4/7/10",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Moran",
+  "mfg": "Tetra",
+  "el": "Electric",
+  "burst": "I",
+  "cls": "Defender",
+  "skillBudget": "4/4/4",
+  "skillMax": "4/4/4",
+  "skillSrc": "prydwen"
+ },
+ {
+  "name": "Diesel",
+  "mfg": "Elysion",
+  "el": "Wind",
+  "burst": "II",
+  "cls": "Defender",
+  "skillBudget": "4/4/4",
+  "skillMax": "4/10/4",
+  "skillSrc": "prydwen"
+ },
+ {
+  "name": "Poli",
+  "mfg": null,
+  "el": "Water",
+  "burst": "II",
+  "cls": "Defender",
+  "skillBudget": "4/4/7",
+  "skillMax": "4/4/10",
+  "skillSrc": "prydwen"
+ },
+ {
+  "name": "Jackal",
+  "mfg": "Missilis",
+  "el": "Iron",
+  "burst": "I",
+  "cls": "Defender",
+  "skillBudget": "4/4/4",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Rumani",
+  "mfg": "Tetra",
+  "el": "Fire",
+  "burst": "I",
+  "cls": "Defender",
+  "skillBudget": "4/4/4",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Rei",
+  "mfg": "Tetra",
+  "el": "Water",
+  "burst": "I",
+  "cls": "Defender",
+  "skillBudget": null,
+  "skillMax": null,
+  "skillSrc": "missing"
+ },
+ {
+  "name": "Crow",
+  "mfg": "Missilis",
+  "el": "Fire",
+  "burst": "III",
+  "cls": "Defender",
+  "skillBudget": null,
+  "skillMax": null,
+  "skillSrc": "missing"
+ },
+ {
+  "name": "Novel",
+  "mfg": "Tetra",
+  "el": "Iron",
+  "burst": "II",
+  "cls": "Defender",
+  "skillBudget": "4/4/4",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Yuni",
+  "mfg": null,
+  "el": "Fire",
+  "burst": "II",
+  "cls": "Defender",
+  "skillBudget": null,
+  "skillMax": null,
+  "skillSrc": "missing"
+ },
+ {
+  "name": "Helm",
+  "mfg": "Elysion",
+  "el": "Water",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": "10/10/10",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Asuka",
+  "mfg": "Abnormal",
+  "el": "Fire",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": "7/7/7",
+  "skillMax": "10/10/10",
+  "skillSrc": "prydwen"
+ },
+ {
+  "name": "Modernia",
+  "mfg": "Pilgrim",
+  "el": "Fire",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": "10/10/7",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Privaty",
+  "mfg": "Elysion",
+  "el": "Water",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": "7/1/1",
+  "skillMax": "10/4/4",
+  "skillSrc": "prydwen"
+ },
+ {
+  "name": "Laplace: Ultimate Hero",
+  "mfg": "Missilis",
+  "el": "Wind",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": "10/7/10",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Drake",
+  "mfg": "Missilis",
+  "el": "Fire",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": "7/7/7",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Milk: Blooming Bunny",
+  "mfg": "Tetra",
+  "el": "Iron",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": "10/10/10",
+  "skillMax": "10/10/10",
+  "skillSrc": "prydwen"
+ },
+ {
+  "name": "Alice",
+  "mfg": "Tetra",
+  "el": "Fire",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": "10/4/10",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Sin: Swift Bunny",
+  "mfg": "Missilis",
+  "el": "Water",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": "7/7/7",
+  "skillMax": "10/10/7",
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Maxwell",
+  "mfg": "Missilis",
+  "el": "Iron",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": "10/1/7",
+  "skillMax": "10/4/10",
+  "skillSrc": "prydwen"
+ },
+ {
+  "name": "Laplace",
+  "mfg": "Missilis",
+  "el": "Iron",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": "5/5/5",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Brid",
+  "mfg": "Elysion",
+  "el": "Water",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": null,
+  "skillMax": null,
+  "skillSrc": "missing"
+ },
+ {
+  "name": "Sugar",
+  "mfg": "Tetra",
+  "el": "Iron",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": "4/4/4",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Privaty: Unkind Maid",
+  "mfg": "Elysion",
+  "el": "Electric",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": "7/7/4",
+  "skillMax": "10/10/7",
+  "skillSrc": "prydwen"
+ },
+ {
+  "name": "Bready: Santa Stollen",
+  "mfg": "Tetra",
+  "el": "Wind",
+  "burst": "II",
+  "cls": "Attacker",
+  "skillBudget": "4/4/4",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Eunhwa",
+  "mfg": "Elysion",
+  "el": "Fire",
+  "burst": "II",
+  "cls": "Attacker",
+  "skillBudget": null,
+  "skillMax": null,
+  "skillSrc": "missing"
+ },
+ {
+  "name": "Isabel",
+  "mfg": "Pilgrim",
+  "el": "Electric",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": "4/4/4",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Julia",
+  "mfg": null,
+  "el": "Iron",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": null,
+  "skillMax": null,
+  "skillSrc": "missing"
+ },
+ {
+  "name": "D",
+  "mfg": "Elysion",
+  "el": "Wind",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": null,
+  "skillMax": null,
+  "skillSrc": "missing"
+ },
+ {
+  "name": "Rupee",
+  "mfg": "Tetra",
+  "el": "Iron",
+  "burst": "II",
+  "cls": "Attacker",
+  "skillBudget": "4/4/4",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Yulha",
+  "mfg": "Tetra",
+  "el": "Fire",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": null,
+  "skillMax": null,
+  "skillSrc": "missing"
+ },
+ {
+  "name": "Volume",
+  "mfg": "Tetra",
+  "el": "Wind",
+  "burst": "I",
+  "cls": "Attacker",
+  "skillBudget": "4/4/4",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ },
+ {
+  "name": "Soline",
+  "mfg": "Elysion",
+  "el": "Iron",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": null,
+  "skillMax": null,
+  "skillSrc": "missing"
+ },
+ {
+  "name": "Epinel",
+  "mfg": null,
+  "el": "Wind",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": null,
+  "skillMax": null,
+  "skillSrc": "missing"
+ },
+ {
+  "name": "Guillotine",
+  "mfg": "Elysion",
+  "el": "Electric",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": "4/4/4",
+  "skillMax": null,
+  "skillSrc": "estimate"
+ }
+]

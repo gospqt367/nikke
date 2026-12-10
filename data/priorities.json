@@ -1,11 +1,60 @@
 {
-  "updated": "2026-12-09",
-  "treasure": [
-    { "name": "Privaty", "steps": [ { "label": "2★", "minStars": 2 }, { "label": "Bond 30", "done": false }, { "label": "AR Doll Lv.15 (Blue → Purple)", "done": false } ], "why": "Elysion Attacker T9M #1 until Helm reaches 2★." },
-    { "name": "Drake", "steps": [ { "label": "2★", "minStars": 2 }, { "label": "Bond 30", "done": false }, { "label": "SG Doll Lv.15 (Blue → Purple)", "done": false } ], "why": "Hold the spare Purple SR Shotgun Doll for Drake." },
-    { "name": "Helm", "steps": [ { "label": "2★", "minStars": 2 }, { "label": "Bond 30", "done": false }, { "label": "SR Doll Lv.15", "done": false } ], "why": "SSS Treasure target. Needs 2 more dupes first." }
-  ],
-  "limitBreak": [
-    { "name": "Helm", "toStars": 2, "why": "Needs 2 more dupes to unlock the SSS Treasure." }
-  ]
+ "updated": "2026-12-10",
+ "treasure": [
+  {
+   "name": "Privaty",
+   "steps": [
+    {
+     "label": "2★",
+     "minStars": 2
+    },
+    {
+     "label": "Bond 30",
+     "done": false
+    },
+    {
+     "label": "AR Doll Lv.15 (Blue → Purple)",
+     "done": false
+    }
+   ],
+   "why": "Elysion Attacker T9M #1 until Helm reaches 2★."
+  },
+  {
+   "name": "Drake",
+   "steps": [
+    {
+     "label": "2★",
+     "minStars": 2
+    },
+    {
+     "label": "Bond 30",
+     "done": false
+    },
+    {
+     "label": "SG Doll Lv.15 (Blue → Purple)",
+     "done": false
+    }
+   ],
+   "why": "Hold the spare Purple SR Shotgun Doll for Drake."
+  },
+  {
+   "name": "Helm",
+   "steps": [
+    {
+     "label": "2★",
+     "minStars": 2
+    },
+    {
+     "label": "Bond 30",
+     "done": false
+    },
+    {
+     "label": "SR Doll Lv.15",
+     "minDollLv": 15,
+     "doll": "SR"
+    }
+   ],
+   "why": "SSS Treasure target. Needs 2 more dupes first."
+  }
+ ]
 }

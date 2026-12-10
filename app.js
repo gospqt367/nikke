@@ -49,6 +49,20 @@ function hashText(str) {
   return String(h);
 }
 
+function joinUnits(data) {
+  const cat = Object.fromEntries((data.catalog || []).map(c => [c.name, c]));
+  data.roster = data.roster.map(u => {
+    const c = cat[u.name] || {};
+    return { mfg: "", el: "Iron", burst: "I", cls: "Attacker", skillBudget: null, skillMax: null, ...c, ...u, mfg: u.mfg ?? c.mfg ?? "" };
+  });
+  return data;
+}
+
+function skillText(u) {
+  if (!u.skillBudget) return "—";
+  return u.skillMax && u.skillMax !== u.skillBudget ? `${u.skillBudget} → ${u.skillMax}` : u.skillBudget;
+}
+
 function applyOverrides(base, ov) {
   const data = structuredClone(base);
   data.roster = data.roster.map(u => {
@@ -60,6 +74,7 @@ function applyOverrides(base, ov) {
       data.roster.unshift(cu);
     }
   });
+  joinUnits(data);
   data.squads.forEach(sq => {
     const idx = ov.squadActive?.[sq.id];
     if (typeof idx === "number" && sq.variants[idx]) sq.activeIdx = idx;
@@ -79,9 +94,9 @@ function applyOverrides(base, ov) {
 async function initApp() {
   try {
     const opts = { cache: "no-store" };
-    const files = ["roster", "squads", "gear", "wishlist", "priorities"];
+    const files = ["roster", "squads", "gear", "wishlist", "priorities", "catalog", "cubes"];
     const responses = await Promise.all(files.map(f => fetch(`./data/${f}.json`, opts)));
-    if (responses.slice(0, 4).some(r => !r.ok)) {
+    if (responses.some(r => !r.ok)) {
       throw new Error("Failed to load one or more JSON files in ./data/");
     }
     const texts = await Promise.all(responses.map(r => (r.ok ? r.text() : Promise.resolve("{}"))));
@@ -109,7 +124,9 @@ async function initApp() {
       squads: JSON.parse(texts[1]),
       gearPriority: JSON.parse(texts[2]),
       wishlist: JSON.parse(texts[3]),
-      priorities: JSON.parse(texts[4])
+      priorities: JSON.parse(texts[4]),
+      catalog: JSON.parse(texts[5]),
+      cubes: JSON.parse(texts[6])
     };
 
     // The repo is the source of truth. If data/*.json changed since the last visit,
@@ -233,7 +250,7 @@ function renderSquads() {
             <div class="nc-top"><span class="pos-badge">P${idx+1}</span>${burstHTML("I")}</div>
             <div class="nc-body">
               ${avatarHTML(mName, "Electric")}
-              <div class="nc-info"><div class="nc-name">${mName}</div><div class="nc-meta">Target</div></div>
+              <div class="nc-info"><div class="nc-name">${mName}</div><div class="nc-meta">${mName.includes("(Target)") ? "Target" : "Not in roster (SSR only)"}</div></div>
             </div>
           </div>`;
         }
@@ -250,7 +267,7 @@ function renderSquads() {
             </div>
           </div>
           <div class="nc-bottom">
-            <span class="skill-tag">${u.skillCur}</span>
+            <span class="skill-tag">${skillText(u)}</span>
             ${dollHTML(u.doll)}
           </div>
         </div>`;
@@ -303,7 +320,7 @@ function renderGear() {
   const wrap = document.getElementById("gearContainer");
   wrap.innerHTML = "";
   state.gearPriority
-    .filter(g => currentGearCls === "All" || g.cls === currentGearCls)
+    .filter(g => currentGearCls === "All" || (findUnit(g.name)?.cls || "") === currentGearCls)
     .forEach(g => {
       const u = findUnit(g.name) || { mfg: "", el: "Iron", stars: 0 };
       const slotsHTML = g.slots.map((tier, idx) =>
@@ -317,7 +334,7 @@ function renderGear() {
             ${avatarHTML(g.name, u.el)}
             <div>
               <div style="font-weight:800;font-size:14px;">${g.name} <span class="mfg-dot mfg-${u.mfg}" style="font-size:11px;">(${u.mfg})</span></div>
-              <div style="font-size:11px;color:var(--muted);">${g.cls} • ${starsHTML(u.stars)}</div>
+              <div style="font-size:11px;color:var(--muted);">${u.cls || ""} • ${starsHTML(u.stars)}</div>
             </div>
           </div>
           <div class="gear-slots">${slotsHTML}</div>
@@ -385,10 +402,10 @@ function renderRoster() {
         </div>
       </div>
       <div class="nc-bottom">
-        <span class="skill-tag">${u.skillCur} → ${u.skillTarget}</span>
+        <span class="skill-tag">${skillText(u)}</span>
         ${dollHTML(u.doll)}
       </div>
-      <div style="font-size:10px;color:var(--muted);">Cube: ${u.cube}</div>
+      <div style="font-size:10px;color:var(--muted);">${cubeOf(u.name) ? "Cube: " + escHTML(cubeOf(u.name)) : ""}</div>
     </div>
   `).join("");
 }
@@ -396,13 +413,22 @@ function renderRoster() {
 const escHTML = x => String(x ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const jsq = x => String(x).replace(/\\/g, "\\\\").replace(/'/g, "\\'");
 
-function skillGap(u) {
-  const nums = t => (String(t).match(/\d+/g) || []).slice(0, 3).map(Number);
-  const c = nums(u.skillCur), t = nums(u.skillTarget);
-  if (c.length < 3 || t.length < 3) return null;
-  const gaps = t.map((x, i) => Math.max(0, x - c[i]));
-  const total = gaps.reduce((a, b) => a + b, 0);
-  return total ? { c, t, gaps, total } : null;
+function cubeOf(name) {
+  return (state.cubes || []).filter(c => c.members.includes(name)).map(c => c.name).join(" / ");
+}
+
+function renderCubes() {
+  const cubes = state.cubes || [];
+  if (!cubes.length) return "";
+  return `<div class="pri-list">` + cubes.map(c => {
+    const free = Math.max(0, c.slots - c.members.length);
+    const mem = c.members.map(n => priUnit(n)).join("");
+    return `<div class="pri-row">
+      <div class="rank-num">${escHTML(c.name)}</div>
+      <div class="pri-mid">${mem}${free ? `<span class="pri-tag warn">${free} free slot${free > 1 ? "s" : ""}</span>` : ""}</div>
+      <div class="pri-why">${escHTML(c.note || "")}</div>
+    </div>`;
+  }).join("") + `</div>`;
 }
 
 function priUnit(name) {
@@ -420,24 +446,12 @@ function renderPriorities() {
   const pr = state.priorities || {};
   const empty = `<div class="pri-empty">Nothing here yet. Ask the AI to add targets in <code>data/priorities.json</code>.</div>`;
 
-  const lb = (pr.limitBreak || []).map((it, i) => {
-    const u = findUnit(it.name);
-    const cur = u ? u.stars : 0;
-    const left = Math.max(0, it.toStars - cur);
-    const status = !u ? `<span class="pri-tag warn">Not owned</span>`
-      : left === 0 ? `<span class="pri-tag ok">Done</span>`
-      : `<span class="pri-tag">Needs ${left} more</span>`;
-    return `<div class="pri-row">
-      <div class="rank-num">#${i + 1}</div>${priUnit(it.name)}
-      <div class="pri-mid">${starsHTML(cur)} <span class="pri-arrow">→</span> ${starsHTML(it.toStars)} ${status}</div>
-      <div class="pri-why">${escHTML(it.why || "")}</div>
-    </div>`;
-  }).join("");
-
   const tr = (pr.treasure || []).map((it, i) => {
     const u = findUnit(it.name);
     const steps = (it.steps || []).map(st => {
-      const done = st.minStars !== undefined ? !!u && u.stars >= st.minStars : !!st.done;
+      const done = st.minStars !== undefined ? !!u && u.stars >= st.minStars
+        : st.minDollLv !== undefined ? !!u && u.dollLv >= st.minDollLv && (!st.doll || u.doll === st.doll)
+        : !!st.done;
       return { label: st.label, done };
     });
     const n = steps.filter(x => x.done).length;
@@ -452,15 +466,6 @@ function renderPriorities() {
     </div>`;
   }).join("");
 
-  const sk = state.roster.map(u => ({ u, g: skillGap(u) })).filter(x => x.g).map(({ u, g }) => `
-    <div class="nikke-card el-${u.el}" onclick="openUnitModal('${jsq(u.name)}')">
-      <div class="nc-body">${avatarHTML(u.name, u.el)}
-        <div class="nc-info"><div class="nc-name">${escHTML(u.name)}</div>
-          <div class="nc-meta">${burstHTML(u.burst)}<span>${escHTML(u.cls)}</span></div></div>
-      </div>
-      <div class="nc-bottom"><span class="skill-tag">${g.c.join("/")} → ${g.t.join("/")}</span><span class="pri-tag">+${g.total}</span></div>
-    </div>`).join("");
-
   const group = (title, note, body) => `
     <div class="wl-group">
       <div class="wl-title"><span>${title}</span><span style="font-size:11px;color:var(--muted);font-weight:600">${note}</span></div>
@@ -469,8 +474,7 @@ function renderPriorities() {
 
   wrap.innerHTML =
     group("Treasure Targets", "Ordered by priority. Stars update from your roster.", `<div class="pri-list">${tr}</div>`) +
-    group("Limit Break Targets", "Ordered by priority", `<div class="pri-list">${lb}</div>`) +
-    group("Skill Upgrades Needed", "Roster order. Current → target, +N = levels missing", sk ? `<div class="roster-grid">${sk}</div>` : "");
+    group("Cubes", "Harmony Cube slots and who uses them", renderCubes());
 }
 
 function openUnitModal(name) {
@@ -482,9 +486,7 @@ function openUnitModal(name) {
   document.getElementById("umMeta").textContent = `${u.mfg} • ${u.el} • Burst ${u.burst} • ${u.cls}`;
   document.getElementById("umStars").value = u.stars;
   document.getElementById("umDoll").value = u.doll || "None";
-  document.getElementById("umSkillCur").value = u.skillCur;
-  document.getElementById("umSkillTarget").value = u.skillTarget;
-  document.getElementById("umCube").value = u.cube;
+  document.getElementById("umDollLv").value = u.dollLv || 0;
   document.getElementById("umImg").value = u.img || "";
   document.getElementById("umNote").value = u.note || "";
   document.getElementById("unitModal").classList.add("open");
@@ -496,9 +498,7 @@ function saveUnitEdit() {
   const patch = {
     stars: Number(document.getElementById("umStars").value),
     doll: document.getElementById("umDoll").value,
-    skillCur: document.getElementById("umSkillCur").value.trim() || "1/1/1",
-    skillTarget: document.getElementById("umSkillTarget").value.trim() || "4/4/4",
-    cube: document.getElementById("umCube").value.trim() || "None",
+    dollLv: Number(document.getElementById("umDollLv").value) || 0,
     img: document.getElementById("umImg").value.trim(),
     note: document.getElementById("umNote").value.trim()
   };
@@ -532,10 +532,10 @@ function confirmAddNikke() {
     burst: document.getElementById("addBurst").value,
     cls: document.getElementById("addClass").value,
     stars: Number(document.getElementById("addStars").value),
-    skillCur: document.getElementById("addSkill").value.trim() || "4/4/4",
-    skillTarget: "7/7/7",
-    cube: "Resilience",
+    skillBudget: document.getElementById("addSkill").value.trim() || null,
+    skillMax: null,
     doll: "None",
+    dollLv: 0,
     img: document.getElementById("addImg").value.trim(),
     note: document.getElementById("addNote").value.trim()
   });
