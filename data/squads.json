@@ -54,7 +54,7 @@
     "id": "tower_tetra", "cat": "tower", "title": "Tetra Tribe Tower", "badge": "Tetra", "activeIdx": 0,
     "variants": [
       { "label": "Max DPS (Sugar P5)", "members": ["Volume", "Bready: Santa Stollen", "Milk: Blooming Bunny", "Alice", "Sugar"], "note": "Use when stages clear cleanly within 1–2 Burst rotations." },
-      { "label": "Safe 20s B2 (Rupee P5)", "members": ["Volume", "Bready: Santa Stollen", "Milk: Blooming Bunny", "Alice", "Rupee"], "note": "Include Rupee if the fight drags on and needs consistent 20s Burst II rotations." }
+      { "label": "Second B2 (Rupee P5)", "members": ["Volume", "Bready: Santa Stollen", "Milk: Blooming Bunny", "Alice", "Rupee"], "note": "Optional: Bready already has a 20s Burst, so use Rupee only if a stage needs a second Burst II." }
     ]
   },
   {

@@ -15,8 +15,8 @@
   "el": "Electric",
   "burst": "II",
   "cls": "Supporter",
-  "skillBudget": "10/7/10",
-  "skillMax": "10/7/10",
+  "skillBudget": "7/7/7",
+  "skillMax": "10/10/10",
   "skillSrc": "prydwen"
  },
  {
@@ -25,9 +25,9 @@
   "el": "Fire",
   "burst": "I",
   "cls": "Supporter",
-  "skillBudget": "4/4/4",
+  "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "estimate"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Dorothy",
@@ -35,9 +35,9 @@
   "el": "Water",
   "burst": "I",
   "cls": "Supporter",
-  "skillBudget": "5/5/5",
-  "skillMax": null,
-  "skillSrc": "estimate"
+  "skillBudget": "10/4/10",
+  "skillMax": "10/7/10",
+  "skillSrc": "prydwen"
  },
  {
   "name": "Noise",
@@ -47,7 +47,7 @@
   "cls": "Supporter",
   "skillBudget": "4/4/4",
   "skillMax": null,
-  "skillSrc": "estimate"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Yan",
@@ -55,9 +55,9 @@
   "el": "Fire",
   "burst": "I",
   "cls": "Supporter",
-  "skillBudget": "4/4/4",
+  "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "estimate"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Pepper",
@@ -66,7 +66,7 @@
   "burst": "I",
   "cls": "Supporter",
   "skillBudget": "4/4/4",
-  "skillMax": "4/4/4",
+  "skillMax": null,
   "skillSrc": "prydwen"
  },
  {
@@ -85,9 +85,9 @@
   "el": "Fire",
   "burst": "II",
   "cls": "Supporter",
-  "skillBudget": "4/4/4",
-  "skillMax": "4/7/7",
-  "skillSrc": "estimate"
+  "skillBudget": "7/7/7",
+  "skillMax": "10/10/10",
+  "skillSrc": "prydwen"
  },
  {
   "name": "Anne: Miracle Fairy",
@@ -105,9 +105,9 @@
   "el": "Wind",
   "burst": "II",
   "cls": "Supporter",
-  "skillBudget": null,
+  "skillBudget": "1/1/5",
   "skillMax": null,
-  "skillSrc": "missing"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Mary",
@@ -115,9 +115,9 @@
   "el": "Water",
   "burst": "I",
   "cls": "Supporter",
-  "skillBudget": null,
+  "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "missing"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Exia",
@@ -125,9 +125,9 @@
   "el": "Electric",
   "burst": "I",
   "cls": "Supporter",
-  "skillBudget": null,
+  "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "missing"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Frima",
@@ -135,19 +135,19 @@
   "el": "Iron",
   "burst": "I",
   "cls": "Supporter",
-  "skillBudget": null,
+  "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "missing"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Cocoa",
-  "mfg": null,
+  "mfg": "Tetra",
   "el": "Fire",
   "burst": "I",
   "cls": "Supporter",
-  "skillBudget": null,
+  "skillBudget": "4/4/4",
   "skillMax": null,
-  "skillSrc": "missing"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Elegg",
@@ -155,9 +155,9 @@
   "el": "Electric",
   "burst": "II",
   "cls": "Supporter",
-  "skillBudget": "4/4/4",
-  "skillMax": null,
-  "skillSrc": "estimate"
+  "skillBudget": "4/4/7",
+  "skillMax": "7/7/10",
+  "skillSrc": "prydwen"
  },
  {
   "name": "Crown",
@@ -166,7 +166,7 @@
   "burst": "II",
   "cls": "Defender",
   "skillBudget": "10/10/10",
-  "skillMax": "10/10/10",
+  "skillMax": null,
   "skillSrc": "prydwen"
  },
  {
@@ -175,9 +175,9 @@
   "el": "Iron",
   "burst": "II",
   "cls": "Defender",
-  "skillBudget": "5/5/5",
+  "skillBudget": "4/4/4",
   "skillMax": null,
-  "skillSrc": "estimate"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Blanc",
@@ -185,9 +185,9 @@
   "el": "Wind",
   "burst": "II",
   "cls": "Defender",
-  "skillBudget": "4/7/10",
+  "skillBudget": "4/4/10",
   "skillMax": null,
-  "skillSrc": "estimate"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Moran",
@@ -196,7 +196,7 @@
   "burst": "I",
   "cls": "Defender",
   "skillBudget": "4/4/4",
-  "skillMax": "4/4/4",
+  "skillMax": null,
   "skillSrc": "prydwen"
  },
  {
@@ -211,7 +211,7 @@
  },
  {
   "name": "Poli",
-  "mfg": null,
+  "mfg": "Elysion",
   "el": "Water",
   "burst": "II",
   "cls": "Defender",
@@ -225,9 +225,9 @@
   "el": "Iron",
   "burst": "I",
   "cls": "Defender",
-  "skillBudget": "4/4/4",
+  "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "estimate"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Rumani",
@@ -237,7 +237,7 @@
   "cls": "Defender",
   "skillBudget": "4/4/4",
   "skillMax": null,
-  "skillSrc": "estimate"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Rei",
@@ -245,9 +245,9 @@
   "el": "Water",
   "burst": "I",
   "cls": "Defender",
-  "skillBudget": null,
+  "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "missing"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Crow",
@@ -255,9 +255,9 @@
   "el": "Fire",
   "burst": "III",
   "cls": "Defender",
-  "skillBudget": null,
+  "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "missing"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Novel",
@@ -265,19 +265,19 @@
   "el": "Iron",
   "burst": "II",
   "cls": "Defender",
-  "skillBudget": "4/4/4",
-  "skillMax": null,
-  "skillSrc": "estimate"
+  "skillBudget": "1/1/7",
+  "skillMax": "4/4/10",
+  "skillSrc": "prydwen"
  },
  {
   "name": "Yuni",
-  "mfg": null,
+  "mfg": "Missilis",
   "el": "Fire",
   "burst": "II",
   "cls": "Defender",
-  "skillBudget": null,
+  "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "missing"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Helm",
@@ -285,9 +285,9 @@
   "el": "Water",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "10/10/10",
-  "skillMax": null,
-  "skillSrc": "estimate"
+  "skillBudget": "4/4/7",
+  "skillMax": "7/7/7",
+  "skillSrc": "prydwen"
  },
  {
   "name": "Asuka",
@@ -305,9 +305,9 @@
   "el": "Fire",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "10/10/7",
+  "skillBudget": "10/10/4",
   "skillMax": null,
-  "skillSrc": "estimate"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Privaty",
@@ -335,9 +335,9 @@
   "el": "Fire",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "7/7/7",
+  "skillBudget": "4/4/4",
   "skillMax": null,
-  "skillSrc": "estimate"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Milk: Blooming Bunny",
@@ -346,7 +346,7 @@
   "burst": "III",
   "cls": "Attacker",
   "skillBudget": "10/10/10",
-  "skillMax": "10/10/10",
+  "skillMax": null,
   "skillSrc": "prydwen"
  },
  {
@@ -357,7 +357,7 @@
   "cls": "Attacker",
   "skillBudget": "10/4/10",
   "skillMax": null,
-  "skillSrc": "estimate"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Sin: Swift Bunny",
@@ -385,9 +385,9 @@
   "el": "Iron",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "5/5/5",
+  "skillBudget": "4/4/4",
   "skillMax": null,
-  "skillSrc": "estimate"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Brid",
@@ -395,9 +395,9 @@
   "el": "Water",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": null,
+  "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "missing"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Sugar",
@@ -405,9 +405,9 @@
   "el": "Iron",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "4/4/4",
+  "skillBudget": "1/5/5",
   "skillMax": null,
-  "skillSrc": "estimate"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Privaty: Unkind Maid",
@@ -425,7 +425,7 @@
   "el": "Wind",
   "burst": "II",
   "cls": "Attacker",
-  "skillBudget": "4/4/4",
+  "skillBudget": "7/7/7",
   "skillMax": null,
   "skillSrc": "estimate"
  },
@@ -435,9 +435,9 @@
   "el": "Fire",
   "burst": "II",
   "cls": "Attacker",
-  "skillBudget": null,
+  "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "missing"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Isabel",
@@ -445,19 +445,19 @@
   "el": "Electric",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "4/4/4",
-  "skillMax": null,
-  "skillSrc": "estimate"
+  "skillBudget": "7/7/7",
+  "skillMax": "10/10/10",
+  "skillSrc": "prydwen"
  },
  {
   "name": "Julia",
-  "mfg": null,
+  "mfg": "Missilis",
   "el": "Iron",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": null,
+  "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "missing"
+  "skillSrc": "prydwen"
  },
  {
   "name": "D",
@@ -465,9 +465,9 @@
   "el": "Wind",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": null,
+  "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "missing"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Rupee",
@@ -477,7 +477,7 @@
   "cls": "Attacker",
   "skillBudget": "4/4/4",
   "skillMax": null,
-  "skillSrc": "estimate"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Yulha",
@@ -485,9 +485,9 @@
   "el": "Fire",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": null,
-  "skillMax": null,
-  "skillSrc": "missing"
+  "skillBudget": "1/7/1",
+  "skillMax": "1/10/1",
+  "skillSrc": "prydwen"
  },
  {
   "name": "Volume",
@@ -495,9 +495,9 @@
   "el": "Wind",
   "burst": "I",
   "cls": "Attacker",
-  "skillBudget": "4/4/4",
-  "skillMax": null,
-  "skillSrc": "estimate"
+  "skillBudget": "1/4/4",
+  "skillMax": "1/7/7",
+  "skillSrc": "prydwen"
  },
  {
   "name": "Soline",
@@ -505,19 +505,19 @@
   "el": "Iron",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": null,
+  "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "missing"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Epinel",
-  "mfg": null,
+  "mfg": "Missilis",
   "el": "Wind",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": null,
+  "skillBudget": "4/4/4",
   "skillMax": null,
-  "skillSrc": "missing"
+  "skillSrc": "prydwen"
  },
  {
   "name": "Guillotine",
@@ -525,9 +525,9 @@
   "el": "Electric",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "4/4/4",
-  "skillMax": null,
-  "skillSrc": "estimate"
+  "skillBudget": "4/7/4",
+  "skillMax": "4/10/4",
+  "skillSrc": "prydwen"
  },
  {
   "name": "Quiry: Blind Rudolph",
