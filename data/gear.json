@@ -22,7 +22,7 @@
   "tip": "OL Priority #2 (Head -> Gloves). All Abnormal Attacker T9M goes here."
  },
  {
-  "name": "Privaty",
+  "name": "Quiry: Blind Rudolph",
   "rank": 3,
   "slots": [
    "T7-8",
@@ -30,11 +30,22 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "2★ Treasure ready! Priority #1 for Elysion Attacker T9M until Helm hits 2★."
+  "tip": "Elysion Attacker T9M #1 (Elysion Tower). OL lines: Elemental DMG + Max Ammo. Not rated by Prydwen yet, so OL after Modernia and Asuka."
+ },
+ {
+  "name": "Privaty",
+  "rank": 4,
+  "slots": [
+   "T7-8",
+   "T7-8",
+   "T7-8",
+   "T7-8"
+  ],
+  "tip": "2★ Treasure ready! Elysion Attacker T9M #2, after Quiry."
  },
  {
   "name": "Laplace: Ultimate Hero",
-  "rank": 4,
+  "rank": 5,
   "slots": [
    "T7-8",
    "T7-8",
@@ -45,7 +56,7 @@
  },
  {
   "name": "Milk: Blooming Bunny",
-  "rank": 5,
+  "rank": 6,
   "slots": [
    "T7-8",
    "T7-8",
@@ -56,7 +67,7 @@
  },
  {
   "name": "Helm",
-  "rank": 6,
+  "rank": 9,
   "slots": [
    "T7-8",
    "T7-8",
@@ -89,7 +100,7 @@
  },
  {
   "name": "Drake",
-  "rank": 9,
+  "rank": 10,
   "slots": [
    "T7-8",
    "T7-8",
@@ -195,11 +206,11 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "Missilis Supporter T9M #3 (PvP & Electric Raid)."
+  "tip": "Missilis Supporter T9M #3 (PvP). OL lines: Charge Speed; leveling not needed."
  },
  {
   "name": "Bready: Santa Stollen",
-  "rank": 10,
+  "rank": 11,
   "slots": [
    "T7-8",
    "T7-8",
