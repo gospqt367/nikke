@@ -3,7 +3,8 @@
     "id": "campaign", "cat": "pve", "title": "Campaign / Sim Room / Lost Sector", "badge": "Main PvE (Auto)", "activeIdx": 0,
     "variants": [
       { "label": "Sustain & Boss (Naga)", "members": ["Liter", "Crown", "Modernia", "Asuka", "Naga"], "note": "Default daily setup: Naga sits off-burst at P5, healing constantly to proc Crown's S2 ATK buff + boosting Core DMG." },
-      { "label": "Wave Clear & Stun (Privaty)", "members": ["Liter", "Crown", "Modernia", "Asuka", "Privaty"], "note": "Swap in Privaty on easier stages with dense mob waves for full-screen AoE stun & faster reload." }
+      { "label": "Wave Clear & Stun (Privaty)", "members": ["Liter", "Crown", "Modernia", "Asuka", "Privaty"], "note": "Swap in Privaty on easier stages with dense mob waves for full-screen AoE stun & faster reload." },
+      {"label": "Iron-code Enemies (Quiry)", "members": ["Liter", "Crown", "Modernia", "Quiry: Blind Rudolph", "Naga"], "note": "Quiry replaces Asuka when enemies are Iron code (weak to Wind)."}
     ]
   },
   {
@@ -24,14 +25,16 @@
   {
     "id": "arena3_1", "cat": "pvp", "title": "Special Arena — Team 1", "badge": "PvP Anchor", "activeIdx": 0,
     "variants": [
-      { "label": "Guaranteed Win #1", "members": ["Moran", "Blanc", "Privaty", "Centi", "Jackal"], "note": "Strongest comp. If a tanky match goes to Burst II, Jackal (20s) + Centi (20s) seamlessly take over." }
+      { "label": "Guaranteed Win #1", "members": ["Moran", "Blanc", "Privaty", "Centi", "Jackal"], "note": "Strongest comp. If a tanky match goes to Burst II, Jackal (20s) + Centi (20s) seamlessly take over." },
+      {"label": "Test: Trina + Moran", "members": ["Moran", "Blanc", "Privaty", "Trina", "Jackal"], "note": "Untested option: Trina buffs Moran (Electric AR). Switch Team 2 to its Centi variant when using this."}
     ]
   },
   {
     "id": "arena3_2", "cat": "pvp", "title": "Special Arena — Team 2", "badge": "PvP Fast Gen", "activeIdx": 0,
     "variants": [
       { "label": "Max Burst Speed (Anis SR)", "members": ["Noise", "Trina", "Anis (SR)", "Laplace", "Drake"], "note": "4 RL + 1 SG for blazing burst speed, while Noise + Trina keep the frontline healed." },
-      { "label": "High CP Mode (Rumani)", "members": ["Noise", "Trina", "Laplace", "Drake", "Rumani"], "note": "Use Rumani over SR Anis against equal-CP opponents to avoid CP stat penalties while keeping fast RL burst gen." }
+      { "label": "High CP Mode (Rumani)", "members": ["Noise", "Trina", "Laplace", "Drake", "Rumani"], "note": "Use Rumani over SR Anis against equal-CP opponents to avoid CP stat penalties while keeping fast RL burst gen." },
+      {"label": "Trina in Team 1 (Centi)", "members": ["Noise", "Centi", "Laplace", "Drake", "Rumani"], "note": "Use only with Team 1's Trina + Moran test, so no Nikke is used twice."}
     ]
   },
   {
@@ -57,8 +60,9 @@
   {
     "id": "tower_elysion", "cat": "tower", "title": "Elysion Tribe Tower", "badge": "Elysion", "activeIdx": 0,
     "variants": [
-      { "label": "Offense (Brid: Silent Track)", "members": ["Emma", "Brid: Silent Track", "Privaty", "Helm", "Privaty: Unkind Maid"], "note": "Best offensive setup. Swap P5 for SR Neon if Emma's 40s Burst I stalls a DPS-check stage." },
-      { "label": "Tanky (Diesel)", "members": ["Emma", "Diesel", "Privaty", "Helm", "Guillotine"], "note": "Use on heavy-hitting stages or long-range targets." }
+      {"label": "Offense (Quiry)", "members": ["Emma", "Brid: Silent Track", "Quiry: Blind Rudolph", "Privaty", "Helm"], "note": "Default. Quiry clears waves, Privaty speeds reload and stuns, Helm sustains."},
+      {"label": "Tanky (Diesel)", "members": ["Emma", "Diesel", "Quiry: Blind Rudolph", "Privaty", "Helm"], "note": "Use on heavy-hitting stages or long-range targets."},
+      {"label": "Second Burst I (SR Neon)", "members": ["Emma", "Brid: Silent Track", "Quiry: Blind Rudolph", "Privaty", "Neon (SR)"], "note": "Use if Emma's 40s Burst I stalls a DPS-check stage. No Helm heal."}
     ]
   },
   {
@@ -67,9 +71,9 @@
       { "label": "4 Pilgrims Owned", "members": ["Dorothy", "Crown", "Modernia", "Isabel", "Anis: Star (Target)"], "note": "Waiting on your 5th Pilgrim/Over-Spec from Wishlist or Jan 1 New Year banner." }
     ]
   },
-  { "id": "raid1", "cat": "raid", "title": "Solo Raid — Team 1 (Main / Fire)", "badge": "Raid #1", "activeIdx": 0, "variants": [{ "label": "Default", "members": ["Liter", "Crown", "Modernia", "Asuka", "Naga"], "note": "Strongest team — equip your #1 gear set during Raid runs." }] },
+  { "id": "raid1", "cat": "raid", "title": "Solo Raid — Team 1 (Main / Fire)", "badge": "Raid #1", "activeIdx": 0, "variants": [{"label": "Default", "members": ["Liter", "Crown", "Modernia", "Asuka", "Naga"], "note": "Strongest team — equip your #1 gear set during Raid runs."}, {"label": "Iron Boss (Quiry)", "members": ["Liter", "Crown", "Modernia", "Quiry: Blind Rudolph", "Naga"], "note": "For Iron-code bosses. Switch Raid 5 to its Asuka variant."}] },
   { "id": "raid2", "cat": "raid", "title": "Solo Raid — Team 2 (Iron / Pierce)", "badge": "Raid #2", "activeIdx": 0, "variants": [{ "label": "Default", "members": ["Pepper", "Centi", "Laplace: Ultimate Hero", "Milk: Blooming Bunny", "Maxwell"], "note": "Pepper (20s healer) + Centi shields sustain 3 strong Pierce carries." }] },
   { "id": "raid3", "cat": "raid", "title": "Solo Raid — Team 3 (Water / Core)", "badge": "Raid #3", "activeIdx": 0, "variants": [{ "label": "Default", "members": ["Dorothy", "Diesel", "Sin: Swift Bunny", "Helm", "Privaty"], "note": "Dorothy + Privaty Last Bullet synergy + Sin Bunny & Helm." }] },
-  { "id": "raid4", "cat": "raid", "title": "Solo Raid — Team 4 (Shotgun / Electric)", "badge": "Raid #4", "activeIdx": 0, "variants": [{ "label": "Default", "members": ["Volume", "Trina", "Privaty: Unkind Maid", "Drake", "Sugar"], "note": "Trina heals and buffs Electric/Shotgun squad." }] },
-  { "id": "raid5", "cat": "raid", "title": "Solo Raid — Team 5 (Wind / Cleanup)", "badge": "Raid #5", "activeIdx": 0, "variants": [{ "label": "Default", "members": ["N102 (SR)", "Brid: Silent Track", "Alice", "Bready: Santa Stollen", "Guillotine"], "note": "Wind buffer duo + Alice/Guillotine to finish off leftover boss HP." }] }
+  { "id": "raid4", "cat": "raid", "title": "Solo Raid — Team 4 (Shotgun / Electric)", "badge": "Raid #4", "activeIdx": 0, "variants": [{"label": "Default", "members": ["Volume", "Trina", "Privaty: Unkind Maid", "Drake", "Sugar"], "note": "Trina is the 20s healer with a team-wide buff. Her special buffs need Electric AR allies, so these shotguns do not get them."}, {"label": "Test: Trina + Quiry", "members": ["Volume", "Trina", "Quiry: Blind Rudolph", "Privaty: Unkind Maid", "Drake"], "note": "Untested: on a single boss Trina boosts 'all enemies' Burst damage, which Quiry's Burst has. Compare in mock battle; switch Raid 5 to Sugar."}] },
+  { "id": "raid5", "cat": "raid", "title": "Solo Raid — Team 5 (Wind / Cleanup)", "badge": "Raid #5", "activeIdx": 0, "variants": [{"label": "Default", "members": ["N102 (SR)", "Brid: Silent Track", "Alice", "Bready: Santa Stollen", "Quiry: Blind Rudolph"], "note": "Bready buffs Wind allies (Quiry). Brid's damage-taken debuff only works on Wind-code enemies."}, {"label": "Quiry in Raid 1 (Asuka)", "members": ["N102 (SR)", "Brid: Silent Track", "Alice", "Bready: Santa Stollen", "Asuka"], "note": "Use with Raid 1's Iron Boss variant."}, {"label": "Quiry in Raid 4 (Sugar)", "members": ["N102 (SR)", "Brid: Silent Track", "Alice", "Bready: Santa Stollen", "Sugar"], "note": "Use with Raid 4's Trina + Quiry test."}] }
 ]

@@ -53,7 +53,7 @@
   "stars": 0,
   "doll": "None",
   "dollLv": 0,
-  "note": "S-Tier PvP • 20s RL B2 Healer & Electric buffer"
+  "note": "S-Tier PvP • 20s RL B2 Healer • Special buffs only for Electric AR allies (Moran)"
  },
  {
   "name": "Brid: Silent Track",
@@ -369,5 +369,12 @@
   "doll": "None",
   "dollLv": 0,
   "note": "Elysion Tower sub-DPS"
+ },
+ {
+  "name": "Quiry: Blind Rudolph",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "New B3 MG (Dec 2026) • Elysion Tower & Iron-weak targets"
  }
 ]

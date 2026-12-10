@@ -528,5 +528,15 @@
   "skillBudget": "4/4/4",
   "skillMax": null,
   "skillSrc": "estimate"
+ },
+ {
+  "name": "Quiry: Blind Rudolph",
+  "mfg": "Elysion",
+  "el": "Wind",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": "7/7/7",
+  "skillMax": "10/10/10",
+  "skillSrc": "estimate"
  }
 ]
