@@ -15,8 +15,8 @@ let repoData = null;
 let state = null;
 let nikkeIdMap = {};
 let overrides = loadOverrides();
-let currentSquadCat = "all";
-let currentGearCls = "All";
+let currentSquadCat = "pve";
+let currentGearCls = "Attacker";
 let editingUnitName = null;
 
 function emptyOverrides() {
@@ -235,7 +235,7 @@ function renderSquads() {
   const wrap = document.getElementById("squadContainer");
   wrap.innerHTML = "";
   state.squads
-    .filter(s => currentSquadCat === "all" || s.cat === currentSquadCat)
+    .filter(s => s.cat === currentSquadCat)
     .forEach(sq => {
       const v = sq.variants[sq.activeIdx] || sq.variants[0];
       const btns = sq.variants.length > 1
@@ -320,7 +320,8 @@ function renderGear() {
   const wrap = document.getElementById("gearContainer");
   wrap.innerHTML = "";
   state.gearPriority
-    .filter(g => currentGearCls === "All" || (findUnit(g.name)?.cls || "") === currentGearCls)
+    .filter(g => (findUnit(g.name)?.cls || "") === currentGearCls)
+    .sort((a, b) => a.rank - b.rank)
     .forEach(g => {
       const u = findUnit(g.name) || { mfg: "", el: "Iron", stars: 0 };
       const slotsHTML = g.slots.map((tier, idx) =>
@@ -405,7 +406,6 @@ function renderRoster() {
         <span class="skill-tag">${skillText(u)}</span>
         ${dollHTML(u.doll)}
       </div>
-      <div style="font-size:10px;color:var(--muted);">${cubeOf(u.name) ? "Cube: " + escHTML(cubeOf(u.name)) : ""}</div>
     </div>
   `).join("");
 }
@@ -413,19 +413,23 @@ function renderRoster() {
 const escHTML = x => String(x ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const jsq = x => String(x).replace(/\\/g, "\\\\").replace(/'/g, "\\'");
 
-function cubeOf(name) {
-  return (state.cubes || []).filter(c => c.members.includes(name)).map(c => c.name).join(" / ");
-}
-
+// One card per cube. The member grid wraps, so any number of slots fits without layout changes.
 function renderCubes() {
   const cubes = state.cubes || [];
   if (!cubes.length) return "";
-  return `<div class="pri-list">` + cubes.map(c => {
+  return `<div class="cube-grid">` + cubes.map(c => {
     const free = Math.max(0, c.slots - c.members.length);
-    const mem = c.members.map(n => priUnit(n)).join("");
-    return `<div class="pri-row">
-      <div class="rank-num">${escHTML(c.name)}</div>
-      <div class="pri-mid">${mem}${free ? `<span class="pri-tag warn">${free} free slot${free > 1 ? "s" : ""}</span>` : ""}</div>
+    const members = c.members.map(name => {
+      const u = findUnit(name);
+      const click = u ? ` onclick="openUnitModal('${jsq(u.name)}')"` : "";
+      return `<div class="cube-slot${u ? " pri-click" : ""}" title="${escHTML(name)}"${click}>
+        ${avatarHTML(name, u ? u.el : "Iron")}<div class="cube-slot-name">${escHTML(name)}</div></div>`;
+    }).join("");
+    const empty = `<div class="cube-slot empty"><div class="cube-plus">+</div><div class="cube-slot-name">Free</div></div>`.repeat(free);
+    return `<div class="cube-card">
+      <div class="cube-head"><span class="pri-name">${escHTML(c.name)}</span>
+        <span class="pri-tag ${free ? "warn" : ""}">${c.members.length}/${c.slots} slots</span></div>
+      <div class="cube-members">${members}${empty}</div>
       <div class="pri-why">${escHTML(c.note || "")}</div>
     </div>`;
   }).join("") + `</div>`;

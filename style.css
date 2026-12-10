@@ -266,6 +266,16 @@ button { cursor: pointer; }
 .pri-tag.warn { color: #fca5a5; background: rgba(239,68,68,.1); border-color: rgba(239,68,68,.4); }
 .pri-empty { font-size: 12px; color: var(--muted); padding: 6px 2px; }
 
+/* Cubes */
+.cube-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 10px; align-items: start; }
+.cube-card { background: var(--bg-elev); border: 1px solid var(--border); border-radius: 10px; padding: 12px; display: grid; gap: 10px; }
+.cube-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.cube-members { display: grid; grid-template-columns: repeat(auto-fill, minmax(62px, 1fr)); gap: 8px; }
+.cube-slot { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 0; text-align: center; }
+.cube-slot-name { font-size: 10px; font-weight: 700; line-height: 1.2; overflow-wrap: anywhere; }
+.cube-slot.empty { color: var(--muted); }
+.cube-plus { width: 54px; height: 54px; border-radius: 10px; border: 1px dashed var(--border); display: grid; place-items: center; font-size: 18px; }
+
 /* Modal */
 .modal-bg {
   position: fixed; inset: 0; background: rgba(0,0,0,.74); z-index: 100;
