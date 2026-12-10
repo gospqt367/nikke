@@ -1,0 +1,46 @@
+[
+ {
+  "name": "Bastion",
+  "slots": 2,
+  "members": [
+   "Modernia",
+   "Crown"
+  ],
+  "note": "Union Shop Lv.7+"
+ },
+ {
+  "name": "Resilience",
+  "slots": 2,
+  "members": [
+   "Asuka",
+   "Privaty"
+  ],
+  "note": "#1 Union Shop Lv.7 -> Lv.15. Helm may take Privaty's slot."
+ },
+ {
+  "name": "Assault",
+  "slots": 2,
+  "members": [
+   "Liter",
+   "Drake"
+  ],
+  "note": "Secondary. Privaty: Unkind Maid may take Drake's slot."
+ },
+ {
+  "name": "Onslaught",
+  "slots": 2,
+  "members": [
+   "Milk: Blooming Bunny",
+   "Sin: Swift Bunny"
+  ],
+  "note": "Secondary"
+ },
+ {
+  "name": "Adjutant",
+  "slots": 1,
+  "members": [
+   "Laplace: Ultimate Hero"
+  ],
+  "note": "Secondary"
+ }
+]

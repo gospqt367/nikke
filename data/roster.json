@@ -1,50 +1,373 @@
 [
-  { "name": "Liter", "mfg": "Missilis", "el": "Iron", "burst": "I", "cls": "Supporter", "stars": 3, "skillCur": "7/5/7", "skillTarget": "10/5/10", "cube": "Assault / Resilience", "doll": "None", "img": "", "note": "#1 Burst I CDR & Cover Repair • 3★ MLB" },
-  { "name": "Crown", "mfg": "Pilgrim", "el": "Iron", "burst": "II", "cls": "Defender", "stars": 0, "skillCur": "7/4/7", "skillTarget": "10/7/10", "cube": "Bastion", "doll": "R", "img": "", "note": "#1 Burst II in game • Priority MG Doll R -> SR" },
-  { "name": "Modernia", "mfg": "Pilgrim", "el": "Fire", "burst": "III", "cls": "Attacker", "stars": 1, "skillCur": "7/7/7", "skillTarget": "10/10/7", "cube": "Bastion", "doll": "None", "img": "", "note": "Primary Campaign Auto wave-clear • OL Priority #1" },
-  { "name": "Asuka", "mfg": "Abnormal", "el": "Fire", "burst": "III", "cls": "Attacker", "stars": 0, "skillCur": "7/7/7", "skillTarget": "10/10/10", "cube": "Resilience", "doll": "None", "img": "", "note": "Strong Fire DPS • OL Priority #2" },
-  { "name": "Naga", "mfg": "Missilis", "el": "Electric", "burst": "II", "cls": "Supporter", "stars": 0, "skillCur": "7/4/4", "skillTarget": "10/10/7", "cube": "Assault / Resilience", "doll": "None", "img": "", "note": "Best Crown partner (constant heal triggers S2 + Core DMG)" },
-  { "name": "Privaty", "mfg": "Elysion", "el": "Water", "burst": "III", "cls": "Attacker", "stars": 2, "skillCur": "7/5/7", "skillTarget": "7/5/7 (Treasure)", "cube": "Resilience", "doll": "None", "img": "", "note": "2★ ready! Push Bond 30 + AR SR Doll 15 for Treasure" },
-  { "name": "Helm", "mfg": "Elysion", "el": "Water", "burst": "III", "cls": "Attacker", "stars": 0, "skillCur": "4/4/4", "skillTarget": "10/10/10 (at 2★)", "cube": "Resilience", "doll": "SR", "img": "", "note": "SR Sniper Doll equipped • Waiting for 2★ SSS Treasure" },
-  { "name": "Laplace: Ultimate Hero", "mfg": "Missilis", "el": "Wind", "burst": "III", "cls": "Attacker", "stars": 0, "skillCur": "4/4/4", "skillTarget": "10/7/10", "cube": "Adjutant / Onslaught", "doll": "None", "img": "", "note": "SS Bossing DPS • Missilis Tower & Raid carry" },
-  { "name": "Sin: Swift Bunny", "mfg": "Missilis", "el": "Water", "burst": "III", "cls": "Attacker", "stars": 0, "skillCur": "4/4/4", "skillTarget": "7/7/7 -> 10/10/7", "cube": "Onslaught", "doll": "None", "img": "", "note": "S-Tier Story AoE • Missilis Tower & Water-weak Bosses" },
-  { "name": "Milk: Blooming Bunny", "mfg": "Tetra", "el": "Iron", "burst": "III", "cls": "Attacker", "stars": 0, "skillCur": "4/4/7", "skillTarget": "7/7/10", "cube": "Onslaught", "doll": "None", "img": "", "note": "S-Tier Iron Pierce DPS • Tetra Tower & Bossing" },
-  { "name": "Bready: Santa Stollen", "mfg": "Tetra", "el": "Wind", "burst": "II", "cls": "Supporter", "stars": 0, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "Resilience", "doll": "None", "img": "", "note": "Winter Limited 2026 • S-Tier Boss & PvP • Tetra Tower B2" },
-  { "name": "Brid: Silent Track", "mfg": "Elysion", "el": "Wind", "burst": "II", "cls": "Supporter", "stars": 0, "skillCur": "4/4/4", "skillTarget": "4/4/4 (4/7/7 Raid)", "cube": "Resilience", "doll": "None", "img": "", "note": "S-Tier Wind Raid B2 Buffer • Elysion Tower 20s B2" },
-  { "name": "Moran", "mfg": "Tetra", "el": "Electric", "burst": "I", "cls": "Defender", "stars": 0, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "Vigor / Quantum", "doll": "None", "img": "", "note": "#1 PvP P1 Front Tank • Strong Treasure later" },
-  { "name": "Blanc", "mfg": "Tetra", "el": "Wind", "burst": "II", "cls": "Supporter", "stars": 1, "skillCur": "4/4/7", "skillTarget": "4/7/10", "cube": "Vigor / Resilience", "doll": "None", "img": "", "note": "PvP 10s Indomitability • Needs Rouge/Noir for PvE" },
-  { "name": "Centi", "mfg": "Missilis", "el": "Iron", "burst": "II", "cls": "Defender", "stars": 3, "skillCur": "5/5/5", "skillTarget": "5/5/5", "cube": "Onslaught / Quantum", "doll": "None", "img": "", "note": "Fast RL PvP Burst battery • 3★ MLB" },
-  { "name": "Jackal", "mfg": "Missilis", "el": "Iron", "burst": "I", "cls": "Defender", "stars": 0, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "Quantum / Onslaught", "doll": "None", "img": "", "note": "Fastest PvP Burst generator • Always place at P5" },
-  { "name": "Noise", "mfg": "Tetra", "el": "Electric", "burst": "I", "cls": "Supporter", "stars": 1, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "Vigor / Quantum", "doll": "None", "img": "", "note": "Self-healing P1 Tank for SP Arena Team 2" },
-  { "name": "Trina", "mfg": "Missilis", "el": "Electric", "burst": "II", "cls": "Supporter", "stars": 0, "skillCur": "4/4/4", "skillTarget": "4/4/7", "cube": "Quantum / Assault", "doll": "None", "img": "", "note": "S-Tier PvP • 20s RL B2 Healer & Electric buffer" },
-  { "name": "Rumani", "mfg": "Tetra", "el": "Fire", "burst": "I", "cls": "Supporter", "stars": 0, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "Quantum / Onslaught", "doll": "None", "img": "", "note": "S-Tier PvP • 20s RL Burst battery + CP boost" },
-  { "name": "Drake", "mfg": "Missilis", "el": "Fire", "burst": "III", "cls": "Attacker", "stars": 2, "skillCur": "5/5/5", "skillTarget": "7/7/7 (Treasure)", "cube": "Assault", "doll": "None", "img": "", "note": "2★ ready! Equip Blue SG Doll -> Purple SG Doll for Treasure" },
-  { "name": "Laplace", "mfg": "Missilis", "el": "Iron", "burst": "III", "cls": "Attacker", "stars": 1, "skillCur": "5/5/5", "skillTarget": "5/5/5", "cube": "Onslaught", "doll": "None", "img": "", "note": "SP Arena Team 2 RL + Iron Raid sub-DPS" },
-  { "name": "Sugar", "mfg": "Tetra", "el": "Iron", "burst": "III", "cls": "Attacker", "stars": 0, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "Assault", "doll": "None", "img": "", "note": "Tetra Tower & Shotgun Raid sub-DPS" },
-  { "name": "Maxwell", "mfg": "Missilis", "el": "Iron", "burst": "III", "cls": "Attacker", "stars": 3, "skillCur": "5/5/5", "skillTarget": "7/5/7", "cube": "Onslaught", "doll": "None", "img": "", "note": "P5 Off-burst ATK/Charge Speed buffer • 3★ MLB" },
-  { "name": "Alice", "mfg": "Tetra", "el": "Fire", "burst": "III", "cls": "Attacker", "stars": 0, "skillCur": "4/4/4", "skillTarget": "10/4/10 (Late)", "cube": "Resilience / Onslaught", "doll": "None", "img": "", "note": "Endgame Fire monster once full OL (Charge Spd + Ammo)" },
-  { "name": "Privaty: Unkind Maid", "mfg": "Elysion", "el": "Electric", "burst": "III", "cls": "Attacker", "stars": 0, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "Assault", "doll": "None", "img": "", "note": "A-Tier Bossing Electric SG • Gravedigger EX & Crystal Chamber" },
-  { "name": "Dorothy", "mfg": "Pilgrim", "el": "Water", "burst": "I", "cls": "Supporter", "stars": 1, "skillCur": "5/5/5", "skillTarget": "5/5/5", "cube": "Resilience", "doll": "None", "img": "", "note": "Pilgrim Tower B1 & Solo Raid Team 3" },
-  { "name": "Volume", "mfg": "Tetra", "el": "Wind", "burst": "I", "cls": "Supporter", "stars": 0, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "Resilience", "doll": "None", "img": "", "note": "20s CDR B1 for Tetra Tower until Rouge / Anis: Star" },
-  { "name": "Rupee", "mfg": "Tetra", "el": "Iron", "burst": "II", "cls": "Attacker", "stars": 0, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "Resilience", "doll": "None", "img": "", "note": "Backup 20s B2 for Tetra Tower / Raid" },
-  { "name": "Emma", "mfg": "Elysion", "el": "Fire", "burst": "I", "cls": "Supporter", "stars": 1, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "Vigor", "doll": "None", "img": "", "note": "Temp Elysion Tower B1 (replace with D: Killer Wife later)" },
-  { "name": "Diesel", "mfg": "Elysion", "el": "Wind", "burst": "II", "cls": "Defender", "stars": 1, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "Bastion", "doll": "None", "img": "", "note": "Elysion Tower Tank" },
-  { "name": "Pepper", "mfg": "Missilis", "el": "Wind", "burst": "I", "cls": "Supporter", "stars": 1, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "Resilience", "doll": "None", "img": "", "note": "20s B1 Healer for Solo Raid Team 2" },
-  { "name": "Guillotine", "mfg": "Elysion", "el": "Electric", "burst": "III", "cls": "Attacker", "stars": 0, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "Bastion", "doll": "None", "img": "", "note": "Elysion Tower sub-DPS" },
-  { "name": "Isabel", "mfg": "Pilgrim", "el": "Electric", "burst": "III", "cls": "Attacker", "stars": 0, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "Assault", "doll": "None", "img": "", "note": "Pilgrim Tower filler" },
-  { "name": "Rei", "mfg": "Tetra", "el": "Water", "burst": "I", "cls": "Defender", "stars": 3, "skillCur": "1/1/1", "skillTarget": "1/1/1", "cube": "None", "doll": "None", "img": "", "note": "3★ MLB (160 Wall clear)" },
-  { "name": "Yan", "mfg": "Tetra", "el": "Fire", "burst": "I", "cls": "Supporter", "stars": 3, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "None", "doll": "None", "img": "", "note": "3★ MLB (160 Wall clear)" },
-  { "name": "Anis (SR)", "mfg": "Tetra", "el": "Iron", "burst": "II", "cls": "Defender", "stars": 2, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "Quantum", "doll": "None", "img": "", "note": "Top-tier budget RL PvP burst battery" },
-  { "name": "N102 (SR)", "mfg": "Missilis", "el": "Water", "burst": "I", "cls": "Supporter", "stars": 2, "skillCur": "1/1/1", "skillTarget": "1/1/1", "cube": "None", "doll": "None", "img": "", "note": "20s B1 for Solo Raid Team 5" },
-  { "name": "Anne: Miracle Fairy", "mfg": "Missilis", "el": "Wind", "burst": "II", "cls": "Supporter", "stars": 0, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "None", "doll": "None", "img": "", "note": "Old Winter Limited • Niche PvP revive" },
-  { "name": "Mary", "mfg": "Tetra", "el": "Water", "burst": "I", "cls": "Supporter", "stars": 1, "skillCur": "1/1/1", "skillTarget": "1/1/1", "cube": "None", "doll": "None", "img": "", "note": "Bench" },
-  { "name": "Exia", "mfg": "Tetra", "el": "Electric", "burst": "I", "cls": "Supporter", "stars": 1, "skillCur": "1/1/1", "skillTarget": "1/1/1", "cube": "None", "doll": "None", "img": "", "note": "Bench (low priority Treasure)" },
-  { "name": "D", "mfg": "Elysion", "el": "Wind", "burst": "III", "cls": "Attacker", "stars": 1, "skillCur": "1/1/1", "skillTarget": "1/1/1", "cube": "None", "doll": "None", "img": "", "note": "Bench" },
-  { "name": "Frima", "mfg": "Tetra", "el": "Iron", "burst": "I", "cls": "Supporter", "stars": 0, "skillCur": "1/1/1", "skillTarget": "1/1/1", "cube": "None", "doll": "None", "img": "", "note": "Bench" },
-  { "name": "Elegg", "mfg": "Missilis", "el": "Electric", "burst": "II", "cls": "Supporter", "stars": 0, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "None", "doll": "None", "img": "", "note": "Instant start Burst utility for Raid" },
-  { "name": "Novel", "mfg": "Tetra", "el": "Iron", "burst": "II", "cls": "Defender", "stars": 0, "skillCur": "4/4/4", "skillTarget": "4/4/4", "cube": "None", "doll": "None", "img": "", "note": "Boss Damage Taken debuffer" },
-  { "name": "Brid", "mfg": "Elysion", "el": "Water", "burst": "III", "cls": "Attacker", "stars": 2, "skillCur": "1/1/1", "skillTarget": "1/1/1", "cube": "None", "doll": "None", "img": "", "note": "Bench" },
-  { "name": "Eunhwa", "mfg": "Elysion", "el": "Fire", "burst": "II", "cls": "Attacker", "stars": 2, "skillCur": "1/1/1", "skillTarget": "1/1/1", "cube": "None", "doll": "None", "img": "", "note": "Bench" },
-  { "name": "Crow", "mfg": "Missilis", "el": "Fire", "burst": "III", "cls": "Attacker", "stars": 2, "skillCur": "1/1/1", "skillTarget": "1/1/1", "cube": "None", "doll": "None", "img": "", "note": "Bench" },
-  { "name": "Yulha", "mfg": "Tetra", "el": "Fire", "burst": "III", "cls": "Attacker", "stars": 0, "skillCur": "1/1/1", "skillTarget": "1/1/1", "cube": "None", "doll": "None", "img": "", "note": "Bench" }
+ {
+  "name": "Liter",
+  "stars": 3,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "#1 Burst I CDR & Cover Repair • 3★ MLB"
+ },
+ {
+  "name": "Naga",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Best Crown partner (constant heal triggers S2 + Core DMG)"
+ },
+ {
+  "name": "Emma",
+  "stars": 1,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Temp Elysion Tower B1 (replace with D: Killer Wife later)"
+ },
+ {
+  "name": "Dorothy",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Pilgrim Tower B1 & Solo Raid Team 3"
+ },
+ {
+  "name": "Noise",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Self-healing P1 Tank for SP Arena Team 2"
+ },
+ {
+  "name": "Yan",
+  "stars": 3,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "3★ MLB (160 Wall clear)"
+ },
+ {
+  "name": "Pepper",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "20s B1 Healer for Solo Raid Team 2"
+ },
+ {
+  "name": "Trina",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "S-Tier PvP • 20s RL B2 Healer & Electric buffer"
+ },
+ {
+  "name": "Brid: Silent Track",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "S-Tier Wind Raid B2 Buffer • Elysion Tower 20s B2"
+ },
+ {
+  "name": "Anne: Miracle Fairy",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Old Winter Limited • Niche PvP revive"
+ },
+ {
+  "name": "Admi",
+  "stars": 1,
+  "doll": "None",
+  "dollLv": 0,
+  "note": ""
+ },
+ {
+  "name": "Mary",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Bench"
+ },
+ {
+  "name": "Exia",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Bench (low priority Treasure)"
+ },
+ {
+  "name": "Frima",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Bench"
+ },
+ {
+  "name": "Cocoa",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": ""
+ },
+ {
+  "name": "Elegg",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Instant start Burst utility for Raid"
+ },
+ {
+  "name": "Crown",
+  "stars": 0,
+  "doll": "R",
+  "dollLv": 15,
+  "note": "#1 Burst II in game • Priority MG Doll R -> SR"
+ },
+ {
+  "name": "Centi",
+  "stars": 3,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Fast RL PvP Burst battery • 3★ MLB"
+ },
+ {
+  "name": "Blanc",
+  "stars": 1,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "PvP 10s Indomitability • Needs Rouge/Noir for PvE"
+ },
+ {
+  "name": "Moran",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "#1 PvP P1 Front Tank • Strong Treasure later"
+ },
+ {
+  "name": "Diesel",
+  "stars": 1,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Elysion Tower Tank"
+ },
+ {
+  "name": "Poli",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": ""
+ },
+ {
+  "name": "Jackal",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Fastest PvP Burst generator • Always place at P5"
+ },
+ {
+  "name": "Rumani",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "S-Tier PvP • 20s RL Burst battery + CP boost"
+ },
+ {
+  "name": "Rei",
+  "stars": 3,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "3★ MLB (160 Wall clear)"
+ },
+ {
+  "name": "Crow",
+  "stars": 2,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Bench"
+ },
+ {
+  "name": "Novel",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Boss Damage Taken debuffer"
+ },
+ {
+  "name": "Yuni",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": ""
+ },
+ {
+  "name": "Helm",
+  "stars": 0,
+  "doll": "SR",
+  "dollLv": 15,
+  "note": "SR Sniper Doll equipped • Waiting for 2★ SSS Treasure"
+ },
+ {
+  "name": "Asuka",
+  "stars": 1,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Strong Fire DPS • OL Priority #2"
+ },
+ {
+  "name": "Modernia",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Primary Campaign Auto wave-clear • OL Priority #1"
+ },
+ {
+  "name": "Privaty",
+  "stars": 2,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "2★ ready! Push Bond 30 + AR SR Doll 15 for Treasure"
+ },
+ {
+  "name": "Laplace: Ultimate Hero",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "SS Bossing DPS • Missilis Tower & Raid carry"
+ },
+ {
+  "name": "Drake",
+  "stars": 2,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "2★ ready! Equip Blue SG Doll -> Purple SG Doll for Treasure"
+ },
+ {
+  "name": "Milk: Blooming Bunny",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "S-Tier Iron Pierce DPS • Tetra Tower & Bossing"
+ },
+ {
+  "name": "Alice",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Endgame Fire monster once full OL (Charge Spd + Ammo)"
+ },
+ {
+  "name": "Sin: Swift Bunny",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "S-Tier Story AoE • Missilis Tower & Water-weak Bosses"
+ },
+ {
+  "name": "Maxwell",
+  "stars": 3,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "P5 Off-burst ATK/Charge Speed buffer • 3★ MLB"
+ },
+ {
+  "name": "Laplace",
+  "stars": 1,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "SP Arena Team 2 RL + Iron Raid sub-DPS"
+ },
+ {
+  "name": "Brid",
+  "stars": 2,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Bench"
+ },
+ {
+  "name": "Sugar",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Tetra Tower & Shotgun Raid sub-DPS"
+ },
+ {
+  "name": "Privaty: Unkind Maid",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "A-Tier Bossing Electric SG • Gravedigger EX & Crystal Chamber"
+ },
+ {
+  "name": "Bready: Santa Stollen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Winter Limited 2026 • S-Tier Boss & PvP • Tetra Tower B2"
+ },
+ {
+  "name": "Eunhwa",
+  "stars": 2,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Bench"
+ },
+ {
+  "name": "Isabel",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Pilgrim Tower filler"
+ },
+ {
+  "name": "Julia",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": ""
+ },
+ {
+  "name": "D",
+  "stars": 1,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Bench"
+ },
+ {
+  "name": "Rupee",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Backup 20s B2 for Tetra Tower / Raid"
+ },
+ {
+  "name": "Yulha",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Bench"
+ },
+ {
+  "name": "Volume",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "20s CDR B1 for Tetra Tower until Rouge / Anis: Star"
+ },
+ {
+  "name": "Soline",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": ""
+ },
+ {
+  "name": "Epinel",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": ""
+ },
+ {
+  "name": "Guillotine",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0,
+  "note": "Elysion Tower sub-DPS"
+ }
 ]

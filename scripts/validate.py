@@ -29,23 +29,43 @@ SKILL = re.compile(r"^\d+/\d+/\d+")
 
 roster = load("roster.json"); squads = load("squads.json"); gear = load("gear.json")
 wish = load("wishlist.json"); pri = load("priorities.json", required=False); prof = load("profile.json")
+catalog = load("catalog.json"); cubes = load("cubes.json", required=False)
+
+cat = {}
+if isinstance(catalog, list):
+    for c in catalog:
+        n = c.get("name", "?")
+        if n in cat: err(f"catalog: duplicate '{n}'")
+        cat[n] = c
+        if c.get("el") not in EL: err(f"catalog {n}: el '{c.get('el')}'")
+        if c.get("mfg") not in MFG: (warn if c.get("mfg") is None else err)(f"catalog {n}: mfg '{c.get('mfg')}' unknown/missing")
+        if c.get("cls") not in CLS: err(f"catalog {n}: cls '{c.get('cls')}'")
+        if c.get("burst") not in BURST: err(f"catalog {n}: burst must be I, II or III")
+        for k in ("skillBudget", "skillMax"):
+            if c.get(k) is not None and not SKILL.match(str(c[k])): err(f"catalog {n}: {k} must look like 7/4/10")
+        if c.get("skillSrc") not in ("prydwen", "estimate", "missing"): err(f"catalog {n}: skillSrc must be prydwen|estimate|missing")
+        if c.get("skillSrc") != "prydwen": warn(f"catalog {n}: skill path is {c.get('skillSrc')} (not confirmed on Prydwen)")
 
 owned = {}
 if isinstance(roster, list):
     for i, u in enumerate(roster):
         n = u.get("name", f"#{i}")
-        for k in ["name", "mfg", "el", "burst", "cls", "stars", "skillCur", "skillTarget", "cube", "doll", "img", "note"]:
+        for k in ["name", "stars", "doll", "dollLv", "note"]:
             if k not in u: err(f"roster {n}: missing '{k}'")
         if n in owned: err(f"roster: duplicate name '{n}'")
         owned[n] = u
-        if u.get("el") not in EL: err(f"roster {n}: el '{u.get('el')}' not in {sorted(EL)}")
-        if u.get("mfg") not in MFG: err(f"roster {n}: mfg '{u.get('mfg')}' not in {sorted(MFG)}")
-        if u.get("cls") not in CLS: err(f"roster {n}: cls '{u.get('cls')}'")
-        if u.get("burst") not in BURST: err(f"roster {n}: burst must be I, II or III (got '{u.get('burst')}')")
+        if n not in cat: err(f"roster {n}: not in catalog.json (add static facts there; SSR only)")
         if not (isinstance(u.get("stars"), int) and 0 <= u["stars"] <= 3): err(f"roster {n}: stars must be an integer 0-3")
-        for k in ["skillCur", "skillTarget"]:
-            if not SKILL.match(str(u.get(k, ""))): err(f"roster {n}: {k} must start like 7/5/7 (got '{u.get(k)}')")
         if u.get("doll") not in DOLL: err(f"roster {n}: doll '{u.get('doll')}' not in {sorted(DOLL)}")
+        if not (isinstance(u.get("dollLv"), int) and 0 <= u["dollLv"] <= 15): err(f"roster {n}: dollLv must be 0-15")
+        for k in ("mfg", "el", "burst", "cls", "skillCur", "skillTarget", "cube"):
+            if k in u: err(f"roster {n}: '{k}' belongs elsewhere (catalog.json or cubes.json)")
+
+if isinstance(cubes, list):
+    for c in cubes:
+        if len(c.get("members", [])) > c.get("slots", 0): err(f"cubes {c.get('name')}: more members than slots")
+        for m in c.get("members", []):
+            if m not in owned: err(f"cubes {c.get('name')}: '{m}' not in roster")
 
 if isinstance(squads, list):
     ids = set()
@@ -67,14 +87,14 @@ if isinstance(gear, list):
     seen = {}
     for g in gear:
         n = g.get("name", "?")
-        if g.get("cls") not in CLS: err(f"gear {n}: cls '{g.get('cls')}'")
+        if "cls" in g: err(f"gear {n}: remove 'cls' (derived from catalog.json)")
         sl = g.get("slots", [])
         if len(sl) != 4 or any(x not in TIER for x in sl): err(f"gear {n}: slots must be 4 of {sorted(TIER)}")
-        key = (g.get("cls"), g.get("rank"))
-        if key in seen: err(f"gear {n}: rank {g.get('rank')} already used by {seen[key]} in {g.get('cls')}")
+        gc = cat.get(n, {}).get("cls")
+        key = (gc, g.get("rank"))
+        if key in seen: err(f"gear {n}: rank {g.get('rank')} already used by {seen[key]} in {gc}")
         seen[key] = n
         if n not in owned: warn(f"gear {n}: not in roster")
-        elif owned[n]["cls"] != g.get("cls"): warn(f"gear {n}: class {g.get('cls')} differs from roster class {owned[n]['cls']}")
 
 if isinstance(wish, dict):
     if set(wish) != {"Pilgrim / Over-Spec", "Elysion", "Missilis", "Tetra"}: err(f"wishlist: keys must be Pilgrim / Over-Spec, Elysion, Missilis, Tetra (got {list(wish)})")
@@ -84,14 +104,11 @@ if isinstance(wish, dict):
             if "name" not in it or "note" not in it: err(f"wishlist {k}: each item needs name and note")
 
 if isinstance(pri, dict):
-    for it in pri.get("limitBreak", []):
-        if it.get("name") not in owned: warn(f"priorities limitBreak: '{it.get('name')}' not in roster")
-        if not (isinstance(it.get("toStars"), int) and 1 <= it["toStars"] <= 3): err(f"priorities limitBreak {it.get('name')}: toStars must be 1-3")
     for it in pri.get("treasure", []):
         if it.get("name") not in owned: warn(f"priorities treasure: '{it.get('name')}' not in roster")
         if not it.get("steps"): err(f"priorities treasure {it.get('name')}: needs steps")
         for st in it.get("steps", []):
-            if "label" not in st or ("minStars" not in st and "done" not in st): err(f"priorities treasure {it.get('name')}: each step needs label and minStars or done")
+            if "label" not in st or ("minStars" not in st and "done" not in st and "minDollLv" not in st): err(f"priorities treasure {it.get('name')}: each step needs label and minStars or done")
 
 if isinstance(prof, dict) and not re.match(r"^\d{4}-\d{2}-\d{2}$", str(prof.get("lastUpdated", ""))): err("profile.json: lastUpdated must be YYYY-MM-DD")
 
