@@ -12,152 +12,82 @@
    "Naga"
   ],
   "note": "Default daily setup: Naga sits off-burst at P5, healing constantly to proc Crown's S2 ATK buff + boosting Core DMG.",
-  "swaps": [
-   {
-    "pos": 5,
-    "with": "Privaty",
-    "why": "Wave clear and stun"
-   }
-  ]
- },
- {
-  "id": "ex_chatterbox",
-  "cat": "pve",
-  "title": "Special Interception (EX) — Chatterbox",
-  "badge": "Shield team",
-  "members": [
-   "Liter",
-   "Centi",
-   "Modernia",
-   "Drake",
-   "Laplace"
-  ],
-  "note": "Centi is the core: her shield blocks the punch. Do not destroy the core (it triggers enrage). Leave one missile launcher alive, keep Laplace in P5 and do not put a Scarlet/Viper-type unit in P3. Drake or Sugar clear the red circles.",
-  "swaps": [
-   {
-    "pos": 4,
-    "with": "Sugar",
-    "why": "Alternative red-circle breaker"
-   },
-   {
-    "pos": 2,
-    "with": "Poli",
-    "why": "Shield alternative (do not combine with Modernia)"
-   },
-   {
-    "pos": 1,
-    "with": "Dorothy",
-    "why": "Only together with Privaty"
-   }
-  ]
+  "swaps": []
  },
  {
   "id": "ex_blacksmith",
   "cat": "pve",
   "title": "Special Interception (EX) — Blacksmith",
-  "badge": "Healer team",
+  "badge": "EX Boss",
   "members": [
    "Liter",
-   "Centi",
+   "Crown",
+   "Sin: Swift Bunny",
    "Modernia",
-   "Drake",
-   "Helm"
+   "Naga"
   ],
-  "note": "Needs 1 CDR buffer (Liter), 1 healer (Helm) and 3 DPS. Aim at the core, kill bombs fast, Liter's cover repair offsets the machine gun. Helm is best from the second burst rotation.",
-  "swaps": [
-   {
-    "pos": 2,
-    "with": "Rupee",
-    "why": "Alternative B2"
-   },
-   {
-    "pos": 4,
-    "with": "Laplace",
-    "why": "Alternative DPS"
-   },
-   {
-    "pos": 5,
-    "with": "Noise",
-    "why": "Taunt team (manual: i-frame bombs)"
-   },
-   {
-    "pos": 1,
-    "with": "Dorothy",
-    "why": "Only together with Privaty"
-   }
-  ]
+  "note": "Team set by the owner.",
+  "swaps": []
+ },
+ {
+  "id": "ex_chatterbox",
+  "cat": "pve",
+  "title": "Special Interception (EX) — Chatterbox",
+  "badge": "EX Boss",
+  "members": [
+   "Liter",
+   "Crown",
+   "Milk: Blooming Bunny",
+   "Maxwell",
+   "Naga"
+  ],
+  "note": "Team set by the owner.",
+  "swaps": []
  },
  {
   "id": "ex_modernia",
   "cat": "pve",
-  "title": "Special Interception (EX) — Modernia / Alteisen Train",
-  "badge": "Alice team",
+  "title": "Special Interception (EX) — Modernia",
+  "badge": "EX Boss",
   "members": [
    "Liter",
-   "Admi",
-   "Alice",
-   "Modernia",
-   "Drake"
+   "Crown",
+   "Asuka",
+   "Milk: Blooming Bunny",
+   "Naga"
   ],
-  "note": "Same core works for both bosses: Alice (core, Fire = Alteisen weakness) with Admi's reload speed, Modernia as B3 DPS. Alteisen: break turrets, then hit the red-circle QTE or the laser wipes the team. Modernia: break at most one wing and kill the core first; add Helm for the 3rd+ rotation (machine gun is unavoidable).",
-  "swaps": [
-   {
-    "pos": 5,
-    "with": "Helm",
-    "why": "Healer for Modernia 3rd+ rotation"
-   },
-   {
-    "pos": 2,
-    "with": "Diesel",
-    "why": "Alteisen Diesel team (with Maxwell at P4)"
-   },
-   {
-    "pos": 4,
-    "with": "Maxwell",
-    "why": "Alteisen Diesel/Makima team"
-   },
-   {
-    "pos": 5,
-    "with": "Noise",
-    "why": "Taunt team (manual)"
-   }
-  ]
+  "note": "Team set by the owner.",
+  "swaps": []
+ },
+ {
+  "id": "ex_alteisen",
+  "cat": "pve",
+  "title": "Special Interception (EX) — Alteisen Mk.VI (Train)",
+  "badge": "EX Boss",
+  "members": [
+   "Liter",
+   "Crown",
+   "Milk: Blooming Bunny",
+   "Modernia",
+   "Naga"
+  ],
+  "note": "Team set by the owner.",
+  "swaps": []
  },
  {
   "id": "ex_gravedigger",
   "cat": "pve",
   "title": "Special Interception (EX) — Grave Digger",
-  "badge": "Shotgun team",
+  "badge": "EX Boss",
   "members": [
    "Liter",
-   "Rupee",
-   "Sugar",
-   "Drake",
-   "Modernia"
+   "Crown",
+   "Laplace: Ultimate Hero",
+   "Privaty: Unkind Maid",
+   "Naga"
   ],
-  "note": "Use shotguns (Sugar, Drake) for burst generation and red circles; Modernia clears missiles manually. At least one CDR buffer (Liter). Hold damage near phase changes so full burst is up at phase 3.",
-  "swaps": [
-   {
-    "pos": 2,
-    "with": "Admi",
-    "why": "Scarlet-reload style B2"
-   },
-   {
-    "pos": 4,
-    "with": "Volume",
-    "why": "Shotgun alternative"
-   },
-   {
-    "pos": 3,
-    "with": "Isabel",
-    "why": "Shotgun Isabel team"
-   },
-   {
-    "pos": 5,
-    "with": "Privaty",
-    "why": "Reload team (Dorothy needs Privaty)"
-   }
-  ]
+  "note": "Team set by the owner.",
+  "swaps": []
  },
  {
   "id": "arena1",
@@ -165,30 +95,14 @@
   "title": "Rookie Arena (1 Team)",
   "badge": "PvP 1-Team",
   "members": [
-   "Blanc",
    "Noise",
-   "Alice",
-   "Anne: Miracle Fairy",
+   "Centi",
+   "Privaty",
+   "Laplace: Ultimate Hero",
    "Jackal"
   ],
-  "note": "Single team: Alice-style comp with Noise as healer and Anne as reviver (Nikke.gg: Alice needs Noise/Noah/Rapunzel support). Jackal in P5 helps against defending shotguns. Swap to Centi for the same slot.",
-  "swaps": [
-   {
-    "pos": 5,
-    "with": "Centi",
-    "why": "Alternative battery"
-   },
-   {
-    "pos": 1,
-    "with": "Moran",
-    "why": "Alternative tank"
-   },
-   {
-    "pos": 4,
-    "with": "Trina",
-    "why": "Heal instead of revive"
-   }
-  ]
+  "note": "Strict P1 to P5 order.",
+  "swaps": []
  },
  {
   "id": "arena3_1",
@@ -196,35 +110,14 @@
   "title": "Special Arena — Team 1",
   "badge": "PvP Anchor",
   "members": [
-   "Jackal",
-   "Anne: Miracle Fairy",
+   "Noise",
    "Centi",
-   "Diesel",
-   "Modernia"
+   "Privaty",
+   "Laplace: Ultimate Hero",
+   "Jackal"
   ],
-  "note": "Speed team (Prydwen's 2RL Jackal archetype without Scarlet): Jackal P1 is the fastest burst generator, Anne revives, Centi is a clip RL battery, Modernia is the AoE nuke. Aim for 3RL or faster; a CP gap matters more than any comp.",
-  "swaps": [
-   {
-    "pos": 4,
-    "with": "Anis (SR)",
-    "why": "Prydwen's usual third Burst II battery"
-   },
-   {
-    "pos": 4,
-    "with": "Rumani",
-    "why": "Alternative battery"
-   },
-   {
-    "pos": 5,
-    "with": "Privaty",
-    "why": "Stun to protect your damage"
-   },
-   {
-    "pos": 5,
-    "with": "Drake",
-    "why": "Alternative nuke"
-   }
-  ]
+  "note": "Strict P1 to P5 order.",
+  "swaps": []
  },
  {
   "id": "arena3_2",
@@ -232,30 +125,14 @@
   "title": "Special Arena — Team 2",
   "badge": "PvP Fast Gen",
   "members": [
+   "Moran",
    "Blanc",
-   "Noise",
-   "Alice",
    "Trina",
-   "Privaty"
+   "Milk: Blooming Bunny",
+   "Rumani"
   ],
-  "note": "Alice single-target team (Nikke.gg: Alice needs defensive support). Blanc P1 gives indomitability and a damage debuff, Noise heals and buffs max HP, Trina is a Burst II battery, Privaty stuns to protect Alice. Strong against Scarlet-less teams, weak to fast burst.",
-  "swaps": [
-   {
-    "pos": 1,
-    "with": "Moran",
-    "why": "Alternative tank"
-   },
-   {
-    "pos": 4,
-    "with": "Emma",
-    "why": "Attack healer"
-   },
-   {
-    "pos": 5,
-    "with": "Helm",
-    "why": "Alternative support"
-   }
-  ]
+  "note": "Strict P1 to P5 order.",
+  "swaps": []
  },
  {
   "id": "arena3_3",
@@ -263,25 +140,14 @@
   "title": "Special Arena — Team 3",
   "badge": "PvP High CP",
   "members": [
-   "Liter",
-   "Crown",
-   "Naga",
-   "Asuka",
-   "Laplace: Ultimate Hero"
+   "Pepper",
+   "Yuni",
+   "Privaty: Unkind Maid",
+   "Drake",
+   "Laplace"
   ],
-  "note": "Third team: your highest-invested PvE units for CP. Liter buffs, Crown and Naga tank and heal, Asuka and Laplace: UH deal damage.",
-  "swaps": [
-   {
-    "pos": 4,
-    "with": "Drake",
-    "why": "Fast rocket launcher alternative"
-   },
-   {
-    "pos": 5,
-    "with": "Laplace",
-    "why": "Alternative nuke"
-   }
-  ]
+  "note": "Strict P1 to P5 order.",
+  "swaps": []
  },
  {
   "id": "tower_missilis",
