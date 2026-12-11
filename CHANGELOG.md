@@ -1,5 +1,6 @@
 # Changelog (newest first)
 
+- 2026-12-11: Rookie Arena team and Special Arena teams 1-3 rebuilt from owned units (Jackal speed team, Alice support team, PvE high-CP team) using Prydwen SP Arena and Nikke.gg arena guides (undated). Real top comps need Scarlet, Biscuit, Rapunzel or Noah.
 - 2026-12-11: Replaced the Anomaly Interception teams with 4 Special Interception (EX) teams (Chatterbox, Blacksmith, Modernia + Alteisen Train merged, Grave Digger). Swaps are now a dropdown under each slot (choice saved in this browser only). Sources: Nikke.gg special interception guides (undated).
 - 2026-12-11: Replaced the single Special Interception squad with 5 Anomaly Interception teams (Kraken, Ultra, Mirror Container, Harvester, Indivilia) built from owned units and each boss's weakness/QTE rules (Prydwen guides, Dec 2026). Campaign squad now also covers Special Interception.
 - 2026-12-10: Squads reworked: one main team per mode plus single-slot swap lines (no variant buttons, Test teams removed). Arena Team 1 now Jackal/Blanc/Centi/Anne/Privaty; Tetra tower uses Blanc; Elysion tower uses Privaty: Unkind Maid; Quiry removed from campaign/raid1 (Prydwen rates it low for PvE). Sources: Prydwen tower/campaign guides (2026-11-02), Nikke.gg tower and arena guides (undated).

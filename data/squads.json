@@ -165,23 +165,28 @@
   "title": "Rookie Arena (1 Team)",
   "badge": "PvP 1-Team",
   "members": [
-   "Jackal",
    "Blanc",
-   "Centi",
+   "Noise",
+   "Alice",
    "Anne: Miracle Fairy",
-   "Privaty"
+   "Jackal"
   ],
-  "note": "Prydwen's 2RL Scarlet/Jackal shape without Scarlet: Jackal P1 (B1), Centi + Blanc + Anne as Burst II batteries, Privaty as the Burst III nuke. Old shape was Moran P1.",
+  "note": "Single team: Alice-style comp with Noise as healer and Anne as reviver (Nikke.gg: Alice needs Noise/Noah/Rapunzel support). Jackal in P5 helps against defending shotguns. Swap to Centi for the same slot.",
   "swaps": [
    {
-    "pos": 4,
+    "pos": 5,
+    "with": "Centi",
+    "why": "Alternative battery"
+   },
+   {
+    "pos": 1,
     "with": "Moran",
-    "why": "Old front-tank setup (Moran P1 tank)"
+    "why": "Alternative tank"
    },
    {
     "pos": 4,
-    "with": "Anis (SR)",
-    "why": "Prydwen's usual 3rd Burst II battery"
+    "with": "Trina",
+    "why": "Heal instead of revive"
    }
   ]
  },
@@ -192,22 +197,32 @@
   "badge": "PvP Anchor",
   "members": [
    "Jackal",
-   "Blanc",
-   "Centi",
    "Anne: Miracle Fairy",
-   "Privaty"
+   "Centi",
+   "Diesel",
+   "Modernia"
   ],
-  "note": "Prydwen's 2RL Scarlet/Jackal shape without Scarlet: Jackal P1 (B1), Centi + Blanc + Anne as Burst II batteries, Privaty as the Burst III nuke. Old shape was Moran P1.",
+  "note": "Speed team (Prydwen's 2RL Jackal archetype without Scarlet): Jackal P1 is the fastest burst generator, Anne revives, Centi is a clip RL battery, Modernia is the AoE nuke. Aim for 3RL or faster; a CP gap matters more than any comp.",
   "swaps": [
    {
     "pos": 4,
-    "with": "Moran",
-    "why": "Old front-tank setup (Moran P1 tank)"
+    "with": "Anis (SR)",
+    "why": "Prydwen's usual third Burst II battery"
    },
    {
     "pos": 4,
-    "with": "Anis (SR)",
-    "why": "Prydwen's usual 3rd Burst II battery"
+    "with": "Rumani",
+    "why": "Alternative battery"
+   },
+   {
+    "pos": 5,
+    "with": "Privaty",
+    "why": "Stun to protect your damage"
+   },
+   {
+    "pos": 5,
+    "with": "Drake",
+    "why": "Alternative nuke"
    }
   ]
  },
@@ -217,18 +232,28 @@
   "title": "Special Arena — Team 2",
   "badge": "PvP Fast Gen",
   "members": [
+   "Blanc",
    "Noise",
+   "Alice",
    "Trina",
-   "Laplace",
-   "Drake",
-   "Rumani"
+   "Privaty"
   ],
-  "note": "4 rocket launchers + 1 shotgun for fast burst gen, Noise + Trina keep the frontline healed. Use Anis only if she is not already in Team 1.",
+  "note": "Alice single-target team (Nikke.gg: Alice needs defensive support). Blanc P1 gives indomitability and a damage debuff, Noise heals and buffs max HP, Trina is a Burst II battery, Privaty stuns to protect Alice. Strong against Scarlet-less teams, weak to fast burst.",
   "swaps": [
    {
+    "pos": 1,
+    "with": "Moran",
+    "why": "Alternative tank"
+   },
+   {
+    "pos": 4,
+    "with": "Emma",
+    "why": "Attack healer"
+   },
+   {
     "pos": 5,
-    "with": "Anis (SR)",
-    "why": "Max burst speed"
+    "with": "Helm",
+    "why": "Alternative support"
    }
   ]
  },
@@ -240,12 +265,23 @@
   "members": [
    "Liter",
    "Crown",
-   "Modernia",
+   "Naga",
    "Asuka",
    "Laplace: Ultimate Hero"
   ],
-  "note": "Leaves your highest-invested PvE gear/CP in one team and adds Laplace: UH's rocket launcher for burst gen.",
-  "swaps": []
+  "note": "Third team: your highest-invested PvE units for CP. Liter buffs, Crown and Naga tank and heal, Asuka and Laplace: UH deal damage.",
+  "swaps": [
+   {
+    "pos": 4,
+    "with": "Drake",
+    "why": "Fast rocket launcher alternative"
+   },
+   {
+    "pos": 5,
+    "with": "Laplace",
+    "why": "Alternative nuke"
+   }
+  ]
  },
  {
   "id": "tower_missilis",
