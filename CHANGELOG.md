@@ -1,5 +1,6 @@
 # Changelog (newest first)
 
+- 2026-12-11: added nikke.md (owner's plan) and recorded the Gemini workflow; data/ not yet synced to it.
 - 2026-12-11: dolls now Helm SR15; Crown, Privaty, Liter R15.
 - 2026-12-11: synced the owner's document (gear order, cubes, treasures, dolls, wishlist), trimmed notes; Priorities split into Treasures / Dolls / Cubes; tabs moved to a left sidebar.
 - 2026-12-11: All squads (campaign, 5 EX interception, 4 towers, arenas, 5 solo raid teams) set exactly as given by the owner; swaps and old notes cleared. SR units Neon and Anis are used but not tracked in the roster.

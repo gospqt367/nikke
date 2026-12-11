@@ -4,6 +4,9 @@ Personal NIKKE account tracker served by GitHub Pages (https://gospqt367.github.
 The owner asks you in chat to update their account; you edit `data/*.json` and push.
 Read `data/profile.json` (account context) before changing anything. All JSON text is English.
 
+## Owner's workflow
+The owner has Gemini maintain `nikke.md` (Vietnamese plan: squads, dolls/treasure, wishlist, gear order, cubes), then sends you `nikke.md` and `change.md`. Commit the new `nikke.md` and bring `data/*.json` in line with both files. Point out conflicts between them and `data/` instead of guessing.
+
 ## Single source of truth
 Facts live in exactly one place. Every other file refers to a Nikke by its exact `name` only.
 - `data/catalog.json` = static facts (never changes with the account).
