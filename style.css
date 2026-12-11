@@ -309,3 +309,9 @@ button { cursor: pointer; }
   background: rgba(239,68,68,.12); border: 1px solid rgba(239,68,68,.4);
   border-radius: 12px; padding: 20px; text-align: center; color: #fecaca; margin-top: 20px;
 }
+.swap-list { display: flex; flex-direction: column; gap: 4px; margin-top: 8px; }
+.swap-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 12px; color: var(--muted); }
+.swap-pos { background: var(--panel-2, #151b26); border: 1px solid var(--border, #243044); border-radius: 4px; padding: 0 5px; font-weight: 800; color: var(--text); }
+.swap-arrow { color: var(--accent); }
+.swap-row b { color: var(--text); }
+.swap-why { font-style: italic; }

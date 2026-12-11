@@ -39,7 +39,7 @@ function saveOverrides(msg = "Saved!") {
 function countLocalEdits() {
   const o = overrides;
   return Object.keys(o.rosterEdits || {}).length + (o.customRoster || []).length +
-    Object.keys(o.gearSlots || {}).length + Object.keys(o.squadActive || {}).length +
+    Object.keys(o.gearSlots || {}).length +
     Object.keys(o.wishlistEdits || {}).length;
 }
 
@@ -76,8 +76,6 @@ function applyOverrides(base, ov) {
   });
   joinUnits(data);
   data.squads.forEach(sq => {
-    const idx = ov.squadActive?.[sq.id];
-    if (typeof idx === "number" && sq.variants[idx]) sq.activeIdx = idx;
   });
   data.gearPriority.forEach(g => {
     if (ov.gearSlots?.[g.name]) g.slots = [...ov.gearSlots[g.name]];
@@ -224,11 +222,12 @@ function filterSquadCat(cat, btn) {
   renderSquads();
 }
 
-function setSquadVariant(squadId, idx) {
-  overrides.squadActive[squadId] = idx;
-  saveOverrides("Switched squad variant");
-  state = applyOverrides(repoData, overrides);
-  renderSquads();
+function swapsHTML(sq) {
+  if (!sq.swaps || !sq.swaps.length) return "";
+  return `<div class="swap-list">` + sq.swaps.map(w => {
+    const from = sq.members[w.pos - 1] || "?";
+    return `<div class="swap-row"><span class="swap-pos">P${w.pos}</span><span class="swap-from">${escHTML(from)}</span><span class="swap-arrow">⇄</span><b>${escHTML(w.with)}</b><span class="swap-why">${escHTML(w.why || "")}</span></div>`;
+  }).join("") + `</div>`;
 }
 
 function renderSquads() {
@@ -237,13 +236,7 @@ function renderSquads() {
   state.squads
     .filter(s => s.cat === currentSquadCat)
     .forEach(sq => {
-      const v = sq.variants[sq.activeIdx] || sq.variants[0];
-      const btns = sq.variants.length > 1
-        ? `<div class="scenario-group">${sq.variants.map((vr, i) =>
-            `<button class="scenario-btn ${i === sq.activeIdx ? 'active' : ''}" onclick="setSquadVariant('${sq.id}', ${i})">${vr.label}</button>`
-          ).join("")}</div>`
-        : "";
-      const cards = v.members.map((mName, idx) => {
+      const cards = sq.members.map((mName, idx) => {
         const u = findUnit(mName);
         if (!u) {
           return `<div class="nikke-card" style="opacity:.65;cursor:default">
@@ -277,10 +270,10 @@ function renderSquads() {
         <div class="squad-card">
           <div class="squad-head">
             <div class="squad-title">${sq.title} <span class="tag-mode">${sq.badge}</span></div>
-            ${btns}
           </div>
           <div class="team-row">${cards}</div>
-          <div class="squad-note">${v.note}</div>
+          ${swapsHTML(sq)}
+          <div class="squad-note">${escHTML(sq.note)}</div>
         </div>
       `);
     });
