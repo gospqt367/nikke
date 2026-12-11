@@ -7,11 +7,11 @@
   "members": [
    "Liter",
    "Crown",
-   "Modernia",
-   "Asuka",
+   "Laplace: Ultimate Hero",
+   "Milk: Blooming Bunny",
    "Naga"
   ],
-  "note": "Default daily setup: Naga sits off-burst at P5, healing constantly to proc Crown's S2 ATK buff + boosting Core DMG.",
+  "note": "Team set by the owner.",
   "swaps": []
  },
  {
@@ -22,8 +22,8 @@
   "members": [
    "Liter",
    "Crown",
+   "Laplace: Ultimate Hero",
    "Sin: Swift Bunny",
-   "Modernia",
    "Naga"
   ],
   "note": "Team set by the owner.",
@@ -52,8 +52,8 @@
   "members": [
    "Liter",
    "Crown",
-   "Asuka",
    "Milk: Blooming Bunny",
+   "Asuka",
    "Naga"
   ],
   "note": "Team set by the owner.",
@@ -67,8 +67,8 @@
   "members": [
    "Liter",
    "Crown",
+   "Laplace: Ultimate Hero",
    "Milk: Blooming Bunny",
-   "Modernia",
    "Naga"
   ],
   "note": "Team set by the owner.",
@@ -126,10 +126,10 @@
   "badge": "PvP Fast Gen",
   "members": [
    "Moran",
-   "Blanc",
    "Trina",
-   "Milk: Blooming Bunny",
-   "Rumani"
+   "Privaty: Unkind Maid",
+   "Rumani",
+   "Sin: Swift Bunny"
   ],
   "note": "Strict P1 to P5 order.",
   "swaps": []
@@ -140,11 +140,11 @@
   "title": "Special Arena — Team 3",
   "badge": "PvP High CP",
   "members": [
+   "Blanc",
+   "Anis (SR)",
    "Pepper",
-   "Yuni",
-   "Privaty: Unkind Maid",
    "Drake",
-   "Laplace"
+   "Sugar"
   ],
   "note": "Strict P1 to P5 order.",
   "swaps": []
@@ -157,23 +157,12 @@
   "members": [
    "Liter",
    "Naga",
-   "Sin: Swift Bunny",
    "Laplace: Ultimate Hero",
+   "Sin: Swift Bunny",
    "Maxwell"
   ],
-  "note": "Matches Prydwen's Missilis team (Laplace: UH, Naga, Liter). Sin clears waves, Laplace: UH melts bosses, Maxwell buffs off-burst at P5.",
-  "swaps": [
-   {
-    "pos": 2,
-    "with": "Centi",
-    "why": "Need shields"
-   },
-   {
-    "pos": 3,
-    "with": "Drake",
-    "why": "Wind-weak mobs (Sin is better vs Water-weak)"
-   }
-  ]
+  "note": "Team set by the owner.",
+  "swaps": []
  },
  {
   "id": "tower_tetra",
@@ -183,33 +172,12 @@
   "members": [
    "Volume",
    "Blanc",
+   "Bready: Santa Stollen",
    "Milk: Blooming Bunny",
-   "Alice",
-   "Sugar"
+   "Alice"
   ],
-  "note": "Nikke.gg's Tetra box: Volume (20s B1), Blanc (B2), Alice + Milk as DPS. Blanc replaces Bready from the old team.",
-  "swaps": [
-   {
-    "pos": 2,
-    "with": "Bready: Santa Stollen",
-    "why": "If Blanc is used elsewhere"
-   },
-   {
-    "pos": 5,
-    "with": "Rupee",
-    "why": "Safer 20s B2 setup"
-   },
-   {
-    "pos": 5,
-    "with": "Yulha",
-    "why": "Nikke.gg flex DPS"
-   },
-   {
-    "pos": 5,
-    "with": "Noise",
-    "why": "Nikke.gg flex"
-   }
-  ]
+  "note": "Team set by the owner.",
+  "swaps": []
  },
  {
   "id": "tower_elysion",
@@ -217,30 +185,14 @@
   "title": "Elysion Tribe Tower",
   "badge": "Elysion",
   "members": [
-   "Emma",
+   "Neon (SR)",
    "Brid: Silent Track",
-   "Privaty: Unkind Maid",
+   "Quiry: Blind Rudolph",
    "Privaty",
    "Helm"
   ],
-  "note": "Nikke.gg Elysion options use Privaty: Unkind Maid and Privaty as Burst III DPS. Emma is a temporary B1 until D: Killer Wife.",
-  "swaps": [
-   {
-    "pos": 2,
-    "with": "Diesel",
-    "why": "Tanky"
-   },
-   {
-    "pos": 3,
-    "with": "Guillotine",
-    "why": "Part-based bosses"
-   },
-   {
-    "pos": 3,
-    "with": "Quiry: Blind Rudolph",
-    "why": "Part-based bosses (Prydwen rates Quiry low for PvE)"
-   }
-  ]
+  "note": "Team set by the owner.",
+  "swaps": []
  },
  {
   "id": "tower_pilgrim",
@@ -252,90 +204,84 @@
    "Crown",
    "Modernia",
    "Isabel",
-   "Anis: Star (Target)"
+   "Empty slot (Target)"
   ],
-  "note": "Waiting on your 5th Pilgrim/Over-Spec from Wishlist or Jan 1 New Year banner.",
+  "note": "Team set by the owner.",
   "swaps": []
  },
  {
   "id": "raid1",
   "cat": "raid",
-  "title": "Solo Raid — Team 1 (Main / Fire)",
+  "title": "Solo Raid — Team 1",
   "badge": "Raid #1",
   "members": [
    "Liter",
    "Crown",
-   "Modernia",
-   "Asuka",
+   "Laplace: Ultimate Hero",
+   "Quiry: Blind Rudolph",
    "Naga"
   ],
-  "note": "Strongest team — equip your #1 gear set during Raid runs.",
+  "note": "Team set by the owner.",
   "swaps": []
  },
  {
   "id": "raid2",
   "cat": "raid",
-  "title": "Solo Raid — Team 2 (Iron / Pierce)",
+  "title": "Solo Raid — Team 2",
   "badge": "Raid #2",
   "members": [
-   "Pepper",
-   "Centi",
-   "Laplace: Ultimate Hero",
+   "Dorothy",
+   "Bready: Santa Stollen",
    "Milk: Blooming Bunny",
+   "Helm",
    "Maxwell"
   ],
-  "note": "Pepper (20s healer) + Centi shields sustain 3 strong Pierce carries.",
+  "note": "Team set by the owner.",
   "swaps": []
  },
  {
   "id": "raid3",
   "cat": "raid",
-  "title": "Solo Raid — Team 3 (Water / Core)",
+  "title": "Solo Raid — Team 3",
   "badge": "Raid #3",
   "members": [
-   "Dorothy",
-   "Diesel",
-   "Sin: Swift Bunny",
-   "Helm",
-   "Privaty"
+   "Volume",
+   "Blanc",
+   "Brid: Silent Track",
+   "Asuka",
+   "Modernia"
   ],
-  "note": "Dorothy + Privaty Last Bullet synergy + Sin Bunny & Helm.",
+  "note": "Team set by the owner.",
   "swaps": []
  },
  {
   "id": "raid4",
   "cat": "raid",
-  "title": "Solo Raid — Team 4 (Shotgun / Electric)",
+  "title": "Solo Raid — Team 4",
   "badge": "Raid #4",
   "members": [
-   "Volume",
+   "Pepper",
    "Trina",
+   "Sin: Swift Bunny",
    "Privaty: Unkind Maid",
-   "Drake",
-   "Sugar"
+   "Diesel"
   ],
-  "note": "Trina is the 20s healer with a team-wide buff. Her special buffs need Electric AR allies, so these shotguns do not get them.",
+  "note": "Team set by the owner.",
   "swaps": []
  },
  {
   "id": "raid5",
   "cat": "raid",
-  "title": "Solo Raid — Team 5 (Wind / Cleanup)",
+  "title": "Solo Raid — Team 5",
   "badge": "Raid #5",
   "members": [
-   "N102 (SR)",
-   "Brid: Silent Track",
+   "Noise",
+   "Cocoa",
+   "Admi",
    "Alice",
-   "Bready: Santa Stollen",
-   "Quiry: Blind Rudolph"
+   "Guillotine"
   ],
-  "note": "Bready buffs Wind allies (Quiry). Brid's damage-taken debuff only works on Wind-code enemies.",
-  "swaps": [
-   {
-    "pos": 5,
-    "with": "Guillotine",
-    "why": "Non-Wind filler (Prydwen rates Quiry low for PvE)"
-   }
-  ]
+  "note": "Team set by the owner.",
+  "swaps": []
  }
 ]
