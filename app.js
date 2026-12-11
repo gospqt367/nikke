@@ -20,7 +20,7 @@ let currentGearCls = "Attacker";
 let editingUnitName = null;
 
 function emptyOverrides() {
-  return { base: "", squadActive: {}, gearSlots: {}, rosterEdits: {}, customRoster: [], wishlistEdits: {} };
+  return { base: "", squadSwap: {}, gearSlots: {}, rosterEdits: {}, customRoster: [], wishlistEdits: {} };
 }
 
 function loadOverrides() {
@@ -39,7 +39,7 @@ function saveOverrides(msg = "Saved!") {
 function countLocalEdits() {
   const o = overrides;
   return Object.keys(o.rosterEdits || {}).length + (o.customRoster || []).length +
-    Object.keys(o.gearSlots || {}).length +
+    Object.keys(o.gearSlots || {}).length + Object.keys(o.squadSwap || {}).length +
     Object.keys(o.wishlistEdits || {}).length;
 }
 
@@ -222,12 +222,32 @@ function filterSquadCat(cat, btn) {
   renderSquads();
 }
 
-function swapsHTML(sq) {
-  if (!sq.swaps || !sq.swaps.length) return "";
-  return `<div class="swap-list">` + sq.swaps.map(w => {
-    const from = sq.members[w.pos - 1] || "?";
-    return `<div class="swap-row"><span class="swap-pos">P${w.pos}</span><span class="swap-from">${escHTML(from)}</span><span class="swap-arrow">⇄</span><b>${escHTML(w.with)}</b><span class="swap-why">${escHTML(w.why || "")}</span></div>`;
-  }).join("") + `</div>`;
+function slotName(sq, idx) {
+  const picked = overrides.squadSwap?.[`${sq.id}:${idx + 1}`];
+  const ok = picked && (sq.swaps || []).some(w => w.pos === idx + 1 && w.with === picked);
+  return ok ? picked : sq.members[idx];
+}
+
+function setSwap(sqId, pos, name) {
+  const sq = state.squads.find(x => x.id === sqId);
+  if (!sq) return;
+  overrides.squadSwap = overrides.squadSwap || {};
+  const key = `${sqId}:${pos}`;
+  if (name === sq.members[pos - 1]) delete overrides.squadSwap[key]; else overrides.squadSwap[key] = name;
+  saveOverrides("Swap saved in this browser");
+  renderSquads();
+  updateEditBadge();
+}
+
+function swapSelectHTML(sq, idx) {
+  const opts = (sq.swaps || []).filter(w => w.pos === idx + 1);
+  if (!opts.length) return `<div class="swap-spacer"></div>`;
+  const cur = slotName(sq, idx), main = sq.members[idx];
+  const o = (val, label) => `<option value="${escHTML(val)}" ${val === cur ? "selected" : ""}>${escHTML(label)}</option>`;
+  return `<select class="swap-select ${cur !== main ? "swapped" : ""}" aria-label="Swap P${idx + 1}" onchange="setSwap('${sq.id}', ${idx + 1}, this.value)">
+    ${o(main, `⇄ ${main} (main)`)}
+    ${opts.map(w => o(w.with, `${w.with}${w.why ? " — " + w.why : ""}`)).join("")}
+  </select>`;
 }
 
 function renderSquads() {
@@ -236,18 +256,19 @@ function renderSquads() {
   state.squads
     .filter(s => s.cat === currentSquadCat)
     .forEach(sq => {
-      const cards = sq.members.map((mName, idx) => {
+      const cards = sq.members.map((_, idx) => {
+        const mName = slotName(sq, idx);
         const u = findUnit(mName);
         if (!u) {
-          return `<div class="nikke-card" style="opacity:.65;cursor:default">
+          return `<div class="slot"><div class="nikke-card" style="opacity:.65;cursor:default">
             <div class="nc-top"><span class="pos-badge">P${idx+1}</span>${burstHTML("I")}</div>
             <div class="nc-body">
               ${avatarHTML(mName, "Electric")}
               <div class="nc-info"><div class="nc-name">${mName}</div><div class="nc-meta">${mName.includes("(Target)") ? "Target" : "Not in roster (SSR only)"}</div></div>
             </div>
-          </div>`;
+          </div>${swapSelectHTML(sq, idx)}</div>`;
         }
-        return `<div class="nikke-card el-${u.el}" onclick="openUnitModal('${u.name.replace(/'/g, "\\'")}')">
+        return `<div class="slot"><div class="nikke-card el-${u.el}" onclick="openUnitModal('${u.name.replace(/'/g, "\\'")}')">
           <div class="nc-top">
             <span class="pos-badge">P${idx+1} • <span class="mfg-dot mfg-${u.mfg}">${u.mfg}</span></span>
             ${burstHTML(u.burst)}
@@ -263,7 +284,7 @@ function renderSquads() {
             <span class="skill-tag">${skillText(u)}</span>
             ${dollHTML(u.doll)}
           </div>
-        </div>`;
+        </div>${swapSelectHTML(sq, idx)}</div>`;
       }).join("");
 
       wrap.insertAdjacentHTML("beforeend", `
@@ -272,7 +293,6 @@ function renderSquads() {
             <div class="squad-title">${sq.title} <span class="tag-mode">${sq.badge}</span></div>
           </div>
           <div class="team-row">${cards}</div>
-          ${swapsHTML(sq)}
           <div class="squad-note">${escHTML(sq.note)}</div>
         </div>
       `);

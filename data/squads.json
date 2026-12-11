@@ -2,7 +2,7 @@
  {
   "id": "campaign",
   "cat": "pve",
-  "title": "Campaign / Sim Room / Lost Sector / Special Interception",
+  "title": "Campaign / Sim Room / Lost Sector",
   "badge": "Main PvE (Auto)",
   "members": [
    "Liter",
@@ -21,142 +21,141 @@
   ]
  },
  {
-  "id": "ai_kraken",
+  "id": "ex_chatterbox",
   "cat": "pve",
-  "title": "Anomaly Interception — Kraken (Iron boss)",
-  "badge": "Weak: Wind",
+  "title": "Special Interception (EX) — Chatterbox",
+  "badge": "Shield team",
   "members": [
    "Liter",
-   "Crown",
-   "Laplace: Ultimate Hero",
-   "Quiry: Blind Rudolph",
-   "Bready: Santa Stollen"
+   "Centi",
+   "Modernia",
+   "Drake",
+   "Laplace"
   ],
-  "note": "Needs a Wind Nikke to clear the elemental QTEs (LUH, Quiry, Bready all count). Never bring Electric Nikkes: Kraken deals 300-500% extra to them. Crown's S2 beats the phase 2 back-tentacle laser. Bready buffs Wind allies.",
+  "note": "Centi is the core: her shield blocks the punch. Do not destroy the core (it triggers enrage). Leave one missile launcher alive, keep Laplace in P5 and do not put a Scarlet/Viper-type unit in P3. Drake or Sugar clear the red circles.",
   "swaps": [
    {
-    "pos": 5,
-    "with": "Blanc",
-    "why": "More survivability"
+    "pos": 4,
+    "with": "Sugar",
+    "why": "Alternative red-circle breaker"
+   },
+   {
+    "pos": 2,
+    "with": "Poli",
+    "why": "Shield alternative (do not combine with Modernia)"
+   },
+   {
+    "pos": 1,
+    "with": "Dorothy",
+    "why": "Only together with Privaty"
+   }
+  ]
+ },
+ {
+  "id": "ex_blacksmith",
+  "cat": "pve",
+  "title": "Special Interception (EX) — Blacksmith",
+  "badge": "Healer team",
+  "members": [
+   "Liter",
+   "Centi",
+   "Modernia",
+   "Drake",
+   "Helm"
+  ],
+  "note": "Needs 1 CDR buffer (Liter), 1 healer (Helm) and 3 DPS. Aim at the core, kill bombs fast, Liter's cover repair offsets the machine gun. Helm is best from the second burst rotation.",
+  "swaps": [
+   {
+    "pos": 2,
+    "with": "Rupee",
+    "why": "Alternative B2"
    },
    {
     "pos": 4,
-    "with": "Epinel",
-    "why": "Alternative Wind DPS"
-   }
-  ]
- },
- {
-  "id": "ai_ultra",
-  "cat": "pve",
-  "title": "Anomaly Interception — Ultra (Electric boss)",
-  "badge": "Weak: Iron",
-  "members": [
-   "Liter",
-   "Crown",
-   "Milk: Blooming Bunny",
-   "Naga",
-   "Maxwell"
-  ],
-  "note": "Needs an Iron Nikke for the QTEs (Liter, Crown, Milk, Maxwell). Crown's shield blocks the shockwave and poison; Naga is the best Crown flex here. Milk is a top Pierce DPS for the shelled core. Never bring Water Nikkes (extra damage taken).",
-  "swaps": [
-   {
-    "pos": 5,
     "with": "Laplace",
-    "why": "Alternative Iron DPS"
+    "why": "Alternative DPS"
    },
    {
     "pos": 5,
-    "with": "Soline",
-    "why": "Alternative Iron DPS"
-   }
-  ]
- },
- {
-  "id": "ai_mirror",
-  "cat": "pve",
-  "title": "Anomaly Interception — Mirror Container (Water boss)",
-  "badge": "Weak: Electric",
-  "members": [
-   "Moran",
-   "Crown",
-   "Isabel",
-   "Privaty: Unkind Maid",
-   "Naga"
-  ],
-  "note": "Needs an Electric Nikke for the QTEs (Moran, Isabel, Maid, Naga). Glass Slippers die to the first big hit, so open with Isabel or Maid bursts. Never bring Fire Nikkes (extra damage taken).",
-  "swaps": [
+    "with": "Noise",
+    "why": "Taunt team (manual: i-frame bombs)"
+   },
    {
     "pos": 1,
-    "with": "Noise",
-    "why": "Alternative Electric Burst I"
-   },
+    "with": "Dorothy",
+    "why": "Only together with Privaty"
+   }
+  ]
+ },
+ {
+  "id": "ex_modernia",
+  "cat": "pve",
+  "title": "Special Interception (EX) — Modernia / Alteisen Train",
+  "badge": "Alice team",
+  "members": [
+   "Liter",
+   "Admi",
+   "Alice",
+   "Modernia",
+   "Drake"
+  ],
+  "note": "Same core works for both bosses: Alice (core, Fire = Alteisen weakness) with Admi's reload speed, Modernia as B3 DPS. Alteisen: break turrets, then hit the red-circle QTE or the laser wipes the team. Modernia: break at most one wing and kill the core first; add Helm for the 3rd+ rotation (machine gun is unavoidable).",
+  "swaps": [
    {
     "pos": 5,
     "with": "Helm",
-    "why": "Neutral DPS that can break slippers"
+    "why": "Healer for Modernia 3rd+ rotation"
+   },
+   {
+    "pos": 2,
+    "with": "Diesel",
+    "why": "Alteisen Diesel team (with Maxwell at P4)"
+   },
+   {
+    "pos": 4,
+    "with": "Maxwell",
+    "why": "Alteisen Diesel/Makima team"
    },
    {
     "pos": 5,
-    "with": "Guillotine",
-    "why": "Alternative Electric DPS"
+    "with": "Noise",
+    "why": "Taunt team (manual)"
    }
   ]
  },
  {
-  "id": "ai_harvester",
+  "id": "ex_gravedigger",
   "cat": "pve",
-  "title": "Anomaly Interception — Harvester (Fire boss)",
-  "badge": "Weak: Water",
+  "title": "Special Interception (EX) — Grave Digger",
+  "badge": "Shotgun team",
   "members": [
-   "Dorothy",
-   "Crown",
-   "Privaty",
-   "Sin: Swift Bunny",
-   "Helm"
+   "Liter",
+   "Rupee",
+   "Sugar",
+   "Drake",
+   "Modernia"
   ],
-  "note": "Water Nikkes clear the second QTE and deal bonus damage. Never bring Wind Nikkes (extra damage taken). Clear mobs before bursting Helm from stage 4. Crown's shield blocks lasers and guns.",
+  "note": "Use shotguns (Sugar, Drake) for burst generation and red circles; Modernia clears missiles manually. At least one CDR buffer (Liter). Hold damage near phase changes so full burst is up at phase 3.",
   "swaps": [
+   {
+    "pos": 2,
+    "with": "Admi",
+    "why": "Scarlet-reload style B2"
+   },
+   {
+    "pos": 4,
+    "with": "Volume",
+    "why": "Shotgun alternative"
+   },
+   {
+    "pos": 3,
+    "with": "Isabel",
+    "why": "Shotgun Isabel team"
+   },
    {
     "pos": 5,
-    "with": "Brid",
-    "why": "Alternative Water DPS"
-   },
-   {
-    "pos": 1,
-    "with": "Mary",
-    "why": "Alternative Water Burst I"
-   }
-  ]
- },
- {
-  "id": "ai_indivilia",
-  "cat": "pve",
-  "title": "Anomaly Interception — Indivilia (Wind boss)",
-  "badge": "Weak: Fire",
-  "members": [
-   "Yan",
-   "Crown",
-   "Naga",
-   "Modernia",
-   "Alice"
-  ],
-  "note": "Fire Nikkes clear the QTEs and deal bonus damage (Yan, Modernia, Alice). Never bring Iron Nikkes (extra damage taken), so no Liter. Keep Alice (Pierce) at P5 and kill the kamikaze mobs and the tail early. Crown times her S2 for the phase 2 laser.",
-  "swaps": [
-   {
-    "pos": 1,
-    "with": "Emma",
-    "why": "Alternative Fire Burst I"
-   },
-   {
-    "pos": 4,
-    "with": "Asuka",
-    "why": "Alternative Fire DPS"
-   },
-   {
-    "pos": 4,
-    "with": "Drake",
-    "why": "Alternative Fire DPS"
+    "with": "Privaty",
+    "why": "Reload team (Dorothy needs Privaty)"
    }
   ]
  },
