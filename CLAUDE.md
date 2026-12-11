@@ -16,7 +16,7 @@ Facts live in exactly one place. Every other file refers to a Nikke by its exact
 | `data/catalog.json` | Static facts per **SSR** Nikke: `name, mfg, el, burst, cls, skillBudget, skillMax, skillSrc` | via join |
 | `data/roster.json` | Owned **SSR** Nikkes only: `name, stars (0-3), doll (None/R/SR/Treasure), dollLv (0-15), note, img?` | Roster, Squads, Priorities |
 | `data/cubes.json` | Harmony Cubes: `name, slots, members[], note` | Priorities |
-| `data/squads.json` | `{id, cat (pve/pvp/tower/raid), title, badge, activeIdx, variants:[{label, members[5], note}]}`. Unowned targets end with `(Target)` | Squads |
+| `data/squads.json` | `{id, cat (pve/pvp/tower/raid), title, badge, members[5], note, swaps:[{pos 1-5, with, why}]}`. One main team per squad, alternatives only as single-slot swaps (no test teams). Unowned targets end with `(Target)` | Squads |
 | `data/gear.json` | `{name, rank, slots[4 of T7-8/T9/T9M/OL], tip}`. Class is derived from the catalog; rank is unique per class | Gear Priority |
 | `data/wishlist.json` | Keys `Pilgrim / Over-Spec`, `Elysion`, `Missilis`, `Tetra`, 5 `{name, note}` each | Wishlist |
 | `data/priorities.json` | `{updated, treasure:[{name, steps:[{label, minStars} / {label, minDollLv, doll} / {label, done}], why}]}`. Order = priority | Priorities |

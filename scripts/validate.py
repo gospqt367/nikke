@@ -74,14 +74,14 @@ if isinstance(squads, list):
         if sid in ids: err(f"squads: duplicate id '{sid}'")
         ids.add(sid)
         if s.get("cat") not in CAT: err(f"squads {sid}: cat '{s.get('cat')}' not in {sorted(CAT)}")
-        v = s.get("variants") or []
-        if not v: err(f"squads {sid}: no variants")
-        if not (isinstance(s.get("activeIdx"), int) and 0 <= s["activeIdx"] < max(len(v), 1)): err(f"squads {sid}: activeIdx out of range")
-        for var in v:
-            m = var.get("members", [])
-            if len(m) != 5: err(f"squads {sid}/{var.get('label')}: needs exactly 5 members (has {len(m)})")
-            for x in m:
-                if x not in owned and "(Target)" not in x: warn(f"squads {sid}: '{x}' is not in roster (add it or mark as '(Target)')")
+        m = s.get("members", [])
+        if len(m) != 5: err(f"squads {sid}: needs exactly 5 members (has {len(m)})")
+        for x in m:
+            if x not in owned and "(Target)" not in x: warn(f"squads {sid}: '{x}' is not in roster (add it or mark as '(Target)')")
+        if not s.get("note"): err(f"squads {sid}: missing note")
+        for w in s.get("swaps", []):
+            if not (isinstance(w.get("pos"), int) and 1 <= w["pos"] <= 5) or not w.get("with"): err(f"squads {sid}: swap needs pos 1-5 and 'with'")
+            elif w["with"] not in owned and "(Target)" not in w["with"]: warn(f"squads {sid}: swap '{w['with']}' is not in roster")
 
 if isinstance(gear, list):
     seen = {}
