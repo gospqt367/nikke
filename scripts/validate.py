@@ -50,7 +50,7 @@ owned = {}
 if isinstance(roster, list):
     for i, u in enumerate(roster):
         n = u.get("name", f"#{i}")
-        for k in ["name", "stars", "doll", "dollLv", "note"]:
+        for k in ["name", "stars", "doll", "dollLv"]:
             if k not in u: err(f"roster {n}: missing '{k}'")
         if n in owned: err(f"roster: duplicate name '{n}'")
         owned[n] = u

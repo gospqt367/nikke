@@ -21,7 +21,7 @@ All JSON text is English. Nikkes are referenced by exact `name`. Keep `note`/`ti
 | Wishlist | `data/wishlist.json`: 4 groups of exactly 5 `{name, note}` |
 | Gear order and tiers | `data/gear.json`: `{name, rank, slots[Head, Chest, Gloves, Boots: T7-8/T9/T9M/OL], tip}`. Rank is unique per class |
 | Cubes | `data/cubes.json`: `{name, level?, slots, members[], note}` |
-| Stars, current dolls, new pulls | `data/roster.json` (owned SSR only): `{name, stars 0-3, doll None/R/SR/Treasure, dollLv 0-15, note}` |
+| Stars, current dolls, new pulls | `data/roster.json` (owned SSR only): `{name, stars 0-3, doll None/R/SR/Treasure, dollLv 0-15}` |
 
 Treasure steps with `minStars` / `minDollLv` tick themselves from the roster; Bond level uses `done`.
 

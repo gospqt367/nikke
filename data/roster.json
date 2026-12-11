@@ -3,378 +3,324 @@
   "name": "Liter",
   "stars": 3,
   "doll": "R",
-  "dollLv": 15,
-  "note": "#1 Burst I CDR & Cover Repair • 3★ MLB"
+  "dollLv": 15
  },
  {
   "name": "Naga",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Best Crown partner (constant heal triggers S2 + Core DMG)"
+  "dollLv": 0
  },
  {
   "name": "Emma",
   "stars": 1,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Temp Elysion Tower B1 (replace with D: Killer Wife later)"
+  "dollLv": 0
  },
  {
   "name": "Dorothy",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Pilgrim Tower B1 & Solo Raid Team 3"
+  "dollLv": 0
  },
  {
   "name": "Noise",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Self-healing P1 Tank for SP Arena Team 2"
+  "dollLv": 0
  },
  {
   "name": "Yan",
   "stars": 3,
   "doll": "None",
-  "dollLv": 0,
-  "note": "3★ MLB (160 Wall clear)"
+  "dollLv": 0
  },
  {
   "name": "Pepper",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "20s B1 Healer for Solo Raid Team 2"
+  "dollLv": 0
  },
  {
   "name": "Trina",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "S-Tier PvP • 20s RL B2 Healer • Special buffs only for Electric AR allies (Moran)"
+  "dollLv": 0
  },
  {
   "name": "Brid: Silent Track",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "S-Tier Wind Raid B2 Buffer • Elysion Tower 20s B2"
+  "dollLv": 0
  },
  {
   "name": "Anne: Miracle Fairy",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Old Winter Limited • Niche PvP revive"
+  "dollLv": 0
  },
  {
   "name": "Admi",
   "stars": 1,
   "doll": "None",
-  "dollLv": 0,
-  "note": ""
+  "dollLv": 0
  },
  {
   "name": "Mary",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Bench"
+  "dollLv": 0
  },
  {
   "name": "Exia",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Bench (low priority Treasure)"
+  "dollLv": 0
  },
  {
   "name": "Frima",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Bench"
+  "dollLv": 0
  },
  {
   "name": "Cocoa",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": ""
+  "dollLv": 0
  },
  {
   "name": "Elegg",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Instant start Burst utility for Raid"
+  "dollLv": 0
  },
  {
   "name": "Crown",
   "stars": 0,
   "doll": "R",
-  "dollLv": 15,
-  "note": "#1 Burst II in game • Priority MG Doll R -> SR"
+  "dollLv": 15
  },
  {
   "name": "Centi",
   "stars": 3,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Fast RL PvP Burst battery • 3★ MLB"
+  "dollLv": 0
  },
  {
   "name": "Blanc",
   "stars": 1,
   "doll": "None",
-  "dollLv": 0,
-  "note": "PvP 10s Indomitability • Needs Rouge/Noir for PvE"
+  "dollLv": 0
  },
  {
   "name": "Moran",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "#1 PvP P1 Front Tank • Strong Treasure later"
+  "dollLv": 0
  },
  {
   "name": "Diesel",
   "stars": 1,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Elysion Tower Tank"
+  "dollLv": 0
  },
  {
   "name": "Poli",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": ""
+  "dollLv": 0
  },
  {
   "name": "Jackal",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Fastest PvP Burst generator • Always place at P5"
+  "dollLv": 0
  },
  {
   "name": "Rumani",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "S-Tier PvP • 20s RL Burst battery + CP boost"
+  "dollLv": 0
  },
  {
   "name": "Rei",
   "stars": 3,
   "doll": "None",
-  "dollLv": 0,
-  "note": "3★ MLB (160 Wall clear)"
+  "dollLv": 0
  },
  {
   "name": "Crow",
   "stars": 2,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Bench"
+  "dollLv": 0
  },
  {
   "name": "Novel",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Boss Damage Taken debuffer"
+  "dollLv": 0
  },
  {
   "name": "Yuni",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": ""
+  "dollLv": 0
  },
  {
   "name": "Helm",
   "stars": 0,
   "doll": "SR",
-  "dollLv": 15,
-  "note": "SR Sniper Doll equipped • Waiting for 2★ SSS Treasure"
+  "dollLv": 15
  },
  {
   "name": "Asuka",
   "stars": 1,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Strong Fire DPS • OL Priority #2"
+  "dollLv": 0
  },
  {
   "name": "Modernia",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Primary Campaign Auto wave-clear • OL Priority #1"
+  "dollLv": 0
  },
  {
   "name": "Privaty",
   "stars": 2,
   "doll": "R",
-  "dollLv": 15,
-  "note": "2★ ready! Push Bond 30 + AR SR Doll 15 for Treasure"
+  "dollLv": 15
  },
  {
   "name": "Laplace: Ultimate Hero",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "SS Bossing DPS • Missilis Tower & Raid carry"
+  "dollLv": 0
  },
  {
   "name": "Drake",
   "stars": 2,
   "doll": "None",
-  "dollLv": 0,
-  "note": "2★ ready! Equip Blue SG Doll -> Purple SG Doll for Treasure"
+  "dollLv": 0
  },
  {
   "name": "Milk: Blooming Bunny",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "S-Tier Iron Pierce DPS • Tetra Tower & Bossing"
+  "dollLv": 0
  },
  {
   "name": "Alice",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Endgame Fire monster once full OL (Charge Spd + Ammo)"
+  "dollLv": 0
  },
  {
   "name": "Sin: Swift Bunny",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "S-Tier Story AoE • Missilis Tower & Water-weak Bosses"
+  "dollLv": 0
  },
  {
   "name": "Maxwell",
   "stars": 3,
   "doll": "None",
-  "dollLv": 0,
-  "note": "P5 Off-burst ATK/Charge Speed buffer • 3★ MLB"
+  "dollLv": 0
  },
  {
   "name": "Laplace",
   "stars": 1,
   "doll": "None",
-  "dollLv": 0,
-  "note": "SP Arena Team 2 RL + Iron Raid sub-DPS"
+  "dollLv": 0
  },
  {
   "name": "Brid",
   "stars": 2,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Bench"
+  "dollLv": 0
  },
  {
   "name": "Sugar",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Tetra Tower & Shotgun Raid sub-DPS"
+  "dollLv": 0
  },
  {
   "name": "Privaty: Unkind Maid",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "A-Tier Bossing Electric SG • Gravedigger EX & Crystal Chamber"
+  "dollLv": 0
  },
  {
   "name": "Bready: Santa Stollen",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Winter Limited 2026 • S-Tier Boss & PvP • Tetra Tower B2"
+  "dollLv": 0
  },
  {
   "name": "Eunhwa",
   "stars": 2,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Bench"
+  "dollLv": 0
  },
  {
   "name": "Isabel",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Pilgrim Tower filler • Prydwen skill path assumes Arcana; keep skills low without her"
+  "dollLv": 0
  },
  {
   "name": "Julia",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": ""
+  "dollLv": 0
  },
  {
   "name": "D",
   "stars": 1,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Bench"
+  "dollLv": 0
  },
  {
   "name": "Rupee",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Backup 20s B2 for Tetra Tower / Raid"
+  "dollLv": 0
  },
  {
   "name": "Yulha",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Bench"
+  "dollLv": 0
  },
  {
   "name": "Volume",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "20s CDR B1 for Tetra Tower until Rouge / Anis: Star"
+  "dollLv": 0
  },
  {
   "name": "Soline",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": ""
+  "dollLv": 0
  },
  {
   "name": "Epinel",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": ""
+  "dollLv": 0
  },
  {
   "name": "Guillotine",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "Elysion Tower sub-DPS"
+  "dollLv": 0
  },
  {
   "name": "Quiry: Blind Rudolph",
   "stars": 0,
   "doll": "None",
-  "dollLv": 0,
-  "note": "New B3 MG (Dec 2026) • Elysion Tower & Iron-weak targets"
+  "dollLv": 0
  }
 ]
