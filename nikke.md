@@ -8,11 +8,11 @@
 
 ### 1.2. Interception EX — 5 Boss
 
-- Blacksmith: Liter – Crown – Laplace: Ultimate Hero – Sin: Swift Bunny – Naga
-- Chatterbox: Liter – Crown – Milk: Blooming Bunny – Maxwell – Naga
-- Modernia: Liter – Crown – Milk: Blooming Bunny – Asuka – Naga
-- Alteisen Mk.VI: Liter – Crown – Laplace: Ultimate Hero – Milk: Blooming Bunny – Naga
-- Grave Digger: Liter – Crown – Laplace: Ultimate Hero – Privaty: Unkind Maid – Naga
+- Blacksmith (Yếu Nước): Liter – Crown – Laplace: Ultimate Hero – Sin: Swift Bunny – Naga
+- Chatterbox (Yếu Nước): Liter – Crown – Laplace: Ultimate Hero – Sin: Swift Bunny – Naga
+- Modernia (Yếu Gió): Liter – Crown – Laplace: Ultimate Hero – Quiry: Blind Rudolph – Naga
+- Alteisen Mk.VI (Yếu Lửa): Liter – Crown – Asuka – Modernia – Naga
+- Grave Digger (Yếu Sắt): Liter – Crown – Laplace: Ultimate Hero – Privaty: Unkind Maid – Naga
 
 ### 1.3. 4 Tribe Tower
 
