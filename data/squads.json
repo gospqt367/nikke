@@ -11,8 +11,7 @@
    "Milk: Blooming Bunny",
    "Naga"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  },
  {
   "id": "ex_blacksmith",
@@ -26,8 +25,7 @@
    "Sin: Swift Bunny",
    "Naga"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  },
  {
   "id": "ex_chatterbox",
@@ -41,8 +39,7 @@
    "Maxwell",
    "Naga"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  },
  {
   "id": "ex_modernia",
@@ -56,8 +53,7 @@
    "Asuka",
    "Naga"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  },
  {
   "id": "ex_alteisen",
@@ -71,8 +67,7 @@
    "Milk: Blooming Bunny",
    "Naga"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  },
  {
   "id": "ex_gravedigger",
@@ -86,8 +81,7 @@
    "Privaty: Unkind Maid",
    "Naga"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  },
  {
   "id": "arena1",
@@ -101,8 +95,7 @@
    "Laplace: Ultimate Hero",
    "Jackal"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  },
  {
   "id": "arena3_1",
@@ -116,8 +109,7 @@
    "Laplace: Ultimate Hero",
    "Jackal"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  },
  {
   "id": "arena3_2",
@@ -131,8 +123,7 @@
    "Rumani",
    "Sin: Swift Bunny"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  },
  {
   "id": "arena3_3",
@@ -146,8 +137,7 @@
    "Drake",
    "Sugar"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  },
  {
   "id": "tower_missilis",
@@ -161,8 +151,7 @@
    "Sin: Swift Bunny",
    "Maxwell"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  },
  {
   "id": "tower_tetra",
@@ -176,8 +165,7 @@
    "Milk: Blooming Bunny",
    "Alice"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  },
  {
   "id": "tower_elysion",
@@ -191,8 +179,7 @@
    "Privaty",
    "Helm"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  },
  {
   "id": "tower_pilgrim",
@@ -206,14 +193,13 @@
    "Isabel",
    "Empty slot (Target)"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  },
  {
   "id": "raid1",
   "cat": "raid",
   "title": "Solo Raid — Team 1",
-  "badge": "Raid #1",
+  "badge": "Nostalgia",
   "members": [
    "Liter",
    "Crown",
@@ -221,14 +207,13 @@
    "Quiry: Blind Rudolph",
    "Naga"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  },
  {
   "id": "raid2",
   "cat": "raid",
   "title": "Solo Raid — Team 2",
-  "badge": "Raid #2",
+  "badge": "Nostalgia",
   "members": [
    "Dorothy",
    "Bready: Santa Stollen",
@@ -236,14 +221,13 @@
    "Helm",
    "Maxwell"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  },
  {
   "id": "raid3",
   "cat": "raid",
   "title": "Solo Raid — Team 3",
-  "badge": "Raid #3",
+  "badge": "Nostalgia",
   "members": [
    "Volume",
    "Blanc",
@@ -251,14 +235,13 @@
    "Asuka",
    "Modernia"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  },
  {
   "id": "raid4",
   "cat": "raid",
   "title": "Solo Raid — Team 4",
-  "badge": "Raid #4",
+  "badge": "Nostalgia",
   "members": [
    "Pepper",
    "Trina",
@@ -266,14 +249,13 @@
    "Privaty: Unkind Maid",
    "Diesel"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  },
  {
   "id": "raid5",
   "cat": "raid",
   "title": "Solo Raid — Team 5",
-  "badge": "Raid #5",
+  "badge": "Nostalgia",
   "members": [
    "Noise",
    "Cocoa",
@@ -281,7 +263,6 @@
    "Alice",
    "Guillotine"
   ],
-  "note": "",
-  "swaps": []
+  "note": ""
  }
 ]

@@ -43,7 +43,6 @@ def collect():
     for g in json.load(open("data/gear.json")): add(g["name"])
     for s in json.load(open("data/squads.json")):
         for m in s["members"]: add(m)
-        for w in s.get("swaps", []): add(w["with"])
     for items in json.load(open("data/wishlist.json")).values():
         for it in items: add(it["name"])
     return sorted(names)

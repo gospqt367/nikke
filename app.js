@@ -1,53 +1,8 @@
-const OV_KEY = "nikke_gospqt_overrides_v2";
-const L2D_URL = "https://raw.githubusercontent.com/Nikke-db/Nikke-db.github.io/main/src/utils/json/l2d.ts";
-const ICON_BASE = "https://nikke-db-legacy.pages.dev/images/sprite/si_";
-const NAME_ALIASES = {
-  "anis (sr)": "anis",
-  "n102 (sr)": "n102",
-  "neon (sr)": "neon",
-  "asuka": "asuka shikinami langley"
-};
-
-// Icons are downloaded into ./icons/ by .github/workflows/fetch-icons.yml (same origin, never blocked)
-const USE_LOCAL_ICONS = true;
-
-let repoData = null;
+// Read-only site: everything shown comes from data/*.json.
+// Icons are downloaded into ./icons/ by .github/workflows/fetch-icons.yml.
 let state = null;
-let nikkeIdMap = {};
-let overrides = loadOverrides();
 let currentSquadCat = "pve";
 let currentGearCls = "Attacker";
-let editingUnitName = null;
-
-function emptyOverrides() {
-  return { base: "", squadSwap: {}, gearSlots: {}, rosterEdits: {}, customRoster: [], wishlistEdits: {} };
-}
-
-function loadOverrides() {
-  try {
-    const raw = localStorage.getItem(OV_KEY);
-    if (raw) return { ...emptyOverrides(), ...JSON.parse(raw) };
-  } catch (e) {}
-  return emptyOverrides();
-}
-
-function saveOverrides(msg = "Saved!") {
-  try { localStorage.setItem(OV_KEY, JSON.stringify(overrides)); } catch (e) {}
-  showToast(msg);
-}
-
-function countLocalEdits() {
-  const o = overrides;
-  return Object.keys(o.rosterEdits || {}).length + (o.customRoster || []).length +
-    Object.keys(o.gearSlots || {}).length + Object.keys(o.squadSwap || {}).length +
-    Object.keys(o.wishlistEdits || {}).length;
-}
-
-function hashText(str) {
-  let h = 5381;
-  for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) | 0;
-  return String(h);
-}
 
 function joinUnits(data) {
   const cat = Object.fromEntries((data.catalog || []).map(c => [c.name, c]));
@@ -63,30 +18,6 @@ function skillText(u) {
   return u.skillMax && u.skillMax !== u.skillBudget ? `${u.skillBudget} → ${u.skillMax}` : u.skillBudget;
 }
 
-function applyOverrides(base, ov) {
-  const data = structuredClone(base);
-  data.roster = data.roster.map(u => {
-    const ed = ov.rosterEdits?.[u.name];
-    return ed ? { ...u, ...ed } : u;
-  });
-  (ov.customRoster || []).forEach(cu => {
-    if (!data.roster.some(u => u.name.toLowerCase() === cu.name.toLowerCase())) {
-      data.roster.unshift(cu);
-    }
-  });
-  joinUnits(data);
-  data.gearPriority.forEach(g => {
-    if (ov.gearSlots?.[g.name]) g.slots = [...ov.gearSlots[g.name]];
-  });
-  Object.entries(data.wishlist).forEach(([grp, items]) => {
-    items.forEach((it, idx) => {
-      const customName = ov.wishlistEdits?.[grp]?.[idx];
-      if (customName !== undefined) it.name = customName;
-    });
-  });
-  return data;
-}
-
 async function initApp() {
   try {
     const opts = { cache: "no-store" };
@@ -95,46 +26,10 @@ async function initApp() {
     if (responses.some(r => !r.ok)) {
       throw new Error("Failed to load one or more JSON files in ./data/");
     }
-    const texts = await Promise.all(responses.map(r => (r.ok ? r.text() : Promise.resolve("{}"))));
+    const texts = await Promise.all(responses.map(r => r.text()));
 
-    // Load Nikke-db ID index for icons (fail-safe so app still loads if offline)
-    if (!USE_LOCAL_ICONS) try {
-      const l2dRes = await fetch(L2D_URL);
-      if (l2dRes.ok) {
-        const text = await l2dRes.text();
-        const blockRe = /\{[^{}]*\}/g;
-        let m;
-        while ((m = blockRe.exec(text)) !== null) {
-          const block = m[0];
-          const idMatch = block.match(/["']?id["']?\s*:\s*['"]([^'"]+)['"]/);
-          const nameMatch = block.match(/["']?name["']?\s*:\s*['"]([^'"]+)['"]/);
-          if (idMatch && nameMatch) {
-            nikkeIdMap[nameMatch[1].toLowerCase().trim()] = idMatch[1].trim();
-          }
-        }
-      }
-    } catch (e) {}
-
-    repoData = {
-      roster: JSON.parse(texts[0]),
-      squads: JSON.parse(texts[1]),
-      gearPriority: JSON.parse(texts[2]),
-      wishlist: JSON.parse(texts[3]),
-      priorities: JSON.parse(texts[4]),
-      catalog: JSON.parse(texts[5]),
-      cubes: JSON.parse(texts[6])
-    };
-
-    // The repo is the source of truth. If data/*.json changed since the last visit,
-    // drop browser-only edits so they can never hide an update made in the repo.
-    const stamp = hashText(texts.join("|"));
-    if (overrides.base !== stamp) {
-      const hadEdits = countLocalEdits() > 0;
-      overrides = { ...emptyOverrides(), base: stamp };
-      if (hadEdits) saveOverrides("Repo data updated. Browser-only edits were cleared.");
-      else { try { localStorage.setItem(OV_KEY, JSON.stringify(overrides)); } catch (e) {} }
-    }
-    state = applyOverrides(repoData, overrides);
+    const [roster, squads, gearPriority, wishlist, priorities, catalog, cubes] = texts.map(t => JSON.parse(t));
+    state = joinUnits({ roster, squads, gearPriority, wishlist, priorities, catalog, cubes });
     renderAll();
   } catch (err) {
     document.getElementById("mainContainer").innerHTML = `
@@ -147,29 +42,14 @@ async function initApp() {
   }
 }
 
-function showToast(msg) {
-  const t = document.getElementById("toast");
-  t.textContent = msg;
-  t.classList.add("show");
-  clearTimeout(window._toastTimer);
-  window._toastTimer = setTimeout(() => t.classList.remove("show"), 1800);
-}
-
 function findUnit(name) {
   return state.roster.find(u => u.name.toLowerCase() === name.toLowerCase());
 }
 
 function getIconUrl(name) {
   if (!name || name.includes("(Target)")) return "";
-  if (USE_LOCAL_ICONS) {
-    const clean = name.replace(/\(.*?\)/g, "").replace(/:/g, "").trim().replace(/\s+/g, "_");
-    return `./icons/${encodeURIComponent(clean + ".png")}`;
-  }
-  const key = name.toLowerCase().trim();
-  const id = nikkeIdMap[key] || nikkeIdMap[NAME_ALIASES[key]];
-  if (!id) return "";
-  const fullId = String(id).startsWith("c") ? id : `c${id}`;
-    return `${ICON_BASE}${fullId}_00_s.png`;
+  const clean = name.replace(/\(.*?\)/g, "").replace(/:/g, "").trim().replace(/\s+/g, "_");
+  return `./icons/${encodeURIComponent(clean + ".png")}`;
 }
 
 function getInitials(name) {
@@ -220,53 +100,24 @@ function filterSquadCat(cat, btn) {
   renderSquads();
 }
 
-function slotName(sq, idx) {
-  const picked = overrides.squadSwap?.[`${sq.id}:${idx + 1}`];
-  const ok = picked && (sq.swaps || []).some(w => w.pos === idx + 1 && w.with === picked);
-  return ok ? picked : sq.members[idx];
-}
-
-function setSwap(sqId, pos, name) {
-  const sq = state.squads.find(x => x.id === sqId);
-  if (!sq) return;
-  overrides.squadSwap = overrides.squadSwap || {};
-  const key = `${sqId}:${pos}`;
-  if (name === sq.members[pos - 1]) delete overrides.squadSwap[key]; else overrides.squadSwap[key] = name;
-  saveOverrides("Swap saved in this browser");
-  renderSquads();
-  updateEditBadge();
-}
-
-function swapSelectHTML(sq, idx) {
-  const opts = (sq.swaps || []).filter(w => w.pos === idx + 1);
-  if (!opts.length) return `<div class="swap-spacer"></div>`;
-  const cur = slotName(sq, idx), main = sq.members[idx];
-  const o = (val, label) => `<option value="${escHTML(val)}" ${val === cur ? "selected" : ""}>${escHTML(label)}</option>`;
-  return `<select class="swap-select ${cur !== main ? "swapped" : ""}" aria-label="Swap P${idx + 1}" onchange="setSwap('${sq.id}', ${idx + 1}, this.value)">
-    ${o(main, `⇄ ${main} (main)`)}
-    ${opts.map(w => o(w.with, `${w.with}${w.why ? " — " + w.why : ""}`)).join("")}
-  </select>`;
-}
-
 function renderSquads() {
   const wrap = document.getElementById("squadContainer");
   wrap.innerHTML = "";
   state.squads
     .filter(s => s.cat === currentSquadCat)
     .forEach(sq => {
-      const cards = sq.members.map((_, idx) => {
-        const mName = slotName(sq, idx);
+      const cards = sq.members.map((mName, idx) => {
         const u = findUnit(mName);
         if (!u) {
-          return `<div class="slot"><div class="nikke-card" style="opacity:.65;cursor:default">
+          return `<div class="nikke-card" style="opacity:.65">
             <div class="nc-top"><span class="pos-badge">P${idx+1}</span></div>
             <div class="nc-body">
               ${avatarHTML(mName, "Electric")}
               <div class="nc-info"><div class="nc-name">${mName}</div><div class="nc-meta">${mName.includes("(Target)") ? "Target" : "Not tracked"}</div></div>
             </div>
-          </div>${swapSelectHTML(sq, idx)}</div>`;
+          </div>`;
         }
-        return `<div class="slot"><div class="nikke-card el-${u.el}" onclick="openUnitModal('${u.name.replace(/'/g, "\\'")}')">
+        return `<div class="nikke-card el-${u.el}">
           <div class="nc-top">
             <span class="pos-badge">P${idx+1} • <span class="mfg-dot mfg-${u.mfg}">${u.mfg}</span></span>
             ${burstHTML(u.burst)}
@@ -282,7 +133,7 @@ function renderSquads() {
             <span class="skill-tag">${skillText(u)}</span>
             ${dollHTML(u.doll)}
           </div>
-        </div>${swapSelectHTML(sq, idx)}</div>`;
+        </div>`;
       }).join("");
 
       wrap.insertAdjacentHTML("beforeend", `
@@ -307,17 +158,6 @@ function filterGearClass(cls, btn) {
 const TIERS = ["T7-8", "T9", "T9M", "OL"];
 const SLOT_NAMES = ["Head", "Chest", "Gloves", "Boots"];
 
-function cycleGearSlot(name, slotIdx) {
-  const item = state.gearPriority.find(g => g.name === name);
-  if (!item) return;
-  const cur = item.slots[slotIdx];
-  const next = TIERS[(TIERS.indexOf(cur) + 1) % TIERS.length];
-  item.slots[slotIdx] = next;
-  overrides.gearSlots[name] = [...item.slots];
-  saveOverrides(`${name} (${SLOT_NAMES[slotIdx]}): ${next}`);
-  renderGear();
-}
-
 function renderGear() {
   const allSlots = state.gearPriority.flatMap(g => g.slots);
   const count = t => allSlots.filter(x => x === t).length;
@@ -336,7 +176,7 @@ function renderGear() {
     .forEach(g => {
       const u = findUnit(g.name) || { mfg: "", el: "Iron", stars: 0 };
       const slotsHTML = g.slots.map((tier, idx) =>
-        `<button class="gear-slot" data-tier="${tier}" onclick="cycleGearSlot('${g.name.replace(/'/g, "\\'")}', ${idx})">${SLOT_NAMES[idx]}: ${tier}</button>`
+        `<span class="gear-slot" data-tier="${tier}">${SLOT_NAMES[idx]}: ${tier}</span>`
       ).join("");
 
       wrap.insertAdjacentHTML("beforeend", `
@@ -356,14 +196,6 @@ function renderGear() {
     });
 }
 
-function updateWishlistSlot(group, idx, val) {
-  if (!overrides.wishlistEdits[group]) overrides.wishlistEdits[group] = {};
-  overrides.wishlistEdits[group][idx] = val;
-  saveOverrides("Wishlist updated");
-  state = applyOverrides(repoData, overrides);
-  renderWishlist();
-}
-
 function renderWishlist() {
   const wrap = document.getElementById("wishlistContainer");
   wrap.innerHTML = "";
@@ -374,7 +206,7 @@ function renderWishlist() {
           ${avatarHTML(it.name, "Electric")}
           <div style="font-size:11px;color:var(--muted);font-weight:800;">Slot #${idx+1}</div>
         </div>
-        <input type="text" value="${it.name.replace(/"/g, '&quot;')}" onchange="updateWishlistSlot('${group}', ${idx}, this.value)" />
+        <div class="wl-name">${escHTML(it.name)}</div>
         ${it.note ? `<div class="wl-note">${escHTML(it.note)}</div>` : ""}
       </div>
     `).join("");
@@ -401,7 +233,7 @@ function renderRoster() {
   );
   document.getElementById("rosterCount").textContent = state.roster.length;
   document.getElementById("rosterContainer").innerHTML = list.map(u => `
-    <div class="nikke-card el-${u.el}" onclick="openUnitModal('${u.name.replace(/'/g, "\\'")}')">
+    <div class="nikke-card el-${u.el}">
       <div class="nc-top">
         <span class="pos-badge"><span class="mfg-dot mfg-${u.mfg}">${u.mfg}</span> • ${u.el}</span>
         ${burstHTML(u.burst)}
@@ -422,7 +254,6 @@ function renderRoster() {
 }
 
 const escHTML = x => String(x ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const jsq = x => String(x).replace(/\\/g, "\\\\").replace(/'/g, "\\'");
 
 // One card per cube. The member grid wraps, so any number of slots fits without layout changes.
 function renderCubes() {
@@ -432,8 +263,7 @@ function renderCubes() {
     const free = Math.max(0, c.slots - c.members.length);
     const members = c.members.map(name => {
       const u = findUnit(name);
-      const click = u ? ` onclick="openUnitModal('${jsq(u.name)}')"` : "";
-      return `<div class="cube-slot${u ? " pri-click" : ""}" title="${escHTML(name)}"${click}>
+      return `<div class="cube-slot" title="${escHTML(name)}">
         ${avatarHTML(name, u ? u.el : "Iron")}<div class="cube-slot-name">${escHTML(name)}</div></div>`;
     }).join("");
     const empty = `<div class="cube-slot empty"><div class="cube-plus">+</div><div class="cube-slot-name">Free</div></div>`.repeat(free);
@@ -451,7 +281,7 @@ function priUnit(name) {
   if (!u) {
     return `<div class="gear-unit">${avatarHTML(name, "Iron")}<div><div class="pri-name">${escHTML(name)}</div><div class="pri-sub">Not owned yet</div></div></div>`;
   }
-  return `<div class="gear-unit pri-click" onclick="openUnitModal('${jsq(u.name)}')">${avatarHTML(u.name, u.el)}
+  return `<div class="gear-unit">${avatarHTML(u.name, u.el)}
     <div><div class="pri-name">${escHTML(u.name)} <span class="pri-sub">(${escHTML(u.mfg)})</span></div>
     <div class="pri-sub">${escHTML(u.cls)} ${burstHTML(u.burst)}</div></div></div>`;
 }
@@ -484,7 +314,7 @@ function renderTreasures(list) {
   }).join("") + `</div>`;
 }
 
-// One column per weapon. "now" comes from the roster, so it updates when the owner edits a doll.
+// One column per weapon. "Now" comes from the roster.
 function renderDolls(groups) {
   return `<div class="doll-grid">` + groups.map(g => {
     const rows = g.items.map(it => {
@@ -492,8 +322,7 @@ function renderDolls(groups) {
       const cur = u ? u.doll || "None" : "None";
       const met = !!u && (DOLL_RANK[cur] > DOLL_RANK[it.doll] || (cur === it.doll && u.dollLv >= it.lv));
       const now = !u ? "" : cur === "None" ? "no doll" : cur === "Treasure" ? "Treasure" : `${cur} ${u.dollLv}`;
-      const click = u ? ` onclick="openUnitModal('${jsq(u.name)}')"` : "";
-      return `<div class="doll-row${u ? " pri-click" : ""}${met ? " met" : ""}"${click}>
+      return `<div class="doll-row${met ? " met" : ""}">
         ${avatarHTML(it.name, u ? u.el : "Iron")}
         <div class="doll-info"><div class="doll-name">${escHTML(it.name)}</div>
           <div class="pri-sub">${now ? `Now: ${escHTML(now)}` : "Not tracked"}</div>
@@ -521,101 +350,12 @@ function renderPriorities() {
     group("Cubes", renderCubes());
 }
 
-function openUnitModal(name) {
-  const u = findUnit(name);
-  if (!u) return;
-  editingUnitName = u.name;
-  document.getElementById("umAvatar").innerHTML = avatarHTML(u.name, u.el);
-  document.getElementById("umTitle").textContent = u.name;
-  document.getElementById("umMeta").textContent = `${u.mfg} • ${u.el} • Burst ${u.burst} • ${u.cls}`;
-  document.getElementById("umStars").value = u.stars;
-  document.getElementById("umDoll").value = u.doll || "None";
-  document.getElementById("umDollLv").value = u.dollLv || 0;
-  document.getElementById("umImg").value = u.img || "";
-  document.getElementById("umNote").value = u.note || "";
-  document.getElementById("unitModal").classList.add("open");
-}
-
-function saveUnitEdit() {
-  const u = findUnit(editingUnitName);
-  if (!u) return;
-  const patch = {
-    stars: Number(document.getElementById("umStars").value),
-    doll: document.getElementById("umDoll").value,
-    dollLv: Number(document.getElementById("umDollLv").value) || 0,
-    img: document.getElementById("umImg").value.trim(),
-    note: document.getElementById("umNote").value.trim()
-  };
-  const customIdx = (overrides.customRoster || []).findIndex(c => c.name === u.name);
-  if (customIdx >= 0) {
-    overrides.customRoster[customIdx] = { ...overrides.customRoster[customIdx], ...patch };
-  } else {
-    overrides.rosterEdits[u.name] = patch;
-  }
-  saveOverrides(`Updated ${u.name}`);
-  state = applyOverrides(repoData, overrides);
-  closeModal("unitModal");
-  renderAll();
-}
-
-function openAddModal() {
-  document.getElementById("addName").value = "";
-  document.getElementById("addImg").value = "";
-  document.getElementById("addNote").value = "";
-  document.getElementById("addModal").classList.add("open");
-}
-
-function confirmAddNikke() {
-  const name = document.getElementById("addName").value.trim();
-  if (!name) return alert("Please enter a Nikke name!");
-  if (findUnit(name)) return alert("This Nikke is already in your roster!");
-  overrides.customRoster.unshift({
-    name,
-    mfg: document.getElementById("addMfg").value,
-    el: document.getElementById("addEl").value,
-    burst: document.getElementById("addBurst").value,
-    cls: document.getElementById("addClass").value,
-    stars: Number(document.getElementById("addStars").value),
-    skillBudget: document.getElementById("addSkill").value.trim() || null,
-    skillMax: null,
-    doll: "None",
-    dollLv: 0,
-    img: document.getElementById("addImg").value.trim(),
-    note: document.getElementById("addNote").value.trim()
-  });
-  saveOverrides(`Added ${name}`);
-  state = applyOverrides(repoData, overrides);
-  closeModal("addModal");
-  renderAll();
-}
-
-function resetLocalEdits() {
-  if (confirm("Clear your browser-only edits and show exactly what is in ./data/*.json?")) {
-    overrides = { ...emptyOverrides(), base: overrides.base };
-    saveOverrides("Synced cleanly with repo data!");
-    state = applyOverrides(repoData, overrides);
-    renderAll();
-  }
-}
-
-function closeModal(id) {
-  document.getElementById(id).classList.remove("open");
-}
-
 function renderAll() {
   renderSquads();
   renderGear();
   renderWishlist();
   renderRoster();
   renderPriorities();
-  updateEditBadge();
-}
-
-function updateEditBadge() {
-  const btn = document.getElementById("resetBtn");
-  const n = countLocalEdits();
-  btn.textContent = n ? `Reset Local Edits (${n})` : "Reset Local Edits";
-  btn.title = n ? "These edits exist only in this browser, not in the repo. Ask the AI to save them to data/*.json." : "Browser matches the repo.";
 }
 
 initApp();

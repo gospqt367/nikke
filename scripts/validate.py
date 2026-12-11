@@ -28,7 +28,7 @@ CAT = {"pve", "pvp", "tower", "raid"}
 SKILL = re.compile(r"^\d+/\d+/\d+")
 
 roster = load("roster.json"); squads = load("squads.json"); gear = load("gear.json")
-wish = load("wishlist.json"); pri = load("priorities.json", required=False); prof = load("profile.json")
+wish = load("wishlist.json"); pri = load("priorities.json", required=False)
 catalog = load("catalog.json"); cubes = load("cubes.json", required=False)
 
 cat = {}
@@ -78,9 +78,6 @@ if isinstance(squads, list):
         if len(m) != 5: err(f"squads {sid}: needs exactly 5 members (has {len(m)})")
         for x in m:
             if x not in owned and "(Target)" not in x: warn(f"squads {sid}: '{x}' is not in roster (add it or mark as '(Target)')")
-        for w in s.get("swaps", []):
-            if not (isinstance(w.get("pos"), int) and 1 <= w["pos"] <= 5) or not w.get("with"): err(f"squads {sid}: swap needs pos 1-5 and 'with'")
-            elif w["with"] not in owned and "(Target)" not in w["with"]: warn(f"squads {sid}: swap '{w['with']}' is not in roster")
 
 if isinstance(gear, list):
     seen = {}
@@ -116,8 +113,6 @@ if isinstance(pri, dict):
             n = it.get("name", "?")
             if n not in owned: warn(f"priorities dolls: '{n}' not in roster")
             if it.get("doll") not in ("R", "SR") or not (isinstance(it.get("lv"), int) and 0 <= it["lv"] <= 15): err(f"priorities dolls {n}: needs doll R|SR and lv 0-15")
-
-if isinstance(prof, dict) and not re.match(r"^\d{4}-\d{2}-\d{2}$", str(prof.get("lastUpdated", ""))): err("profile.json: lastUpdated must be YYYY-MM-DD")
 
 for w in warnings: print("WARN ", w)
 for e in errors: print("ERROR", e)

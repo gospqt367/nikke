@@ -1,9 +1,8 @@
 {
- "updated": "2026-12-11",
  "treasure": [
   {
    "name": "Helm",
-   "interim": "SR Lv.5",
+   "interim": "",
    "steps": [
     {
      "label": "2★",
@@ -22,7 +21,7 @@
   },
   {
    "name": "Privaty",
-   "interim": "SR Lv.5",
+   "interim": "",
    "steps": [
     {
      "label": "2★",
@@ -100,7 +99,7 @@
   },
   {
    "name": "Drake",
-   "interim": "SR Lv.0",
+   "interim": "",
    "steps": [
     {
      "label": "2★",
@@ -261,7 +260,7 @@
      "name": "Naga",
      "doll": "SR",
      "lv": 5,
-     "note": ""
+     "note": "R15, then the spare SR shotgun doll"
     },
     {
      "name": "Brid: Silent Track",

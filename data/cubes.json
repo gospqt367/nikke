@@ -5,7 +5,7 @@
   "members": [
    "Laplace: Ultimate Hero",
    "Milk: Blooming Bunny",
-   "Sin: Swift Bunny"
+   "Crown"
   ],
   "note": "",
   "level": 5
@@ -14,9 +14,9 @@
   "name": "Bastion",
   "slots": 3,
   "members": [
-   "Crown",
    "Quiry: Blind Rudolph",
-   "Modernia"
+   "Modernia",
+   "Privaty: Unkind Maid"
   ],
   "note": "",
   "level": 4
@@ -34,8 +34,8 @@
   "name": "Onslaught",
   "slots": 2,
   "members": [
-   "Maxwell",
-   "Bready: Santa Stollen"
+   "Sin: Swift Bunny",
+   "Maxwell"
   ],
   "note": ""
  },
