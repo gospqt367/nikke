@@ -17,7 +17,7 @@
   "id": "ex_blacksmith",
   "cat": "pve",
   "title": "Special Interception (EX) — Blacksmith",
-  "badge": "EX Boss",
+  "badge": "Weak: Water",
   "members": [
    "Liter",
    "Crown",
@@ -25,55 +25,59 @@
    "Sin: Swift Bunny",
    "Naga"
   ],
-  "note": ""
+  "note": "",
+  "swaps": []
  },
  {
   "id": "ex_chatterbox",
   "cat": "pve",
   "title": "Special Interception (EX) — Chatterbox",
-  "badge": "EX Boss",
+  "badge": "Weak: Water",
   "members": [
    "Liter",
    "Crown",
-   "Milk: Blooming Bunny",
-   "Maxwell",
+   "Laplace: Ultimate Hero",
+   "Sin: Swift Bunny",
    "Naga"
   ],
-  "note": ""
+  "note": "",
+  "swaps": []
  },
  {
   "id": "ex_modernia",
   "cat": "pve",
   "title": "Special Interception (EX) — Modernia",
-  "badge": "EX Boss",
+  "badge": "Weak: Wind",
   "members": [
    "Liter",
    "Crown",
-   "Milk: Blooming Bunny",
-   "Asuka",
+   "Laplace: Ultimate Hero",
+   "Quiry: Blind Rudolph",
    "Naga"
   ],
-  "note": ""
+  "note": "",
+  "swaps": []
  },
  {
   "id": "ex_alteisen",
   "cat": "pve",
   "title": "Special Interception (EX) — Alteisen Mk.VI (Train)",
-  "badge": "EX Boss",
+  "badge": "Weak: Fire",
   "members": [
    "Liter",
    "Crown",
-   "Laplace: Ultimate Hero",
-   "Milk: Blooming Bunny",
+   "Asuka",
+   "Modernia",
    "Naga"
   ],
-  "note": ""
+  "note": "",
+  "swaps": []
  },
  {
   "id": "ex_gravedigger",
   "cat": "pve",
   "title": "Special Interception (EX) — Grave Digger",
-  "badge": "EX Boss",
+  "badge": "Weak: Iron",
   "members": [
    "Liter",
    "Crown",
@@ -81,7 +85,8 @@
    "Privaty: Unkind Maid",
    "Naga"
   ],
-  "note": ""
+  "note": "",
+  "swaps": []
  },
  {
   "id": "arena1",
