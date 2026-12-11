@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NIKKE Commander Tracker — GOSPQT</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2338bdf8'/><text x='50' y='67' font-size='52' font-family='Arial' font-weight='900' text-anchor='middle' fill='%2306090f'>NK</text></svg>" />
-  <link rel="stylesheet" href="./style.css?v=3" />
+  <link rel="stylesheet" href="./style.css?v=4" />
 </head>
 <body>
 
@@ -22,22 +22,18 @@
   </div>
 </header>
 
-<div class="nav-wrap">
-  <div class="tabs">
-    <button class="tab active" onclick="switchTab('squads', this)">⚔️ Squads</button>
-    <button class="tab" onclick="switchTab('gear', this)">🛡️ Gear Priority</button>
-    <button class="tab" onclick="switchTab('wishlist', this)">⭐ Wishlist (20)</button>
-    <button class="tab" onclick="switchTab('roster', this)">📋 Roster (<span id="rosterCount">0</span>)</button>
-    <button class="tab" onclick="switchTab('priorities', this)">🎯 Priorities</button>
-  </div>
-</div>
+<div class="layout">
+<nav class="sidebar" aria-label="Sections">
+  <button class="tab active" onclick="switchTab('squads', this)">⚔️ Squads</button>
+  <button class="tab" onclick="switchTab('gear', this)">🛡️ Gear</button>
+  <button class="tab" onclick="switchTab('priorities', this)">🎯 Priorities</button>
+  <button class="tab" onclick="switchTab('wishlist', this)">⭐ Wishlist</button>
+  <button class="tab" onclick="switchTab('roster', this)">📋 Roster (<span id="rosterCount">0</span>)</button>
+</nav>
 
 <main class="container" id="mainContainer">
   <!-- TAB 1: SQUADS -->
   <section id="tab-squads" class="section active">
-    <div class="info-banner">
-      💡 <b>Quick Tip:</b> Each squad shows the main team; use the <b>⇄ dropdown under a slot</b> to swap in an alternative. <b>Click any Nikke card</b> to inspect them or update their stars and doll.
-    </div>
     <div class="filter-bar" id="squadFilterBar">
       <button class="chip active" onclick="filterSquadCat('pve', this)">Campaign / EX</button>
       <button class="chip" onclick="filterSquadCat('pvp', this)">Arena (PvP)</button>
@@ -61,15 +57,17 @@
     <div class="gear-list" id="gearContainer"></div>
   </section>
 
-  <!-- TAB 3: WISHLIST -->
+  <!-- TAB 3: PRIORITIES (data/priorities.json + roster) -->
+  <section id="tab-priorities" class="section">
+    <div id="prioritiesContainer"></div>
+  </section>
+
+  <!-- TAB 4: WISHLIST -->
   <section id="tab-wishlist" class="section">
-    <div class="info-banner">
-      ⭐ <b>Endgame Wishlist (Post-160 Wall):</b> Edit any slot inline whenever you pull a target and swap in a new Nikke (auto-saved locally).
-    </div>
     <div id="wishlistContainer"></div>
   </section>
 
-  <!-- TAB 4: ROSTER -->
+  <!-- TAB 5: ROSTER -->
   <section id="tab-roster" class="section">
     <div class="filter-bar">
       <input type="text" class="search-input" id="rosterSearch" placeholder="Search Nikke name..." oninput="renderRoster()" />
@@ -97,11 +95,8 @@
     <div class="roster-grid" id="rosterContainer"></div>
   </section>
 
-  <!-- TAB 5: PRIORITIES (data/priorities.json + roster) -->
-  <section id="tab-priorities" class="section">
-    <div id="prioritiesContainer"></div>
-  </section>
 </main>
+</div>
 
 <!-- UNIT MODAL -->
 <div class="modal-bg" id="unitModal">
@@ -135,8 +130,6 @@
           <option value="Treasure">Gold Treasure</option>
         </select>
       </div>
-    </div>
-    <div class="grid2">
     </div>
     <div class="grid2">
       <div class="form-row"><label>Doll Level</label><input type="number" id="umDollLv" min="0" max="15" /></div>
@@ -175,7 +168,7 @@
       <div class="form-row"><label>Budget Skills (optional)</label><input id="addSkill" placeholder="7/4/10" /></div>
     </div>
     <div class="form-row"><label>Custom Icon URL (optional)</label><input id="addImg" placeholder="Auto Fandom _MI.png if blank" /></div>
-    <div class="form-row"><label>Cube / Notes</label><input id="addNote" placeholder="e.g. Resilience • Tower / Raid carry" /></div>
+    <div class="form-row"><label>Notes</label><input id="addNote" placeholder="e.g. Tower / Raid carry" /></div>
     <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:12px;">
       <button class="btn" onclick="closeModal('addModal')">Cancel</button>
       <button class="btn primary" onclick="confirmAddNikke()">Add to Roster</button>
@@ -184,6 +177,6 @@
 </div>
 
 <div class="toast" id="toast">Saved!</div>
-<script src="./app.js?v=3"></script>
+<script src="./app.js?v=4"></script>
 </body>
 </html>

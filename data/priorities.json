@@ -1,44 +1,66 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "treasure": [
   {
-   "name": "Privaty",
-   "steps": [
-    {
-     "label": "2★",
-     "minStars": 2
-    },
-    {
-     "label": "Bond 30",
-     "done": false
-    },
-    {
-     "label": "AR Doll Lv.15 (Blue → Purple)",
-     "done": false
-    }
-   ],
-   "why": "Elysion Attacker T9M #2, after Quiry: Blind Rudolph."
-  },
-  {
-   "name": "Drake",
-   "steps": [
-    {
-     "label": "2★",
-     "minStars": 2
-    },
-    {
-     "label": "Bond 30",
-     "done": false
-    },
-    {
-     "label": "SG Doll Lv.15 (Blue → Purple)",
-     "done": false
-    }
-   ],
-   "why": "Hold the spare Purple SR Shotgun Doll for Drake."
-  },
-  {
    "name": "Helm",
+   "interim": "SR Lv.5",
+   "steps": [
+    {
+     "label": "2★",
+     "minStars": 2
+    },
+    {
+     "label": "Bond 30",
+     "done": false
+    },
+    {
+     "label": "SR Doll Lv.15",
+     "minDollLv": 15,
+     "doll": "SR"
+    }
+   ]
+  },
+  {
+   "name": "Privaty",
+   "interim": "SR Lv.5",
+   "steps": [
+    {
+     "label": "2★",
+     "minStars": 2
+    },
+    {
+     "label": "Bond 30",
+     "done": false
+    },
+    {
+     "label": "SR Doll Lv.15",
+     "minDollLv": 15,
+     "doll": "SR"
+    }
+   ]
+  },
+  {
+   "name": "Moran",
+   "interim": "SR Lv.5",
+   "steps": [
+    {
+     "label": "2★",
+     "minStars": 2
+    },
+    {
+     "label": "Bond 30",
+     "done": false
+    },
+    {
+     "label": "SR Doll Lv.15",
+     "minDollLv": 15,
+     "doll": "SR"
+    }
+   ]
+  },
+  {
+   "name": "Centi",
+   "interim": "SR Lv.5",
    "steps": [
     {
      "label": "2★",
@@ -54,7 +76,235 @@
      "doll": "SR"
     }
    ],
-   "why": "SSS Treasure target. Needs 2 more dupes first."
+   "unranked": true
+  },
+  {
+   "name": "Laplace",
+   "interim": "no doll",
+   "steps": [
+    {
+     "label": "2★",
+     "minStars": 2
+    },
+    {
+     "label": "Bond 30",
+     "done": false
+    },
+    {
+     "label": "SR Doll Lv.15",
+     "minDollLv": 15,
+     "doll": "SR"
+    }
+   ],
+   "unranked": true
+  },
+  {
+   "name": "Drake",
+   "interim": "SR Lv.0",
+   "steps": [
+    {
+     "label": "2★",
+     "minStars": 2
+    },
+    {
+     "label": "Bond 30",
+     "done": false
+    },
+    {
+     "label": "SR Doll Lv.15",
+     "minDollLv": 15,
+     "doll": "SR"
+    }
+   ],
+   "unranked": true
+  }
+ ],
+ "dolls": [
+  {
+   "weapon": "RL",
+   "items": [
+    {
+     "name": "Laplace: Ultimate Hero",
+     "doll": "SR",
+     "lv": 15,
+     "note": "R15 → SR5 → SR15"
+    },
+    {
+     "name": "Jackal",
+     "doll": "SR",
+     "lv": 5,
+     "note": "At least SR0"
+    },
+    {
+     "name": "Trina",
+     "doll": "SR",
+     "lv": 5,
+     "note": ""
+    },
+    {
+     "name": "Noise",
+     "doll": "SR",
+     "lv": 5,
+     "note": "At least SR0"
+    },
+    {
+     "name": "Rumani",
+     "doll": "SR",
+     "lv": 0,
+     "note": "SR5 if spare"
+    },
+    {
+     "name": "Anis (SR)",
+     "doll": "SR",
+     "lv": 0,
+     "note": "After the others; R0 for now"
+    }
+   ]
+  },
+  {
+   "weapon": "SR",
+   "items": [
+    {
+     "name": "Milk: Blooming Bunny",
+     "doll": "SR",
+     "lv": 15,
+     "note": "Stop at SR5 while saving kits for Treasure"
+    },
+    {
+     "name": "Sin: Swift Bunny",
+     "doll": "SR",
+     "lv": 5,
+     "note": "SR15 after Helm and Milk"
+    },
+    {
+     "name": "Bready: Santa Stollen",
+     "doll": "SR",
+     "lv": 5,
+     "note": ""
+    },
+    {
+     "name": "Maxwell",
+     "doll": "SR",
+     "lv": 5,
+     "note": "SR0 or R15 first"
+    },
+    {
+     "name": "Alice",
+     "doll": "R",
+     "lv": 0,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "weapon": "MG",
+   "items": [
+    {
+     "name": "Quiry: Blind Rudolph",
+     "doll": "SR",
+     "lv": 15,
+     "note": "SR5 first"
+    },
+    {
+     "name": "Crown",
+     "doll": "SR",
+     "lv": 5,
+     "note": "10-15 with spare kits"
+    },
+    {
+     "name": "Modernia",
+     "doll": "SR",
+     "lv": 5,
+     "note": ""
+    },
+    {
+     "name": "Guillotine",
+     "doll": "R",
+     "lv": 0,
+     "note": ""
+    },
+    {
+     "name": "Elegg",
+     "doll": "R",
+     "lv": 0,
+     "note": "Only with a spare R doll"
+    }
+   ]
+  },
+  {
+   "weapon": "AR",
+   "items": [
+    {
+     "name": "Asuka",
+     "doll": "SR",
+     "lv": 5,
+     "note": ""
+    },
+    {
+     "name": "Blanc",
+     "doll": "SR",
+     "lv": 5,
+     "note": ""
+    },
+    {
+     "name": "Dorothy",
+     "doll": "SR",
+     "lv": 5,
+     "note": "SR0 or R15 first"
+    }
+   ]
+  },
+  {
+   "weapon": "SG",
+   "items": [
+    {
+     "name": "Naga",
+     "doll": "SR",
+     "lv": 5,
+     "note": ""
+    },
+    {
+     "name": "Brid: Silent Track",
+     "doll": "SR",
+     "lv": 5,
+     "note": ""
+    },
+    {
+     "name": "Privaty: Unkind Maid",
+     "doll": "SR",
+     "lv": 5,
+     "note": ""
+    },
+    {
+     "name": "Pepper",
+     "doll": "SR",
+     "lv": 0,
+     "note": "SR5 if spare"
+    },
+    {
+     "name": "Sugar",
+     "doll": "SR",
+     "lv": 0,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "weapon": "SMG",
+   "items": [
+    {
+     "name": "Liter",
+     "doll": "SR",
+     "lv": 5,
+     "note": "R15 → SR5"
+    },
+    {
+     "name": "Volume",
+     "doll": "R",
+     "lv": 0,
+     "note": "Or SR0; combine other spare SMG dolls"
+    }
+   ]
   }
  ]
 }

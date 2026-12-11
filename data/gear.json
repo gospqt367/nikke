@@ -1,6 +1,6 @@
 [
  {
-  "name": "Modernia",
+  "name": "Laplace: Ultimate Hero",
   "rank": 1,
   "slots": [
    "T7-8",
@@ -8,10 +8,10 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "OL Priority #1 (Head -> Gloves -> Chest -> Boots). Wants Hit Rate + ATK + Max Ammo."
+  "tip": ""
  },
  {
-  "name": "Asuka",
+  "name": "Milk: Blooming Bunny",
   "rank": 2,
   "slots": [
    "T7-8",
@@ -19,7 +19,7 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "OL Priority #2 (Head -> Gloves). All Abnormal Attacker T9M goes here."
+  "tip": ""
  },
  {
   "name": "Quiry: Blind Rudolph",
@@ -30,10 +30,10 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "Elysion Attacker T9M #1 (Elysion Tower). OL lines: Elemental DMG + Max Ammo. Not rated by Prydwen yet, so OL after Modernia and Asuka."
+  "tip": ""
  },
  {
-  "name": "Privaty",
+  "name": "Sin: Swift Bunny",
   "rank": 4,
   "slots": [
    "T7-8",
@@ -41,10 +41,10 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "2★ Treasure ready! Elysion Attacker T9M #2, after Quiry."
+  "tip": ""
  },
  {
-  "name": "Laplace: Ultimate Hero",
+  "name": "Helm",
   "rank": 5,
   "slots": [
    "T7-8",
@@ -52,10 +52,10 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "Missilis Attacker T9M #1."
+  "tip": "Treasure #1"
  },
  {
-  "name": "Milk: Blooming Bunny",
+  "name": "Privaty",
   "rank": 6,
   "slots": [
    "T7-8",
@@ -63,21 +63,10 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "Tetra Attacker T9M #1."
+  "tip": "Treasure #2"
  },
  {
-  "name": "Helm",
-  "rank": 9,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
-  "tip": "Jumps into Top 3 as soon as she reaches 2★ for SSS Treasure!"
- },
- {
-  "name": "Sin: Swift Bunny",
+  "name": "Privaty: Unkind Maid",
   "rank": 7,
   "slots": [
    "T7-8",
@@ -85,10 +74,10 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "Missilis Attacker T9M #2."
+  "tip": ""
  },
  {
-  "name": "Alice",
+  "name": "Asuka",
   "rank": 8,
   "slots": [
    "T7-8",
@@ -96,10 +85,21 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "Tetra Attacker T9M #2 (needs Charge Speed + Max Ammo OL lines)."
+  "tip": ""
  },
  {
-  "name": "Drake",
+  "name": "Modernia",
+  "rank": 9,
+  "slots": [
+   "T7-8",
+   "T7-8",
+   "T7-8",
+   "T7-8"
+  ],
+  "tip": ""
+ },
+ {
+  "name": "Bready: Santa Stollen",
   "rank": 10,
   "slots": [
    "T7-8",
@@ -107,7 +107,7 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "2★ Treasure ready • Shares priority with Maid Privaty / Maxwell."
+  "tip": ""
  },
  {
   "name": "Crown",
@@ -118,7 +118,7 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "#1 Defender & #1 Pilgrim Defender T9M (+3/+5 for HP/CP, OL after main DPS)."
+  "tip": ""
  },
  {
   "name": "Moran",
@@ -129,7 +129,7 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "Tetra Defender T9M for Arena P1 tanking."
+  "tip": "Treasure #3"
  },
  {
   "name": "Centi",
@@ -140,10 +140,10 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "Missilis Defender T9M for Arena & Missilis Tower."
+  "tip": "PvP Treasure"
  },
  {
-  "name": "Diesel",
+  "name": "Blanc",
   "rank": 4,
   "slots": [
    "T7-8",
@@ -151,7 +151,40 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "Temp Elysion Defender T9M (or save 1 set for Anchor: Innocent Maid)."
+  "tip": ""
+ },
+ {
+  "name": "Jackal",
+  "rank": 5,
+  "slots": [
+   "T7-8",
+   "T7-8",
+   "T7-8",
+   "T7-8"
+  ],
+  "tip": ""
+ },
+ {
+  "name": "Rumani",
+  "rank": 6,
+  "slots": [
+   "T7-8",
+   "T7-8",
+   "T7-8",
+   "T7-8"
+  ],
+  "tip": ""
+ },
+ {
+  "name": "Diesel",
+  "rank": 7,
+  "slots": [
+   "T7-8",
+   "T7-8",
+   "T7-8",
+   "T7-8"
+  ],
+  "tip": "#7 and below: leftover gear only"
  },
  {
   "name": "Liter",
@@ -162,7 +195,7 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "Missilis Supporter T9M #1 (keep +0 to +3, delay OL)."
+  "tip": ""
  },
  {
   "name": "Naga",
@@ -173,32 +206,10 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "Missilis Supporter T9M #2."
+  "tip": ""
  },
  {
-  "name": "Blanc",
-  "rank": 5,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
-  "tip": "Tetra Defender T9M #2, after Moran (PvP)."
- },
- {
-  "name": "Jackal",
-  "rank": 6,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
-  "tip": "PvP priority (note: Jackal uses Defender gear!)."
- },
- {
-  "name": "Trina",
+  "name": "Brid: Silent Track",
   "rank": 3,
   "slots": [
    "T7-8",
@@ -206,21 +217,10 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "Missilis Supporter T9M #3 (PvP). OL lines: Charge Speed; leveling not needed."
+  "tip": ""
  },
  {
-  "name": "Bready: Santa Stollen",
-  "rank": 11,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
-  "tip": "Tetra Attacker T9M #3 (after Milk and Alice)."
- },
- {
-  "name": "Brid: Silent Track",
+  "name": "Trina",
   "rank": 4,
   "slots": [
    "T7-8",
@@ -228,10 +228,10 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "Elysion Supporter T9M #1 (or save for Mast: Romantic Maid)."
+  "tip": ""
  },
  {
-  "name": "Dorothy",
+  "name": "Noise",
   "rank": 5,
   "slots": [
    "T7-8",
@@ -239,6 +239,50 @@
    "T7-8",
    "T7-8"
   ],
-  "tip": "Pilgrim Supporter T9M #1."
+  "tip": ""
+ },
+ {
+  "name": "Dorothy",
+  "rank": 6,
+  "slots": [
+   "T7-8",
+   "T7-8",
+   "T7-8",
+   "T7-8"
+  ],
+  "tip": ""
+ },
+ {
+  "name": "Pepper",
+  "rank": 7,
+  "slots": [
+   "T7-8",
+   "T7-8",
+   "T7-8",
+   "T7-8"
+  ],
+  "tip": ""
+ },
+ {
+  "name": "Cocoa",
+  "rank": 8,
+  "slots": [
+   "T7-8",
+   "T7-8",
+   "T7-8",
+   "T7-8"
+  ],
+  "tip": ""
+ },
+ {
+  "name": "Admi",
+  "rank": 9,
+  "slots": [
+   "T7-8",
+   "T7-8",
+   "T7-8",
+   "T7-8"
+  ],
+  "tip": ""
  }
 ]

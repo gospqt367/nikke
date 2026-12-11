@@ -75,8 +75,6 @@ function applyOverrides(base, ov) {
     }
   });
   joinUnits(data);
-  data.squads.forEach(sq => {
-  });
   data.gearPriority.forEach(g => {
     if (ov.gearSlots?.[g.name]) g.slots = [...ov.gearSlots[g.name]];
   });
@@ -261,10 +259,10 @@ function renderSquads() {
         const u = findUnit(mName);
         if (!u) {
           return `<div class="slot"><div class="nikke-card" style="opacity:.65;cursor:default">
-            <div class="nc-top"><span class="pos-badge">P${idx+1}</span>${burstHTML("I")}</div>
+            <div class="nc-top"><span class="pos-badge">P${idx+1}</span></div>
             <div class="nc-body">
               ${avatarHTML(mName, "Electric")}
-              <div class="nc-info"><div class="nc-name">${mName}</div><div class="nc-meta">${mName.includes("(Target)") ? "Target" : "Not in roster (SSR only)"}</div></div>
+              <div class="nc-info"><div class="nc-name">${mName}</div><div class="nc-meta">${mName.includes("(Target)") ? "Target" : "Not tracked"}</div></div>
             </div>
           </div>${swapSelectHTML(sq, idx)}</div>`;
         }
@@ -293,7 +291,7 @@ function renderSquads() {
             <div class="squad-title">${sq.title} <span class="tag-mode">${sq.badge}</span></div>
           </div>
           <div class="team-row">${cards}</div>
-          <div class="squad-note">${escHTML(sq.note)}</div>
+          ${sq.note ? `<div class="squad-note">${escHTML(sq.note)}</div>` : ""}
         </div>
       `);
     });
@@ -352,7 +350,7 @@ function renderGear() {
             </div>
           </div>
           <div class="gear-slots">${slotsHTML}</div>
-          <div style="font-size:11px;color:var(--muted);">${g.tip}</div>
+          <div style="font-size:11px;color:var(--muted);">${escHTML(g.tip)}</div>
         </div>
       `);
     });
@@ -377,7 +375,7 @@ function renderWishlist() {
           <div style="font-size:11px;color:var(--muted);font-weight:800;">Slot #${idx+1}</div>
         </div>
         <input type="text" value="${it.name.replace(/"/g, '&quot;')}" onchange="updateWishlistSlot('${group}', ${idx}, this.value)" />
-        <div class="wl-note">${it.note}</div>
+        ${it.note ? `<div class="wl-note">${escHTML(it.note)}</div>` : ""}
       </div>
     `).join("");
     wrap.insertAdjacentHTML("beforeend", `
@@ -441,9 +439,9 @@ function renderCubes() {
     const empty = `<div class="cube-slot empty"><div class="cube-plus">+</div><div class="cube-slot-name">Free</div></div>`.repeat(free);
     return `<div class="cube-card">
       <div class="cube-head"><span class="pri-name">${escHTML(c.name)}</span>
-        <span class="pri-tag ${free ? "warn" : ""}">${c.members.length}/${c.slots} slots</span></div>
+        <span class="pri-tag ${free ? "warn" : ""}">${c.level ? `Lv.${c.level} · ` : ""}${c.members.length}/${c.slots}</span></div>
       <div class="cube-members">${members}${empty}</div>
-      <div class="pri-why">${escHTML(c.note || "")}</div>
+      ${c.note ? `<div class="pri-why">${escHTML(c.note)}</div>` : ""}
     </div>`;
   }).join("") + `</div>`;
 }
@@ -458,40 +456,69 @@ function priUnit(name) {
     <div class="pri-sub">${escHTML(u.cls)} ${burstHTML(u.burst)}</div></div></div>`;
 }
 
-function renderPriorities() {
-  const wrap = document.getElementById("prioritiesContainer");
-  const pr = state.priorities || {};
-  const empty = `<div class="pri-empty">Nothing here yet. Ask the AI to add targets in <code>data/priorities.json</code>.</div>`;
+const DOLL_RANK = { None: 0, R: 1, SR: 2, Treasure: 3 };
 
-  const tr = (pr.treasure || []).map((it, i) => {
+function renderTreasures(list) {
+  let rank = 0;
+  return `<div class="pri-list">` + list.map(it => {
     const u = findUnit(it.name);
+    const owned = !!u && u.doll === "Treasure";
     const steps = (it.steps || []).map(st => {
-      const done = st.minStars !== undefined ? !!u && u.stars >= st.minStars
+      const done = owned || (st.minStars !== undefined ? !!u && u.stars >= st.minStars
         : st.minDollLv !== undefined ? !!u && u.dollLv >= st.minDollLv && (!st.doll || u.doll === st.doll)
-        : !!st.done;
+        : !!st.done);
       return { label: st.label, done };
     });
     const n = steps.filter(x => x.done).length;
     const ready = steps.length > 0 && n === steps.length;
+    const starStep = (it.steps || []).find(st => st.minStars !== undefined);
+    const waiting = it.interim && starStep && !owned && (!u || u.stars < starStep.minStars);
     return `<div class="pri-row">
-      <div class="rank-num">#${i + 1}</div>${priUnit(it.name)}
+      <div class="rank-num">${it.unranked ? "•" : "#" + ++rank}</div>${priUnit(it.name)}
       <div class="pri-mid">
         <div class="pri-steps">${steps.map(x => `<span class="pri-step ${x.done ? "done" : ""}">${x.done ? "✓" : "○"} ${escHTML(x.label)}</span>`).join("")}</div>
-        <span class="pri-tag ${ready ? "ok" : ""}">${ready ? "Ready for Treasure" : `${n}/${steps.length}`}</span>
+        <span class="pri-tag ${ready ? "ok" : ""}">${owned ? "Equipped" : ready ? "Ready" : `${n}/${steps.length}`}</span>
       </div>
-      <div class="pri-why">${escHTML(it.why || "")}</div>
+      <div class="pri-why">${waiting ? `Until ${escHTML(starStep.label)}: ${escHTML(it.interim)}` : ""}</div>
     </div>`;
-  }).join("");
+  }).join("") + `</div>`;
+}
 
-  const group = (title, note, body) => `
+// One column per weapon. "now" comes from the roster, so it updates when the owner edits a doll.
+function renderDolls(groups) {
+  return `<div class="doll-grid">` + groups.map(g => {
+    const rows = g.items.map(it => {
+      const u = findUnit(it.name);
+      const cur = u ? u.doll || "None" : "None";
+      const met = !!u && (DOLL_RANK[cur] > DOLL_RANK[it.doll] || (cur === it.doll && u.dollLv >= it.lv));
+      const now = !u ? "" : cur === "None" ? "no doll" : cur === "Treasure" ? "Treasure" : `${cur} ${u.dollLv}`;
+      const click = u ? ` onclick="openUnitModal('${jsq(u.name)}')"` : "";
+      return `<div class="doll-row${u ? " pri-click" : ""}${met ? " met" : ""}"${click}>
+        ${avatarHTML(it.name, u ? u.el : "Iron")}
+        <div class="doll-info"><div class="doll-name">${escHTML(it.name)}</div>
+          <div class="pri-sub">${now ? `Now: ${escHTML(now)}` : "Not tracked"}</div>
+          ${it.note ? `<div class="pri-sub">${escHTML(it.note)}</div>` : ""}</div>
+        <span class="doll-tag doll-${it.doll}">${met ? "✓ " : ""}${it.doll} ${it.lv}</span>
+      </div>`;
+    }).join("");
+    return `<div class="doll-col"><div class="doll-weapon">${escHTML(g.weapon)}</div>${rows}</div>`;
+  }).join("") + `</div>`;
+}
+
+function renderPriorities() {
+  const wrap = document.getElementById("prioritiesContainer");
+  const pr = state.priorities || {};
+  const empty = `<div class="pri-empty">Nothing here yet.</div>`;
+  const group = (title, body) => `
     <div class="wl-group">
-      <div class="wl-title"><span>${title}</span><span style="font-size:11px;color:var(--muted);font-weight:600">${note}</span></div>
+      <div class="wl-title"><span>${title}</span></div>
       ${body || empty}
     </div>`;
 
   wrap.innerHTML =
-    group("Treasure Targets", "Ordered by priority. Stars update from your roster.", `<div class="pri-list">${tr}</div>`) +
-    group("Cubes", "Harmony Cube slots and who uses them", renderCubes());
+    group("Treasures", pr.treasure?.length ? renderTreasures(pr.treasure) : "") +
+    group("Dolls", pr.dolls?.length ? renderDolls(pr.dolls) : "") +
+    group("Cubes", renderCubes());
 }
 
 function openUnitModal(name) {

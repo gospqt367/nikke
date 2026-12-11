@@ -2,7 +2,7 @@
  {
   "id": "campaign",
   "cat": "pve",
-  "title": "Campaign / Sim Room / Lost Sector",
+  "title": "Campaign / Main Tower / Sim Room / Lost Sector",
   "badge": "Main PvE (Auto)",
   "members": [
    "Liter",
@@ -11,7 +11,7 @@
    "Milk: Blooming Bunny",
    "Naga"
   ],
-  "note": "Team set by the owner.",
+  "note": "",
   "swaps": []
  },
  {
@@ -26,7 +26,7 @@
    "Sin: Swift Bunny",
    "Naga"
   ],
-  "note": "Team set by the owner.",
+  "note": "",
   "swaps": []
  },
  {
@@ -41,7 +41,7 @@
    "Maxwell",
    "Naga"
   ],
-  "note": "Team set by the owner.",
+  "note": "",
   "swaps": []
  },
  {
@@ -56,7 +56,7 @@
    "Asuka",
    "Naga"
   ],
-  "note": "Team set by the owner.",
+  "note": "",
   "swaps": []
  },
  {
@@ -71,7 +71,7 @@
    "Milk: Blooming Bunny",
    "Naga"
   ],
-  "note": "Team set by the owner.",
+  "note": "",
   "swaps": []
  },
  {
@@ -86,7 +86,7 @@
    "Privaty: Unkind Maid",
    "Naga"
   ],
-  "note": "Team set by the owner.",
+  "note": "",
   "swaps": []
  },
  {
@@ -101,7 +101,7 @@
    "Laplace: Ultimate Hero",
    "Jackal"
   ],
-  "note": "Strict P1 to P5 order.",
+  "note": "",
   "swaps": []
  },
  {
@@ -116,7 +116,7 @@
    "Laplace: Ultimate Hero",
    "Jackal"
   ],
-  "note": "Strict P1 to P5 order.",
+  "note": "",
   "swaps": []
  },
  {
@@ -131,7 +131,7 @@
    "Rumani",
    "Sin: Swift Bunny"
   ],
-  "note": "Strict P1 to P5 order.",
+  "note": "",
   "swaps": []
  },
  {
@@ -146,7 +146,7 @@
    "Drake",
    "Sugar"
   ],
-  "note": "Strict P1 to P5 order.",
+  "note": "",
   "swaps": []
  },
  {
@@ -161,7 +161,7 @@
    "Sin: Swift Bunny",
    "Maxwell"
   ],
-  "note": "Team set by the owner.",
+  "note": "",
   "swaps": []
  },
  {
@@ -176,7 +176,7 @@
    "Milk: Blooming Bunny",
    "Alice"
   ],
-  "note": "Team set by the owner.",
+  "note": "",
   "swaps": []
  },
  {
@@ -191,7 +191,7 @@
    "Privaty",
    "Helm"
   ],
-  "note": "Team set by the owner.",
+  "note": "",
   "swaps": []
  },
  {
@@ -206,7 +206,7 @@
    "Isabel",
    "Empty slot (Target)"
   ],
-  "note": "Team set by the owner.",
+  "note": "",
   "swaps": []
  },
  {
@@ -221,7 +221,7 @@
    "Quiry: Blind Rudolph",
    "Naga"
   ],
-  "note": "Team set by the owner.",
+  "note": "",
   "swaps": []
  },
  {
@@ -236,7 +236,7 @@
    "Helm",
    "Maxwell"
   ],
-  "note": "Team set by the owner.",
+  "note": "",
   "swaps": []
  },
  {
@@ -251,7 +251,7 @@
    "Asuka",
    "Modernia"
   ],
-  "note": "Team set by the owner.",
+  "note": "",
   "swaps": []
  },
  {
@@ -266,7 +266,7 @@
    "Privaty: Unkind Maid",
    "Diesel"
   ],
-  "note": "Team set by the owner.",
+  "note": "",
   "swaps": []
  },
  {
@@ -281,7 +281,7 @@
    "Alice",
    "Guillotine"
   ],
-  "note": "Team set by the owner.",
+  "note": "",
   "swaps": []
  }
 ]

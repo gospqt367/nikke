@@ -15,11 +15,11 @@ Facts live in exactly one place. Every other file refers to a Nikke by its exact
 |---|---|---|
 | `data/catalog.json` | Static facts per **SSR** Nikke: `name, mfg, el, burst, cls, skillBudget, skillMax, skillSrc` | via join |
 | `data/roster.json` | Owned **SSR** Nikkes only: `name, stars (0-3), doll (None/R/SR/Treasure), dollLv (0-15), note, img?` | Roster, Squads, Priorities |
-| `data/cubes.json` | Harmony Cubes: `name, slots, members[], note` | Priorities |
+| `data/cubes.json` | Harmony Cubes: `name, level?, slots, members[], note` | Priorities |
 | `data/squads.json` | `{id, cat (pve/pvp/tower/raid), title, badge, members[5], note, swaps:[{pos 1-5, with, why}]}`. One main team per squad, alternatives only as single-slot swaps (no test teams). Unowned targets end with `(Target)` | Squads |
 | `data/gear.json` | `{name, rank, slots[4 of T7-8/T9/T9M/OL], tip}`. Class is derived from the catalog; rank is unique per class | Gear Priority |
 | `data/wishlist.json` | Keys `Pilgrim / Over-Spec`, `Elysion`, `Missilis`, `Tetra`, 5 `{name, note}` each | Wishlist |
-| `data/priorities.json` | `{updated, treasure:[{name, steps:[{label, minStars} / {label, minDollLv, doll} / {label, done}], why}]}`. Order = priority | Priorities |
+| `data/priorities.json` | `{updated, treasure:[{name, interim, unranked?, steps:[{label, minStars} / {label, minDollLv, doll} / {label, done}]}], dolls:[{weapon, items:[{name, doll (R/SR), lv, note}]}]}`. Treasure order = priority. Treasure units are not repeated under dolls | Priorities |
 | `data/profile.json` | Context for the AI only: commander, preferences, spare dolls, `lastUpdated` | no |
 | `icons/` | Filled by the "Fetch Nikke icons" workflow. Do not edit by hand | yes |
 | `CHANGELOG.md` | One line per update | no |
@@ -40,6 +40,7 @@ From Prydwen's PvE path, e.g. `4/4/4 -> 7/4/7 -> 7/4/10 (-> 10/4/10)`: budget = 
 8. Tell the owner what changed in 3-5 lines and what you were unsure about.
 
 ## Rules
+- Keep notes minimal: leave `note`/`tip` empty unless it changes what the owner does.
 - Roster is SSR only. SR/R units are not tracked.
 - A new catalog/roster name triggers the icon workflow on push. Check the run a minute later.
 - Screenshots: read only numbers you can see; icons carry no names, so list what you matched and mark guesses. Never write "~" estimates. Show old -> new and let the owner confirm anything uncertain before saving.

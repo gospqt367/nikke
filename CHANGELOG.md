@@ -1,5 +1,6 @@
 # Changelog (newest first)
 
+- 2026-12-11: synced the owner's document (gear order, cubes, treasures, dolls, wishlist), trimmed notes; Priorities split into Treasures / Dolls / Cubes; tabs moved to a left sidebar.
 - 2026-12-11: All squads (campaign, 5 EX interception, 4 towers, arenas, 5 solo raid teams) set exactly as given by the owner; swaps and old notes cleared. SR units Neon and Anis are used but not tracked in the roster.
 - 2026-12-11: Campaign, 5 EX interception, Rookie Arena and 3 Special Arena teams set exactly as given by the owner (no swaps).
 - 2026-12-11: Rookie Arena team and Special Arena teams 1-3 rebuilt from owned units (Jackal speed team, Alice support team, PvE high-CP team) using Prydwen SP Arena and Nikke.gg arena guides (undated). Real top comps need Scarlet, Biscuit, Rapunzel or Noah.
