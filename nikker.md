@@ -53,9 +53,9 @@
 
 - Team 1: Liter – Crown – Laplace: Ultimate Hero – Quiry: Blind Rudolph – Naga
 - Team 2: Dorothy – Bready: Santa Stollen – Milk: Blooming Bunny – Red Hood – Privaty
-- Team 3: Volume – Brid: Silent Track – Asuka – Diesel: Winter Sweets – Modernia
-- Team 4: Pepper – Trina – Sin: Swift Bunny – Privaty: Unkind Maid – Drake
-- Team 5: Noise – Admi – Alice – Maxwell – Cocoa
+- Team 3: Volume – Brid: Silent Track – Helm – Diesel: Winter Sweets – Modernia
+- Team 4: Pepper – Trina – Sin: Swift Bunny – Privaty: Unkind Maid – Asuka
+- Team 5: Rumani – Blanc – Novel – Alice – Maxwell
 
 ## 2. TREASURE
 
