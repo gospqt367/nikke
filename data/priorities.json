@@ -42,12 +42,6 @@
      "note": ""
     },
     {
-     "name": "Centi",
-     "doll": "SR",
-     "lv": 5,
-     "note": ""
-    },
-    {
      "name": "Trina",
      "doll": "SR",
      "lv": 5,
@@ -84,12 +78,6 @@
     },
     {
      "name": "Red Hood",
-     "doll": "SR",
-     "lv": 15,
-     "note": ""
-    },
-    {
-     "name": "Helm",
      "doll": "SR",
      "lv": 15,
      "note": ""
@@ -140,18 +128,6 @@
   {
    "weapon": "AR",
    "items": [
-    {
-     "name": "Privaty",
-     "doll": "SR",
-     "lv": 15,
-     "note": ""
-    },
-    {
-     "name": "Moran",
-     "doll": "SR",
-     "lv": 15,
-     "note": "SR5 first"
-    },
     {
      "name": "Asuka",
      "doll": "SR",

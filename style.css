@@ -229,10 +229,12 @@ button { cursor: pointer; }
 @media (max-width: 800px) { .tbl-scroll { overflow-x: auto; } .tbl { min-width: 560px; } }
 
 /* Cubes */
-.cube-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 10px; align-items: start; }
-.cube-card { background: var(--bg-elev); border: 1px solid var(--border); border-radius: 10px; padding: 12px; display: grid; gap: 10px; }
+.cube-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; align-items: stretch; }
+@media (max-width: 1100px) { .cube-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .cube-grid { grid-template-columns: 1fr; } }
+.cube-card { background: var(--bg-elev); border: 1px solid var(--border); border-radius: 10px; padding: 12px; display: grid; gap: 10px; align-content: start; }
 .cube-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-.cube-members { display: grid; grid-template-columns: repeat(auto-fill, minmax(62px, 1fr)); gap: 8px; }
+.cube-members { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; align-items: start; }
 .cube-slot { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 0; text-align: center; }
 .cube-slot-name { font-size: 10px; font-weight: 700; line-height: 1.2; overflow-wrap: anywhere; }
 .cube-slot.empty { color: var(--muted); }

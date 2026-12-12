@@ -70,7 +70,6 @@
 
 - Laplace: Ultimate Hero: SR Lv.15
 - Diesel: Winter Sweets: SR Lv.5
-- Centi: SR Lv.5
 - Trina: SR Lv.5
 - Jackal: SR Lv.5
 - Noise: SR Lv.5
@@ -80,7 +79,6 @@
 
 - Milk: Blooming Bunny: SR Lv.15
 - Red Hood: SR Lv.15
-- Helm: SR Lv.15 (đã đạt)
 - Sin: Swift Bunny: SR Lv.5 → SR Lv.15
 - Bready: Santa Stollen: SR Lv.5
 - Maxwell: SR Lv.5
@@ -93,8 +91,6 @@
 
 ### AR (Súng trường)
 
-- Privaty: SR Lv.15
-- Moran: SR Lv.5 → SR Lv.15
 - Asuka: SR Lv.5
 - Blanc: SR Lv.5
 - Dorothy: SR Lv.5
@@ -103,7 +99,6 @@
 
 - Naga: SR Lv.5
 - Brid: Silent Track: SR Lv.5
-- Privaty: Unkind Maid: SR Lv.5
 - Pepper: SR Lv.0 → SR Lv.5
 
 ### SMG (Tiểu liên)
