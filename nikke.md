@@ -1,5 +1,23 @@
 # NIKKE — GOSPQT
 
+## 0. QUY TẮC LÀM VIỆC
+
+### 0.1. Lối chơi & xếp đội
+
+- Chơi Auto là chính: ưu tiên đội auto hơn bắn tay; xếp thứ tự trái → phải để AI nổ Burst đúng nhịp.
+- Không kẹt vòng Burst: luôn xoay 20 giây/nhịp ở cả B1, B2, B3 (không để B nào chỉ có 1 tướng hồi 40s hoặc 60s).
+- Đội phải đủ 4 tiêu chí: mạnh nhất trong kho hiện có; có synergy; đúng cơ chế, nguyên tố, loại súng của content; không trùng tướng ở chế độ nhiều đội (Special Arena, Solo Raid, Lost Sector).
+
+### 0.2. Cách trả lời & nguồn
+
+- Chốt 1 đội tối ưu nhất, hạn chế đội phụ.
+- Dựa trên nguồn uy tín và mới nhất: tier list, kỹ năng, hệ yếu theo Prydwen, Nikke.gg, Wiki Fandom; không nhớ mang máng.
+- Khi sửa `nikke.md`: mỗi mục có thay đổi là một đoạn Markdown riêng; phần giải thích để bên dưới, không bọc Markdown.
+
+### 0.3. Mốc tài khoản
+
+- Đã qua Lv.160, đang trước Chương 18 (chưa cần tốn Đá xanh quay dòng Overload).
+
 ## 1. SQUADS
 
 ### 1.1. Campaign
