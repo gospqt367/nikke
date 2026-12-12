@@ -4,11 +4,7 @@ let state = null;
 let currentSquadCat = "pve";
 
 function joinUnits(data) {
-  const cat = Object.fromEntries((data.catalog || []).map(c => [c.name, c]));
-  data.roster = data.roster.map(u => {
-    const c = cat[u.name] || {};
-    return { mfg: "", el: "Iron", burst: "I", cls: "Attacker", skillBudget: null, skillMax: null, ...c, ...u, mfg: u.mfg ?? c.mfg ?? "" };
-  });
+  data.roster = data.nikkers;
   return data;
 }
 
@@ -20,15 +16,15 @@ function skillText(u) {
 async function initApp() {
   try {
     const opts = { cache: "no-store" };
-    const files = ["roster", "squads", "gear", "wishlist", "priorities", "catalog", "cubes"];
+    const files = ["nikkers", "squads", "gear", "wishlist", "priorities", "cubes"];
     const responses = await Promise.all(files.map(f => fetch(`./data/${f}.json`, opts)));
     if (responses.some(r => !r.ok)) {
       throw new Error("Failed to load one or more JSON files in ./data/");
     }
     const texts = await Promise.all(responses.map(r => r.text()));
 
-    const [roster, squads, gearPriority, wishlist, priorities, catalog, cubes] = texts.map(t => JSON.parse(t));
-    state = joinUnits({ roster, squads, gearPriority, wishlist, priorities, catalog, cubes });
+    const [nikkers, squads, gearPriority, wishlist, priorities, cubes] = texts.map(t => JSON.parse(t));
+    state = joinUnits({ nikkers, squads, gearPriority, wishlist, priorities, cubes });
     renderAll();
   } catch (err) {
     document.getElementById("mainContainer").innerHTML = `
@@ -108,7 +104,7 @@ function renderSquads() {
       const cards = sq.members.map((mName, idx) => {
         const u = findUnit(mName);
         if (!u) {
-          return `<div class="nikke-card" style="opacity:.65">
+          return `<div class="nikker-card" style="opacity:.65">
             <div class="nc-top"><span class="pos-badge">P${idx+1}</span></div>
             <div class="nc-body">
               ${avatarHTML(mName, "Electric")}
@@ -116,7 +112,7 @@ function renderSquads() {
             </div>
           </div>`;
         }
-        return `<div class="nikke-card el-${u.el}">
+        return `<div class="nikker-card el-${u.el}">
           <div class="nc-top">
             <span class="pos-badge">P${idx+1} • <span class="mfg-dot mfg-${u.mfg}">${u.mfg}</span></span>
             ${burstHTML(u.burst)}
@@ -207,7 +203,7 @@ function renderRoster() {
   );
   document.getElementById("rosterCount").textContent = state.roster.length;
   document.getElementById("rosterContainer").innerHTML = list.map(u => `
-    <div class="nikke-card el-${u.el}">
+    <div class="nikker-card el-${u.el}">
       <div class="nc-top">
         <span class="pos-badge"><span class="mfg-dot mfg-${u.mfg}">${u.mfg}</span> • ${u.el}</span>
         ${burstHTML(u.burst)}
@@ -279,7 +275,7 @@ function renderTreasures(list) {
     <td>${r.it.stars}★ + <span class="doll-tag doll-${r.it.doll}">${r.it.doll} ${r.it.lv}</span>${r.it.interim && !r.starsOk && !r.equipped ? `<div class="pri-sub">Until ${r.it.stars}★: ${escHTML(r.it.interim)}</div>` : ""}</td>
     <td><span class="pri-tag ${r.equipped || !r.need ? "ok" : ""}">${r.equipped ? "Equipped" : r.need ? `Needs ${escHTML(r.need)}` : "Ready"}</span></td>
   </tr>`).join("");
-  return `<div class="tbl-scroll"><table class="tbl"><thead><tr><th>#</th><th>Nikke</th><th>Equipped</th><th>Goal</th><th>Status</th></tr></thead><tbody>${tr}</tbody></table></div>`;
+  return `<div class="tbl-scroll"><table class="tbl"><thead><tr><th>#</th><th>Nikker</th><th>Equipped</th><th>Goal</th><th>Status</th></tr></thead><tbody>${tr}</tbody></table></div>`;
 }
 
 function renderDolls(groups) {
@@ -293,7 +289,7 @@ function renderDolls(groups) {
       <td><span class="pri-tag ${met ? "ok" : ""}">${met ? "Done" : "To do"}</span></td>
     </tr>`;
   }).join("")).join("");
-  return `<div class="tbl-scroll"><table class="tbl"><thead><tr><th>Nikke</th><th>Equipped</th><th>Goal</th><th>Status</th></tr></thead><tbody>${tr}</tbody></table></div>`;
+  return `<div class="tbl-scroll"><table class="tbl"><thead><tr><th>Nikker</th><th>Equipped</th><th>Goal</th><th>Status</th></tr></thead><tbody>${tr}</tbody></table></div>`;
 }
 
 function renderPriorities() {

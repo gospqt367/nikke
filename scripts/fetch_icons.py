@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download Nikke icons into ./icons/ so the site serves them itself.
+"""Download Nikker icons into ./icons/ so the site serves them itself.
 
 Runs on GitHub's servers (.github/workflows/fetch-icons.yml), so a company
 firewall never touches the download. File names match getIconUrl() in app.js:
@@ -39,7 +39,7 @@ def collect():
     def add(x):
         if isinstance(x, str) and x.strip() and "(Target)" not in x:
             names.add(x.strip())
-    for u in json.load(open("data/roster.json")): add(u["name"])
+    for u in json.load(open("data/nikkers.json")): add(u["name"])
     for g in json.load(open("data/gear.json")): add(g["name"])
     for s in json.load(open("data/squads.json")):
         for m in s["members"]: add(m)

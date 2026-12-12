@@ -7,7 +7,10 @@
   "cls": "Supporter",
   "skillBudget": "7/4/10",
   "skillMax": "10/4/10",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 3,
+  "doll": "R",
+  "dollLv": 15
  },
  {
   "name": "Naga",
@@ -17,7 +20,10 @@
   "cls": "Supporter",
   "skillBudget": "7/7/7",
   "skillMax": "10/10/10",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Emma",
@@ -27,7 +33,10 @@
   "cls": "Supporter",
   "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 1,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Dorothy",
@@ -37,7 +46,10 @@
   "cls": "Supporter",
   "skillBudget": "10/4/10",
   "skillMax": "10/7/10",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Noise",
@@ -47,7 +59,10 @@
   "cls": "Supporter",
   "skillBudget": "4/4/4",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Yan",
@@ -57,7 +72,10 @@
   "cls": "Supporter",
   "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 3,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Pepper",
@@ -67,7 +85,10 @@
   "cls": "Supporter",
   "skillBudget": "4/4/4",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Trina",
@@ -77,7 +98,10 @@
   "cls": "Supporter",
   "skillBudget": "4/7/7",
   "skillMax": "4/10/10",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Brid: Silent Track",
@@ -87,7 +111,10 @@
   "cls": "Supporter",
   "skillBudget": "7/7/7",
   "skillMax": "10/10/10",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Anne: Miracle Fairy",
@@ -97,7 +124,10 @@
   "cls": "Supporter",
   "skillBudget": "4/4/4",
   "skillMax": "4/4/7",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Admi",
@@ -107,7 +137,10 @@
   "cls": "Supporter",
   "skillBudget": "1/1/5",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 1,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Mary",
@@ -117,7 +150,10 @@
   "cls": "Supporter",
   "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Exia",
@@ -127,7 +163,10 @@
   "cls": "Supporter",
   "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Frima",
@@ -137,7 +176,10 @@
   "cls": "Supporter",
   "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Cocoa",
@@ -147,7 +189,10 @@
   "cls": "Supporter",
   "skillBudget": "4/4/4",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Elegg",
@@ -157,7 +202,10 @@
   "cls": "Supporter",
   "skillBudget": "4/4/7",
   "skillMax": "7/7/10",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Crown",
@@ -167,7 +215,10 @@
   "cls": "Defender",
   "skillBudget": "10/10/10",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "R",
+  "dollLv": 15
  },
  {
   "name": "Centi",
@@ -177,7 +228,10 @@
   "cls": "Defender",
   "skillBudget": "4/4/4",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 3,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Blanc",
@@ -187,7 +241,10 @@
   "cls": "Defender",
   "skillBudget": "4/4/10",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 1,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Moran",
@@ -197,7 +254,10 @@
   "cls": "Defender",
   "skillBudget": "4/4/4",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Diesel",
@@ -207,7 +267,10 @@
   "cls": "Defender",
   "skillBudget": "4/4/4",
   "skillMax": "4/10/4",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 1,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Poli",
@@ -217,7 +280,10 @@
   "cls": "Defender",
   "skillBudget": "4/4/7",
   "skillMax": "4/4/10",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Jackal",
@@ -227,7 +293,10 @@
   "cls": "Defender",
   "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Rumani",
@@ -237,7 +306,10 @@
   "cls": "Defender",
   "skillBudget": "4/4/4",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Rei",
@@ -247,7 +319,10 @@
   "cls": "Defender",
   "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 3,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Crow",
@@ -257,7 +332,10 @@
   "cls": "Defender",
   "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 2,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Novel",
@@ -267,7 +345,10 @@
   "cls": "Defender",
   "skillBudget": "1/1/7",
   "skillMax": "4/4/10",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Yuni",
@@ -277,7 +358,10 @@
   "cls": "Defender",
   "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Helm",
@@ -287,7 +371,10 @@
   "cls": "Attacker",
   "skillBudget": "4/4/7",
   "skillMax": "7/7/7",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "SR",
+  "dollLv": 15
  },
  {
   "name": "Asuka",
@@ -297,7 +384,10 @@
   "cls": "Attacker",
   "skillBudget": "7/7/7",
   "skillMax": "10/10/10",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 1,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Modernia",
@@ -307,7 +397,10 @@
   "cls": "Attacker",
   "skillBudget": "10/10/4",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Privaty",
@@ -317,7 +410,10 @@
   "cls": "Attacker",
   "skillBudget": "7/1/1",
   "skillMax": "10/4/4",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 2,
+  "doll": "R",
+  "dollLv": 15
  },
  {
   "name": "Laplace: Ultimate Hero",
@@ -327,7 +423,10 @@
   "cls": "Attacker",
   "skillBudget": "10/7/10",
   "skillMax": null,
-  "skillSrc": "estimate"
+  "skillSrc": "estimate",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Drake",
@@ -337,7 +436,10 @@
   "cls": "Attacker",
   "skillBudget": "4/4/4",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 2,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Milk: Blooming Bunny",
@@ -347,7 +449,10 @@
   "cls": "Attacker",
   "skillBudget": "10/10/10",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Alice",
@@ -357,7 +462,10 @@
   "cls": "Attacker",
   "skillBudget": "10/4/10",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Sin: Swift Bunny",
@@ -367,7 +475,10 @@
   "cls": "Attacker",
   "skillBudget": "7/7/7",
   "skillMax": "10/10/7",
-  "skillSrc": "estimate"
+  "skillSrc": "estimate",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Maxwell",
@@ -377,7 +488,10 @@
   "cls": "Attacker",
   "skillBudget": "10/1/7",
   "skillMax": "10/4/10",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 3,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Laplace",
@@ -387,7 +501,10 @@
   "cls": "Attacker",
   "skillBudget": "4/4/4",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 1,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Brid",
@@ -397,7 +514,10 @@
   "cls": "Attacker",
   "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 2,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Sugar",
@@ -407,7 +527,10 @@
   "cls": "Attacker",
   "skillBudget": "1/5/5",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Privaty: Unkind Maid",
@@ -417,7 +540,10 @@
   "cls": "Attacker",
   "skillBudget": "7/7/4",
   "skillMax": "10/10/7",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Bready: Santa Stollen",
@@ -427,7 +553,10 @@
   "cls": "Attacker",
   "skillBudget": "7/7/7",
   "skillMax": null,
-  "skillSrc": "estimate"
+  "skillSrc": "estimate",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Eunhwa",
@@ -437,7 +566,10 @@
   "cls": "Attacker",
   "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 2,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Isabel",
@@ -447,7 +579,10 @@
   "cls": "Attacker",
   "skillBudget": "7/7/7",
   "skillMax": "10/10/10",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Julia",
@@ -457,7 +592,10 @@
   "cls": "Attacker",
   "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "D",
@@ -467,7 +605,10 @@
   "cls": "Attacker",
   "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 1,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Rupee",
@@ -477,7 +618,10 @@
   "cls": "Attacker",
   "skillBudget": "4/4/4",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Yulha",
@@ -487,7 +631,10 @@
   "cls": "Attacker",
   "skillBudget": "1/7/1",
   "skillMax": "1/10/1",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Volume",
@@ -497,7 +644,10 @@
   "cls": "Attacker",
   "skillBudget": "1/4/4",
   "skillMax": "1/7/7",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Soline",
@@ -507,7 +657,10 @@
   "cls": "Attacker",
   "skillBudget": "1/1/1",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Epinel",
@@ -517,7 +670,10 @@
   "cls": "Attacker",
   "skillBudget": "4/4/4",
   "skillMax": null,
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Guillotine",
@@ -527,7 +683,10 @@
   "cls": "Attacker",
   "skillBudget": "4/7/4",
   "skillMax": "4/10/4",
-  "skillSrc": "prydwen"
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  },
  {
   "name": "Quiry: Blind Rudolph",
@@ -537,6 +696,9 @@
   "cls": "Attacker",
   "skillBudget": "7/7/7",
   "skillMax": "10/10/10",
-  "skillSrc": "estimate"
+  "skillSrc": "estimate",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  }
 ]

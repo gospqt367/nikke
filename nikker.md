@@ -1,4 +1,4 @@
-# NIKKE — GOSPQT
+# NIKKER — GOSPQT
 
 ## 0. QUY TẮC LÀM VIỆC
 
@@ -12,7 +12,7 @@
 
 - Chốt 1 đội tối ưu nhất, hạn chế đội phụ.
 - Dựa trên nguồn uy tín và mới nhất: tier list, kỹ năng, hệ yếu theo Prydwen, Nikke.gg, Wiki Fandom; không nhớ mang máng.
-- Khi sửa `nikke.md`: mỗi mục có thay đổi là một đoạn Markdown riêng; phần giải thích để bên dưới, không bọc Markdown.
+- Khi sửa `nikker.md`: mỗi mục có thay đổi là một đoạn Markdown riêng; phần giải thích để bên dưới, không bọc Markdown.
 
 ### 0.3. Mốc tài khoản
 

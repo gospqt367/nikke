@@ -1,13 +1,13 @@
-name: Fetch Nikke icons
+name: Fetch Nikker icons
 on:
-  workflow_dispatch:            # Actions tab -> Fetch Nikke icons -> Run workflow
+  workflow_dispatch:            # Actions tab -> Fetch Nikker icons -> Run workflow
     inputs:
       force:
         description: "Re-download icons that already exist"
         type: boolean
         default: false
   push:
-    paths: ["data/**"]          # new Nikke added to your data -> icon fetched automatically
+    paths: ["data/**"]          # new Nikker added to your data -> icon fetched automatically
 permissions:
   contents: write
 jobs:
@@ -21,4 +21,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add icons
-          git diff --cached --quiet || (git commit -m "Update Nikke icons" && git push)
+          git diff --cached --quiet || (git commit -m "Update Nikker icons" && git push)

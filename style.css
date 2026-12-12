@@ -141,8 +141,8 @@ button { cursor: pointer; }
 .mfg-Tetra { color: #f472b6; }
 .mfg-Abnormal { color: #fb923c; }
 
-/* Nikke Card */
-.nikke-card {
+/* Nikker Card */
+.nikker-card {
   background: var(--bg-elev);
   border: 1px solid var(--border);
   border-top: 3px solid var(--border);

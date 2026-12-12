@@ -26,45 +26,36 @@ DOLL = {"None", "R", "SR", "Treasure"}
 CAT = {"pve", "pvp", "tower", "raid"}
 SKILL = re.compile(r"^\d+/\d+/\d+")
 
-roster = load("roster.json"); squads = load("squads.json"); gear = load("gear.json")
+nikkers = load("nikkers.json"); squads = load("squads.json"); gear = load("gear.json")
 wish = load("wishlist.json"); pri = load("priorities.json", required=False)
-catalog = load("catalog.json"); cubes = load("cubes.json", required=False)
+cubes = load("cubes.json", required=False)
 
 cat = {}
-if isinstance(catalog, list):
-    for c in catalog:
-        n = c.get("name", "?")
-        if n in cat: err(f"catalog: duplicate '{n}'")
+if isinstance(nikkers, list):
+    for i, c in enumerate(nikkers):
+        n = c.get("name", f"#{i}")
+        if n in cat: err(f"nikkers: duplicate '{n}'")
         cat[n] = c
-        if c.get("el") not in EL: err(f"catalog {n}: el '{c.get('el')}'")
-        if c.get("mfg") not in MFG: (warn if c.get("mfg") is None else err)(f"catalog {n}: mfg '{c.get('mfg')}' unknown/missing")
-        if c.get("cls") not in CLS: err(f"catalog {n}: cls '{c.get('cls')}'")
-        if c.get("burst") not in BURST: err(f"catalog {n}: burst must be I, II or III")
+        for k in ("name", "mfg", "el", "burst", "cls", "stars", "doll", "dollLv"):
+            if k not in c: err(f"nikkers {n}: missing '{k}'")
+        if c.get("el") not in EL: err(f"nikkers {n}: el '{c.get('el')}'")
+        if c.get("mfg") not in MFG: (warn if c.get("mfg") is None else err)(f"nikkers {n}: mfg '{c.get('mfg')}' unknown/missing")
+        if c.get("cls") not in CLS: err(f"nikkers {n}: cls '{c.get('cls')}'")
+        if c.get("burst") not in BURST: err(f"nikkers {n}: burst must be I, II or III")
         for k in ("skillBudget", "skillMax"):
-            if c.get(k) is not None and not SKILL.match(str(c[k])): err(f"catalog {n}: {k} must look like 7/4/10")
-        if c.get("skillSrc") not in ("prydwen", "estimate", "missing"): err(f"catalog {n}: skillSrc must be prydwen|estimate|missing")
-        if c.get("skillSrc") != "prydwen": warn(f"catalog {n}: skill path is {c.get('skillSrc')} (not confirmed on Prydwen)")
-
-owned = {}
-if isinstance(roster, list):
-    for i, u in enumerate(roster):
-        n = u.get("name", f"#{i}")
-        for k in ["name", "stars", "doll", "dollLv"]:
-            if k not in u: err(f"roster {n}: missing '{k}'")
-        if n in owned: err(f"roster: duplicate name '{n}'")
-        owned[n] = u
-        if n not in cat: err(f"roster {n}: not in catalog.json (add static facts there; SSR only)")
-        if not (isinstance(u.get("stars"), int) and 0 <= u["stars"] <= 3): err(f"roster {n}: stars must be an integer 0-3")
-        if u.get("doll") not in DOLL: err(f"roster {n}: doll '{u.get('doll')}' not in {sorted(DOLL)}")
-        if not (isinstance(u.get("dollLv"), int) and 0 <= u["dollLv"] <= 15): err(f"roster {n}: dollLv must be 0-15")
-        for k in ("mfg", "el", "burst", "cls", "skillCur", "skillTarget", "cube"):
-            if k in u: err(f"roster {n}: '{k}' belongs elsewhere (catalog.json or cubes.json)")
+            if c.get(k) is not None and not SKILL.match(str(c[k])): err(f"nikkers {n}: {k} must look like 7/4/10")
+        if c.get("skillSrc") not in ("prydwen", "estimate", "missing"): err(f"nikkers {n}: skillSrc must be prydwen|estimate|missing")
+        if c.get("skillSrc") != "prydwen": warn(f"nikkers {n}: skill path is {c.get('skillSrc')} (not confirmed on Prydwen)")
+        if not (isinstance(c.get("stars"), int) and 0 <= c["stars"] <= 3): err(f"nikkers {n}: stars must be an integer 0-3")
+        if c.get("doll") not in DOLL: err(f"nikkers {n}: doll '{c.get('doll')}' not in {sorted(DOLL)}")
+        if not (isinstance(c.get("dollLv"), int) and 0 <= c["dollLv"] <= 15): err(f"nikkers {n}: dollLv must be 0-15")
+owned = cat
 
 if isinstance(cubes, list):
     for c in cubes:
         if len(c.get("members", [])) > c.get("slots", 0): err(f"cubes {c.get('name')}: more members than slots")
         for m in c.get("members", []):
-            if m not in owned: err(f"cubes {c.get('name')}: '{m}' not in roster")
+            if m not in owned: err(f"cubes {c.get('name')}: '{m}' not in nikkers.json")
 
 if isinstance(squads, list):
     ids = set()
@@ -76,18 +67,18 @@ if isinstance(squads, list):
         m = s.get("members", [])
         if len(m) != 5: err(f"squads {sid}: needs exactly 5 members (has {len(m)})")
         for x in m:
-            if x not in owned and "(Target)" not in x: warn(f"squads {sid}: '{x}' is not in roster (add it or mark as '(Target)')")
+            if x not in owned and "(Target)" not in x: warn(f"squads {sid}: '{x}' is not in nikkers.json (add it or mark as '(Target)')")
 
 if isinstance(gear, list):
     seen = {}
     for g in gear:
         n = g.get("name", "?")
-        if "cls" in g: err(f"gear {n}: remove 'cls' (derived from catalog.json)")
+        if "cls" in g: err(f"gear {n}: remove 'cls' (derived from nikkers.json)")
         gc = cat.get(n, {}).get("cls")
         key = (gc, g.get("rank"))
         if key in seen: err(f"gear {n}: rank {g.get('rank')} already used by {seen[key]} in {gc}")
         seen[key] = n
-        if n not in owned: warn(f"gear {n}: not in roster")
+        if n not in owned: warn(f"gear {n}: not in nikkers.json")
 
 if isinstance(wish, dict):
     if set(wish) != {"Pilgrim / Over-Spec", "Elysion", "Missilis", "Tetra"}: err(f"wishlist: keys must be Pilgrim / Over-Spec, Elysion, Missilis, Tetra (got {list(wish)})")
@@ -98,7 +89,7 @@ if isinstance(wish, dict):
 
 if isinstance(pri, dict):
     for it in pri.get("treasure", []):
-        if it.get("name") not in owned: warn(f"priorities treasure: '{it.get('name')}' not in roster")
+        if it.get("name") not in owned: warn(f"priorities treasure: '{it.get('name')}' not in nikkers.json")
         if it.get("doll") not in ("R", "SR") or not (isinstance(it.get("lv"), int) and 0 <= it["lv"] <= 15) or it.get("stars") not in (1, 2, 3): err(f"priorities treasure {it.get('name')}: needs stars 1-3, doll R|SR, lv 0-15")
 
 if isinstance(pri, dict):
@@ -106,7 +97,7 @@ if isinstance(pri, dict):
         if not g.get("weapon"): err("priorities dolls: group needs weapon")
         for it in g.get("items", []):
             n = it.get("name", "?")
-            if n not in owned: warn(f"priorities dolls: '{n}' not in roster")
+            if n not in owned: warn(f"priorities dolls: '{n}' not in nikkers.json")
             if it.get("doll") not in ("R", "SR") or not (isinstance(it.get("lv"), int) and 0 <= it["lv"] <= 15): err(f"priorities dolls {n}: needs doll R|SR and lv 0-15")
 
 for w in warnings: print("WARN ", w)
