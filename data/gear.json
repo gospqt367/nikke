@@ -2,287 +2,131 @@
  {
   "name": "Laplace: Ultimate Hero",
   "rank": 1,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Milk: Blooming Bunny",
   "rank": 2,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Quiry: Blind Rudolph",
   "rank": 3,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Sin: Swift Bunny",
   "rank": 4,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Helm",
   "rank": 5,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": "Treasure #1"
  },
  {
   "name": "Privaty",
   "rank": 6,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": "Treasure #2"
  },
  {
   "name": "Privaty: Unkind Maid",
   "rank": 7,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Asuka",
   "rank": 8,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Modernia",
   "rank": 9,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Bready: Santa Stollen",
   "rank": 10,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Crown",
   "rank": 1,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Moran",
   "rank": 2,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": "Treasure #3"
  },
  {
   "name": "Centi",
   "rank": 3,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": "PvP Treasure"
  },
  {
   "name": "Blanc",
   "rank": 4,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Jackal",
   "rank": 5,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Rumani",
   "rank": 6,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Diesel",
   "rank": 7,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": "#7 and below: leftover gear only"
  },
  {
   "name": "Liter",
   "rank": 1,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Naga",
   "rank": 2,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Brid: Silent Track",
   "rank": 3,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Trina",
   "rank": 4,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Noise",
   "rank": 5,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Dorothy",
   "rank": 6,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Pepper",
   "rank": 7,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Cocoa",
   "rank": 8,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  },
  {
   "name": "Admi",
   "rank": 9,
-  "slots": [
-   "T7-8",
-   "T7-8",
-   "T7-8",
-   "T7-8"
-  ],
   "tip": ""
  }
 ]

@@ -22,7 +22,6 @@ EL = {"Fire", "Water", "Wind", "Electric", "Iron"}
 MFG = {"Pilgrim", "Elysion", "Missilis", "Tetra", "Abnormal"}
 CLS = {"Attacker", "Defender", "Supporter"}
 BURST = {"I", "II", "III"}
-TIER = {"T7-8", "T9", "T9M", "OL"}
 DOLL = {"None", "R", "SR", "Treasure"}
 CAT = {"pve", "pvp", "tower", "raid"}
 SKILL = re.compile(r"^\d+/\d+/\d+")
@@ -84,8 +83,6 @@ if isinstance(gear, list):
     for g in gear:
         n = g.get("name", "?")
         if "cls" in g: err(f"gear {n}: remove 'cls' (derived from catalog.json)")
-        sl = g.get("slots", [])
-        if len(sl) != 4 or any(x not in TIER for x in sl): err(f"gear {n}: slots must be 4 of {sorted(TIER)}")
         gc = cat.get(n, {}).get("cls")
         key = (gc, g.get("rank"))
         if key in seen: err(f"gear {n}: rank {g.get('rank')} already used by {seen[key]} in {gc}")
@@ -102,9 +99,7 @@ if isinstance(wish, dict):
 if isinstance(pri, dict):
     for it in pri.get("treasure", []):
         if it.get("name") not in owned: warn(f"priorities treasure: '{it.get('name')}' not in roster")
-        if not it.get("steps"): err(f"priorities treasure {it.get('name')}: needs steps")
-        for st in it.get("steps", []):
-            if "label" not in st or ("minStars" not in st and "done" not in st and "minDollLv" not in st): err(f"priorities treasure {it.get('name')}: each step needs label and minStars or done")
+        if it.get("doll") not in ("R", "SR") or not (isinstance(it.get("lv"), int) and 0 <= it["lv"] <= 15) or it.get("stars") not in (1, 2, 3): err(f"priorities treasure {it.get('name')}: needs stars 1-3, doll R|SR, lv 0-15")
 
 if isinstance(pri, dict):
     for g in pri.get("dolls", []):

@@ -2,7 +2,6 @@
 // Icons are downloaded into ./icons/ by .github/workflows/fetch-icons.yml.
 let state = null;
 let currentSquadCat = "pve";
-let currentGearCls = "Attacker";
 
 function joinUnits(data) {
   const cat = Object.fromEntries((data.catalog || []).map(c => [c.name, c]));
@@ -148,52 +147,27 @@ function renderSquads() {
     });
 }
 
-function filterGearClass(cls, btn) {
-  currentGearCls = cls;
-  document.querySelectorAll("#tab-gear .chip").forEach(c => c.classList.remove("active"));
-  btn.classList.add("active");
-  renderGear();
-}
-
-const TIERS = ["T7-8", "T9", "T9M", "OL"];
-const SLOT_NAMES = ["Head", "Chest", "Gloves", "Boots"];
-
 function renderGear() {
-  const allSlots = state.gearPriority.flatMap(g => g.slots);
-  const count = t => allSlots.filter(x => x === t).length;
-  document.getElementById("gearSummary").innerHTML = `
-    <div class="stat-pill">Total Tracked: ${allSlots.length} slots</div>
-    <div class="stat-pill" style="color:#e9d5ff">T9: ${count("T9")}</div>
-    <div class="stat-pill" style="color:#fef08a">T9M: ${count("T9M")}</div>
-    <div class="stat-pill" style="color:#fecaca">Overload (OL): ${count("OL")}</div>
-  `;
-
-  const wrap = document.getElementById("gearContainer");
-  wrap.innerHTML = "";
-  state.gearPriority
-    .filter(g => (findUnit(g.name)?.cls || "") === currentGearCls)
-    .sort((a, b) => a.rank - b.rank)
-    .forEach(g => {
-      const u = findUnit(g.name) || { mfg: "", el: "Iron", stars: 0 };
-      const slotsHTML = g.slots.map((tier, idx) =>
-        `<span class="gear-slot" data-tier="${tier}">${SLOT_NAMES[idx]}: ${tier}</span>`
-      ).join("");
-
-      wrap.insertAdjacentHTML("beforeend", `
-        <div class="gear-row">
+  const col = cls => {
+    const rows = state.gearPriority
+      .filter(g => (findUnit(g.name)?.cls || "") === cls)
+      .sort((a, b) => a.rank - b.rank)
+      .map(g => {
+        const u = findUnit(g.name) || { mfg: "", el: "Iron", stars: 0 };
+        return `<div class="gear-row">
           <div class="rank-num">#${g.rank}</div>
           <div class="gear-unit">
             ${avatarHTML(g.name, u.el)}
             <div>
-              <div style="font-weight:800;font-size:14px;">${g.name} <span class="mfg-dot mfg-${u.mfg}" style="font-size:11px;">(${u.mfg})</span></div>
-              <div style="font-size:11px;color:var(--muted);">${u.cls || ""} • ${starsHTML(u.stars)}</div>
+              <div class="gear-name">${escHTML(g.name)} <span class="mfg-dot mfg-${u.mfg}">(${escHTML(u.mfg)})</span></div>
+              ${g.tip ? `<div class="pri-sub">${escHTML(g.tip)}</div>` : ""}
             </div>
           </div>
-          <div class="gear-slots">${slotsHTML}</div>
-          <div style="font-size:11px;color:var(--muted);">${escHTML(g.tip)}</div>
-        </div>
-      `);
-    });
+        </div>`;
+      }).join("");
+    return `<div class="gear-col"><div class="doll-weapon">${cls}</div>${rows}</div>`;
+  };
+  document.getElementById("gearContainer").innerHTML = ["Attacker", "Defender", "Supporter"].map(col).join("");
 }
 
 function renderWishlist() {
@@ -276,62 +250,50 @@ function renderCubes() {
   }).join("") + `</div>`;
 }
 
-function priUnit(name) {
-  const u = findUnit(name);
-  if (!u) {
-    return `<div class="gear-unit">${avatarHTML(name, "Iron")}<div><div class="pri-name">${escHTML(name)}</div><div class="pri-sub">Not owned yet</div></div></div>`;
-  }
-  return `<div class="gear-unit">${avatarHTML(u.name, u.el)}
-    <div><div class="pri-name">${escHTML(u.name)} <span class="pri-sub">(${escHTML(u.mfg)})</span></div>
-    <div class="pri-sub">${escHTML(u.cls)} ${burstHTML(u.burst)}</div></div></div>`;
-}
-
 const DOLL_RANK = { None: 0, R: 1, SR: 2, Treasure: 3 };
+
+const dollText = (doll, lv) => !doll || doll === "None" ? "no doll" : doll === "Treasure" ? "Treasure" : `${doll} ${lv}`;
+const dollMet = (u, doll, lv) => !!u && (DOLL_RANK[u.doll || "None"] > DOLL_RANK[doll] || (u.doll === doll && u.dollLv >= lv));
+
+function unitCell(name) {
+  const u = findUnit(name);
+  return `<div class="gear-unit">${avatarHTML(name, u ? u.el : "Iron")}<div>
+    <div class="pri-name">${escHTML(name)}${u ? ` <span class="pri-sub">(${escHTML(u.mfg)})</span>` : ""}</div>
+    ${u ? "" : `<div class="pri-sub">Not tracked</div>`}</div></div>`;
+}
 
 function renderTreasures(list) {
   let rank = 0;
-  return `<div class="pri-list">` + list.map(it => {
+  const rows = list.map(it => {
     const u = findUnit(it.name);
-    const owned = !!u && u.doll === "Treasure";
-    const steps = (it.steps || []).map(st => {
-      const done = owned || (st.minStars !== undefined ? !!u && u.stars >= st.minStars
-        : st.minDollLv !== undefined ? !!u && u.dollLv >= st.minDollLv && (!st.doll || u.doll === st.doll)
-        : !!st.done);
-      return { label: st.label, done };
-    });
-    const n = steps.filter(x => x.done).length;
-    const ready = steps.length > 0 && n === steps.length;
-    const starStep = (it.steps || []).find(st => st.minStars !== undefined);
-    const waiting = it.interim && starStep && !owned && (!u || u.stars < starStep.minStars);
-    return `<div class="pri-row">
-      <div class="rank-num">${it.unranked ? "•" : "#" + ++rank}</div>${priUnit(it.name)}
-      <div class="pri-mid">
-        <div class="pri-steps">${steps.map(x => `<span class="pri-step ${x.done ? "done" : ""}">${x.done ? "✓" : "○"} ${escHTML(x.label)}</span>`).join("")}</div>
-        <span class="pri-tag ${ready ? "ok" : ""}">${owned ? "Equipped" : ready ? "Ready" : `${n}/${steps.length}`}</span>
-      </div>
-      <div class="pri-why">${waiting ? `Until ${escHTML(starStep.label)}: ${escHTML(it.interim)}` : ""}</div>
-    </div>`;
-  }).join("") + `</div>`;
+    const equipped = !!u && u.doll === "Treasure";
+    const starsOk = !!u && u.stars >= it.stars;
+    const dollOk = dollMet(u, it.doll, it.lv);
+    const need = [!starsOk && `${it.stars}★`, !dollOk && `${it.doll} ${it.lv}`].filter(Boolean).join(" + ");
+    return { it, u, equipped, starsOk, dollOk, need, n: it.unranked ? "•" : "#" + ++rank };
+  }).sort((a, b) => a.equipped - b.equipped);
+  const tr = rows.map(r => `<tr class="${r.equipped ? "done" : ""}">
+    <td class="num">${r.n}</td>
+    <td>${unitCell(r.it.name)}</td>
+    <td>${r.u ? `${starsHTML(r.u.stars)} <span class="doll-tag doll-${r.u.doll}">${escHTML(dollText(r.u.doll, r.u.dollLv))}</span>` : "—"}</td>
+    <td>${r.it.stars}★ + <span class="doll-tag doll-${r.it.doll}">${r.it.doll} ${r.it.lv}</span>${r.it.interim && !r.starsOk && !r.equipped ? `<div class="pri-sub">Until ${r.it.stars}★: ${escHTML(r.it.interim)}</div>` : ""}</td>
+    <td><span class="pri-tag ${r.equipped || !r.need ? "ok" : ""}">${r.equipped ? "Equipped" : r.need ? `Needs ${escHTML(r.need)}` : "Ready"}</span></td>
+  </tr>`).join("");
+  return `<div class="tbl-scroll"><table class="tbl"><thead><tr><th>#</th><th>Nikke</th><th>Equipped</th><th>Goal</th><th>Status</th></tr></thead><tbody>${tr}</tbody></table></div>`;
 }
 
-// One column per weapon. "Now" comes from the roster.
 function renderDolls(groups) {
-  return `<div class="doll-grid">` + groups.map(g => {
-    const rows = g.items.map(it => {
-      const u = findUnit(it.name);
-      const cur = u ? u.doll || "None" : "None";
-      const met = !!u && (DOLL_RANK[cur] > DOLL_RANK[it.doll] || (cur === it.doll && u.dollLv >= it.lv));
-      const now = !u ? "" : cur === "None" ? "no doll" : cur === "Treasure" ? "Treasure" : `${cur} ${u.dollLv}`;
-      return `<div class="doll-row${met ? " met" : ""}">
-        ${avatarHTML(it.name, u ? u.el : "Iron")}
-        <div class="doll-info"><div class="doll-name">${escHTML(it.name)}</div>
-          <div class="pri-sub">${now ? `Now: ${escHTML(now)}` : "Not tracked"}</div>
-          ${it.note ? `<div class="pri-sub">${escHTML(it.note)}</div>` : ""}</div>
-        <span class="doll-tag doll-${it.doll}">${met ? "✓ " : ""}${it.doll} ${it.lv}</span>
-      </div>`;
-    }).join("");
-    return `<div class="doll-col"><div class="doll-weapon">${escHTML(g.weapon)}</div>${rows}</div>`;
-  }).join("") + `</div>`;
+  const tr = groups.map(g => `<tr class="grp"><td colspan="4">${escHTML(g.weapon)}</td></tr>` + g.items.map(it => {
+    const u = findUnit(it.name);
+    const met = dollMet(u, it.doll, it.lv);
+    return `<tr class="${met ? "done" : ""}">
+      <td>${unitCell(it.name)}</td>
+      <td>${u ? `<span class="doll-tag doll-${u.doll}">${escHTML(dollText(u.doll, u.dollLv))}</span>` : "—"}</td>
+      <td><span class="doll-tag doll-${it.doll}">${it.doll} ${it.lv}</span>${it.note ? `<div class="pri-sub">${escHTML(it.note)}</div>` : ""}</td>
+      <td><span class="pri-tag ${met ? "ok" : ""}">${met ? "Done" : "To do"}</span></td>
+    </tr>`;
+  }).join("")).join("");
+  return `<div class="tbl-scroll"><table class="tbl"><thead><tr><th>Nikke</th><th>Equipped</th><th>Goal</th><th>Status</th></tr></thead><tbody>${tr}</tbody></table></div>`;
 }
 
 function renderPriorities() {

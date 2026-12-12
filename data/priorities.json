@@ -2,119 +2,44 @@
  "treasure": [
   {
    "name": "Helm",
-   "interim": "",
-   "steps": [
-    {
-     "label": "2★",
-     "minStars": 2
-    },
-    {
-     "label": "Bond 30",
-     "done": false
-    },
-    {
-     "label": "SR Doll Lv.15",
-     "minDollLv": 15,
-     "doll": "SR"
-    }
-   ]
+   "stars": 2,
+   "doll": "SR",
+   "lv": 15
   },
   {
    "name": "Privaty",
-   "interim": "",
-   "steps": [
-    {
-     "label": "2★",
-     "minStars": 2
-    },
-    {
-     "label": "Bond 30",
-     "done": false
-    },
-    {
-     "label": "SR Doll Lv.15",
-     "minDollLv": 15,
-     "doll": "SR"
-    }
-   ]
+   "stars": 2,
+   "doll": "SR",
+   "lv": 15
   },
   {
    "name": "Moran",
-   "interim": "SR Lv.5",
-   "steps": [
-    {
-     "label": "2★",
-     "minStars": 2
-    },
-    {
-     "label": "Bond 30",
-     "done": false
-    },
-    {
-     "label": "SR Doll Lv.15",
-     "minDollLv": 15,
-     "doll": "SR"
-    }
-   ]
+   "stars": 2,
+   "doll": "SR",
+   "lv": 15,
+   "interim": "SR Lv.5"
   },
   {
    "name": "Centi",
+   "stars": 2,
+   "doll": "SR",
+   "lv": 15,
    "interim": "SR Lv.5",
-   "steps": [
-    {
-     "label": "2★",
-     "minStars": 2
-    },
-    {
-     "label": "Bond 30",
-     "done": false
-    },
-    {
-     "label": "SR Doll Lv.15",
-     "minDollLv": 15,
-     "doll": "SR"
-    }
-   ],
    "unranked": true
   },
   {
    "name": "Laplace",
+   "stars": 2,
+   "doll": "SR",
+   "lv": 15,
    "interim": "no doll",
-   "steps": [
-    {
-     "label": "2★",
-     "minStars": 2
-    },
-    {
-     "label": "Bond 30",
-     "done": false
-    },
-    {
-     "label": "SR Doll Lv.15",
-     "minDollLv": 15,
-     "doll": "SR"
-    }
-   ],
    "unranked": true
   },
   {
    "name": "Drake",
-   "interim": "",
-   "steps": [
-    {
-     "label": "2★",
-     "minStars": 2
-    },
-    {
-     "label": "Bond 30",
-     "done": false
-    },
-    {
-     "label": "SR Doll Lv.15",
-     "minDollLv": 15,
-     "doll": "SR"
-    }
-   ],
+   "stars": 2,
+   "doll": "SR",
+   "lv": 15,
    "unranked": true
   }
  ],
