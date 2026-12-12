@@ -700,5 +700,31 @@
   "stars": 0,
   "doll": "None",
   "dollLv": 0
+ },
+ {
+  "name": "Red Hood",
+  "mfg": "Pilgrim",
+  "el": "Iron",
+  "burst": "All",
+  "cls": "Attacker",
+  "skillBudget": "10/10/10",
+  "skillMax": null,
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
+ },
+ {
+  "name": "Diesel: Winter Sweets",
+  "mfg": "Elysion",
+  "el": "Fire",
+  "burst": "III",
+  "cls": "Attacker",
+  "skillBudget": "7/10/10",
+  "skillMax": "10/10/10",
+  "skillSrc": "prydwen",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  }
 ]

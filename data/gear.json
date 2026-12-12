@@ -2,67 +2,107 @@
  {
   "name": "Laplace: Ultimate Hero",
   "rank": 1,
-  "tip": ""
+  "tip": "OL #1 · Max Ammo, ELE, Crit"
+ },
+ {
+  "name": "Red Hood",
+  "rank": 2,
+  "tip": "OL #1 · ELE, ATK, Charge Speed / Max Ammo"
  },
  {
   "name": "Milk: Blooming Bunny",
-  "rank": 2,
-  "tip": ""
- },
- {
-  "name": "Quiry: Blind Rudolph",
   "rank": 3,
-  "tip": ""
- },
- {
-  "name": "Sin: Swift Bunny",
-  "rank": 4,
-  "tip": ""
- },
- {
-  "name": "Helm",
-  "rank": 5,
-  "tip": "Treasure #1"
- },
- {
-  "name": "Privaty",
-  "rank": 6,
-  "tip": "Treasure #2"
- },
- {
-  "name": "Privaty: Unkind Maid",
-  "rank": 7,
-  "tip": ""
- },
- {
-  "name": "Asuka",
-  "rank": 8,
-  "tip": ""
+  "tip": "OL #1 · Max Ammo, ELE, ATK"
  },
  {
   "name": "Modernia",
+  "rank": 4,
+  "tip": "OL #2 · ELE, ATK, Max Ammo"
+ },
+ {
+  "name": "Diesel: Winter Sweets",
+  "rank": 5,
+  "tip": "OL #2 · ELE, ATK, Max Ammo"
+ },
+ {
+  "name": "Quiry: Blind Rudolph",
+  "rank": 6,
+  "tip": "OL #2 · ELE, Crit, ATK, Max Ammo"
+ },
+ {
+  "name": "Privaty",
+  "rank": 7,
+  "tip": "OL #2 · ATK, ELE (avoid Max Ammo)"
+ },
+ {
+  "name": "Sin: Swift Bunny",
+  "rank": 8,
+  "tip": "OL later"
+ },
+ {
+  "name": "Privaty: Unkind Maid",
   "rank": 9,
-  "tip": ""
+  "tip": "OL later"
+ },
+ {
+  "name": "Helm",
+  "rank": 10,
+  "tip": "OL #2 · ELE, ATK, Charge Speed"
+ },
+ {
+  "name": "Asuka",
+  "rank": 11,
+  "tip": "OL later"
  },
  {
   "name": "Bready: Santa Stollen",
-  "rank": 10,
+  "rank": 12,
+  "tip": "OL later"
+ },
+ {
+  "name": "Alice",
+  "rank": 13,
+  "tip": "OL later"
+ },
+ {
+  "name": "Maxwell",
+  "rank": 14,
+  "tip": "OL later"
+ },
+ {
+  "name": "Laplace",
+  "rank": 15,
+  "tip": ""
+ },
+ {
+  "name": "Drake",
+  "rank": 16,
+  "tip": ""
+ },
+ {
+  "name": "Volume",
+  "rank": 17,
+  "tip": ""
+ },
+ {
+  "name": "Isabel",
+  "rank": 18,
   "tip": ""
  },
  {
   "name": "Crown",
   "rank": 1,
-  "tip": ""
+  "tip": "OL for CP/HP (T10 only, no reroll)"
  },
  {
   "name": "Moran",
   "rank": 2,
-  "tip": "Treasure #3"
+  "tip": ""
  },
  {
   "name": "Centi",
   "rank": 3,
-  "tip": "PvP Treasure"
+  "tip": ""
  },
  {
   "name": "Blanc",
@@ -80,11 +120,6 @@
   "tip": ""
  },
  {
-  "name": "Diesel",
-  "rank": 7,
-  "tip": "#7 and below: leftover gear only"
- },
- {
   "name": "Liter",
   "rank": 1,
   "tip": ""
@@ -97,7 +132,7 @@
  {
   "name": "Brid: Silent Track",
   "rank": 3,
-  "tip": ""
+  "tip": "OL later"
  },
  {
   "name": "Trina",
@@ -112,7 +147,7 @@
  {
   "name": "Dorothy",
   "rank": 6,
-  "tip": ""
+  "tip": "OL later (avoid Max Ammo)"
  },
  {
   "name": "Pepper",

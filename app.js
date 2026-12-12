@@ -66,7 +66,7 @@ function avatarHTML(name, el = "Iron", customImg = "") {
 }
 
 function burstHTML(b) {
-  const val = (b === "1" || b === "I") ? "I" : (b === "2" || b === "II") ? "II" : "III";
+  const val = b === "All" ? "All" : (b === "1" || b === "I") ? "I" : (b === "2" || b === "II") ? "II" : "III";
   return `<span class="burst-hex burst-${val}">${val}</span>`;
 }
 
@@ -198,7 +198,7 @@ function renderRoster() {
   const list = state.roster.filter(u =>
     u.name.toLowerCase().includes(q) &&
     (mfg === "All" || u.mfg === mfg) &&
-    (burst === "All" || u.burst === burst) &&
+    (burst === "All" || u.burst === burst || u.burst === "All") &&
     (cls === "All" || u.cls === cls)
   );
   document.getElementById("rosterCount").textContent = state.roster.length;

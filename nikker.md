@@ -16,147 +16,160 @@
 
 ### 0.3. Mốc tài khoản
 
-- Đã qua Lv.160, đang trước Chương 18 (chưa cần tốn Đá xanh quay dòng Overload).
+- Đã qua Lv.160, đang trước Chương 18: dùng 1 Đá xanh ép T9M chuẩn hãng lên Overload cho DPS chủ lực, chưa tốn thêm Đá xanh để quay dòng.
 
 ## 1. SQUADS
 
 ### 1.1. Campaign
 
-- Liter – Crown – Laplace: Ultimate Hero – Milk: Blooming Bunny – Naga
+- Liter – Crown – Laplace: Ultimate Hero – Modernia – Naga
 
 ### 1.2. Interception EX — 5 Boss
 
 - Blacksmith (Yếu Nước): Liter – Crown – Laplace: Ultimate Hero – Sin: Swift Bunny – Naga
 - Chatterbox (Yếu Nước): Liter – Crown – Laplace: Ultimate Hero – Sin: Swift Bunny – Naga
 - Modernia (Yếu Gió): Liter – Crown – Laplace: Ultimate Hero – Quiry: Blind Rudolph – Naga
-- Alteisen Mk.VI (Yếu Lửa): Liter – Crown – Asuka – Modernia – Naga
+- Alteisen Mk.VI (Yếu Lửa): Liter – Crown – Asuka – Diesel: Winter Sweets – Naga
 - Grave Digger (Yếu Sắt): Liter – Crown – Laplace: Ultimate Hero – Privaty: Unkind Maid – Naga
 
 ### 1.3. 4 Tribe Tower
 
-- Elysion: Neon (tím) – Brid: Silent Track – Quiry: Blind Rudolph – Privaty – Helm
+- Elysion: Neon (tím) – Brid: Silent Track – Quiry: Blind Rudolph – Privaty – Privaty: Unkind Maid
 - Missilis: Liter – Naga – Laplace: Ultimate Hero – Sin: Swift Bunny – Maxwell
 - Tetra: Volume – Blanc – Bready: Santa Stollen – Milk: Blooming Bunny – Alice
-- Pilgrim: Dorothy – Crown – Modernia – Isabel (+ 1 ô trống)
+- Pilgrim: Dorothy – Crown – Red Hood – Modernia – Isabel
 
 ### 1.4. Rookie Arena
 
-- Noise – Centi – Privaty – Laplace: Ultimate Hero – Jackal
+- Noise – Centi – Laplace: Ultimate Hero – Privaty – Jackal
 
 ### 1.5. Special Arena
 
-- Team 1: Noise – Centi – Privaty – Laplace: Ultimate Hero – Jackal
-- Team 2: Moran – Trina – Privaty: Unkind Maid – Rumani – Sin: Swift Bunny
-- Team 3: Blanc – Anis (tím) – Pepper – Drake – Sugar
+- Team 1: Noise – Centi – Laplace: Ultimate Hero – Privaty – Jackal
+- Team 2: Moran – Trina – Privaty: Unkind Maid – Sin: Swift Bunny – Rumani
+- Team 3: Blanc – Red Hood – Anis (tím) – Laplace – Pepper
 
 ### 1.6. Solo Raid (currently Nostalgia)
 
 - Team 1: Liter – Crown – Laplace: Ultimate Hero – Quiry: Blind Rudolph – Naga
-- Team 2: Dorothy – Bready: Santa Stollen – Milk: Blooming Bunny – Helm – Maxwell
-- Team 3: Volume – Blanc – Brid: Silent Track – Asuka – Modernia
-- Team 4: Pepper – Trina – Sin: Swift Bunny – Privaty: Unkind Maid – Diesel
-- Team 5: Noise – Cocoa – Admi – Alice – Guillotine
+- Team 2: Dorothy – Bready: Santa Stollen – Milk: Blooming Bunny – Red Hood – Privaty
+- Team 3: Volume – Brid: Silent Track – Asuka – Diesel: Winter Sweets – Modernia
+- Team 4: Pepper – Trina – Sin: Swift Bunny – Privaty: Unkind Maid – Drake
+- Team 5: Noise – Admi – Alice – Maxwell – Cocoa
 
-## 2. DOLL & TREASURE
+## 2. TREASURE
+
+1. Privaty (đủ 2 sao)
+2. Helm (chờ đủ 2 sao)
+3. Moran (chờ đủ 2 sao)
+4. Centi (đủ 3 sao — chỉ mở cho PvP sau nhóm PvE)
+
+## 3. DOLL
 
 ### RL (Phóng lựu)
 
-- Centi (Mở Treasure — SR Lv.15 nếu đủ 2 sao; chưa đủ thì SR Lv.5 đi PvP)
-- Laplace (Mở Treasure — SR Lv.15 nếu đủ 2 sao; chưa mở thì khoan lắp)
-- Laplace: Ultimate Hero (SR Lv.15 — R Lv.15 → SR Lv.5 → SR Lv.15, chủ lực số 1)
-- Jackal (SR Lv.5 — tối thiểu SR Lv.0 lấy giảm sát thương cho PvP)
-- Trina (SR Lv.5 — dùng cả Arena Team 2 lẫn Raid Team 4)
-- Noise (SR Lv.5 — đứng P1 Arena Team 1 rất cần máu/giáp, tối thiểu SR Lv.0)
-- Rumani (SR Lv.0 — lắp cho PvP, dư giả mới lên SR Lv.5)
-- Anis (tím) (SR Lv.0 — chỉ lắp khi 7 con trên đã có Doll hết, hoặc tạm R Lv.0)
+- Laplace: Ultimate Hero: SR Lv.15
+- Diesel: Winter Sweets: SR Lv.5
+- Centi: SR Lv.5
+- Trina: SR Lv.5
+- Jackal: SR Lv.5
+- Noise: SR Lv.5
+- Rumani: SR Lv.0
 
 ### SR (Bắn tỉa)
 
-- Helm (Mở Treasure #1 — đã đạt SR Lv.15)
-- Milk: Blooming Bunny (SR Lv.15 — hoặc dừng ở SR Lv.5 nếu đang dồn Kit vàng cho Treasure)
-- Sin: Swift Bunny (SR Lv.5 — lên SR Lv.15 sau khi xong Helm & Milk)
-- Bready: Santa Stollen (SR Lv.5 — gánh Tetra Tower & Solo Raid Team 2)
-- Maxwell (SR Lv.0 hoặc R Lv.15 → SR Lv.5 — nâng sau khi xong 4 con trên)
-- Alice (R Lv.0 — chơi Auto nên chỉ đeo lấy chỉ số, không tốn Kit)
+- Milk: Blooming Bunny: SR Lv.15
+- Red Hood: SR Lv.15
+- Helm: SR Lv.15 (đã đạt)
+- Sin: Swift Bunny: SR Lv.5 → SR Lv.15
+- Bready: Santa Stollen: SR Lv.5
+- Maxwell: SR Lv.5
 
-### MG (Súng máy) (Bỏ qua Diesel)
+### MG (Súng máy)
 
-- Crown (SR Lv.5 — đang ở R Lv.15 chờ đè SR; dư Kit mới đẩy lên SR Lv.10–15 lấy CP)
-- Quiry: Blind Rudolph (SR Lv.15 — lên SR Lv.5 trước rồi đẩy lên 15 cho Raid/Elysion)
-- Modernia (SR Lv.5 — dùng Pilgrim Tower & Raid Team 3)
-- Guillotine (R Lv.0 — chỉ vét Raid Team 5, không tốn Kit)
-- Elegg (R Lv.0 — chỉ lắp khi thừa Doll R MG)
+- Crown: SR Lv.15
+- Quiry: Blind Rudolph: SR Lv.5 → SR Lv.15
+- Modernia: SR Lv.5
 
 ### AR (Súng trường)
 
-- Privaty (Mở Treasure #2 — đã đủ 2 sao, dùng Kit xanh đẩy R Lv.15 chờ đè SR → lên SR Lv.15)
-- Moran (Mở Treasure #3 — SR Lv.15 nếu đủ 2 sao; chưa đủ vẫn lắp SR Lv.5 đứng P1 Arena Team 2)
-- Asuka (SR Lv.5 — dùng Boss Modernia & Raid Team 3)
-- Blanc (SR Lv.5 — dùng Arena Team 3, Tetra Tower & Raid Team 3, PvP cần SR)
-- Dorothy (SR Lv.0 hoặc R Lv.15 → SR Lv.5 — lấy độ cứng cho Pilgrim Tower & Raid)
+- Privaty: SR Lv.15
+- Moran: SR Lv.5 → SR Lv.15
+- Asuka: SR Lv.5
+- Blanc: SR Lv.5
+- Dorothy: SR Lv.5
 
 ### SG (Shotgun)
 
-- Drake (Mở Treasure — SR Lv.15 nếu đủ 2 sao; mở sau nhóm Helm/Privaty/Moran)
-- Naga (SR Lv.5 — R Lv.15 rồi đè Doll tím SG có sẵn thành SR Lv.5)
-- Brid: Silent Track (SR Lv.5 — gánh Elysion Tower & Raid Team 3)
-- Privaty: Unkind Maid (SR Lv.5 — dùng Arena Team 2 + Grave Digger + Raid Team 4)
-- Pepper (SR Lv.0 — lên SR Lv.5 nếu dư Kit để cứng hơn ở Arena Team 3 & Raid Team 4)
-- Sugar (SR Lv.0 — chỉ dùng cho Arena Team 3, không cần tốn Kit nâng cấp)
+- Naga: SR Lv.5
+- Brid: Silent Track: SR Lv.5
+- Privaty: Unkind Maid: SR Lv.5
+- Pepper: SR Lv.0 → SR Lv.5
 
 ### SMG (Tiểu liên)
 
-- Liter (SR Lv.5 — R Lv.15 → SR Lv.5, lấy máu sống dai & CP đi Campaign)
-- Volume (R Lv.0 hoặc SR Lv.0 — không tốn Kit; toàn bộ Doll SMG dư khác đem Combine hết)
+- Liter: SR Lv.5
 
-## 3. WISHLIST (20 Ô CHUẨN — ĐÃ QUA LV.160)
+## 4. WISHLIST
 
 - Pilgrim / Over-Spec: Anis: Star, Rapi: Red Hood, Marian: Queen, Scarlet: Goddeath, Nayuta
 - Elysion: Helm, D: Killer Wife, Mast: Romantic Maid, Anchor: Innocent Maid, Vesti: Tactical Upgrade
-- Missilis: Flora, Maxwell: Ordinary Mechanic, Drake: Great Villain, Ein, Quency: Escape Queen
+- Missilis: Flora, Laplace: Ultimate Hero, Maxwell: Ordinary Mechanic, Ein, Neon: Vision Eye
 - Tetra: Rouge, Biscuit, Mint, Prika, Moran
 
-## 4. GEAR PRIO
+## 5. GEAR PRIO
+
+- OL ưu tiên #1: Laplace: Ultimate Hero (Max Ammo, ELE, Crit) · Red Hood (ELE, ATK, Charge Speed / Max Ammo) · Milk: Blooming Bunny (Max Ammo, ELE, ATK)
+- OL ưu tiên #2: Modernia (ELE, ATK, Max Ammo) · Diesel: Winter Sweets (ELE, ATK, Max Ammo) · Quiry: Blind Rudolph (ELE, Crit, ATK, Max Ammo) · Privaty (ATK, ELE — tránh Max Ammo) · Helm (ELE, ATK, Charge Speed)
+- OL lấy CP/HP (chỉ ép T10, không quay dòng): Crown
+- OL muộn: Sin: Swift Bunny · Privaty: Unkind Maid · Asuka · Bready: Santa Stollen · Alice · Maxwell · Brid: Silent Track · Dorothy (tránh Max Ammo)
 
 ### ATTACKER
 
-- Laplace: Ultimate Hero (Chủ lực #1 Campaign, Tower To, Missilis, Boss, PvP)
-- Milk: Blooming Bunny (Chủ lực #2 Campaign, Tower To, Tetra, Boss)
-- Quiry: Blind Rudolph (Chủ lực Solo Raid hệ Gió & Elysion Tower)
-- Sin: Swift Bunny (Chủ lực #2 Missilis, Blacksmith & Arena Team 2)
-- Helm (Ưu tiên mở Treasure #1, dùng lâu dài mọi content)
-- Privaty (Ưu tiên mở Treasure #2, Arena Team 1 & Elysion Tower)
-- Privaty: Unkind Maid (Arena Team 2, Grave Digger & Solo Raid Team 4)
-- Asuka (Boss Modernia & Solo Raid Team 3)
-- Modernia (Pilgrim Tower & Solo Raid Team 3)
-- Bready: Santa Stollen (Tetra Tower & Solo Raid Team 2)
+- Laplace: Ultimate Hero
+- Red Hood
+- Milk: Blooming Bunny
+- Modernia
+- Diesel: Winter Sweets
+- Quiry: Blind Rudolph
+- Privaty
+- Sin: Swift Bunny
+- Privaty: Unkind Maid
+- Helm
+- Asuka
+- Bready: Santa Stollen
+- Alice
+- Maxwell
+- Laplace
+- Drake
+- Volume
+- Isabel
 
 ### DEFENDER
 
-- Crown (Ưu tiên #1 — dùng 100% content PvE)
-- Moran (Đứng P1 Arena Team 2 & ưu tiên Treasure #3)
-- Centi (Arena Team 1 & ưu tiên Treasure PvP)
-- Blanc (Arena Team 3, Tetra Tower & Solo Raid Team 3)
-- Jackal (Arena Team 1 — cần trâu và CP cao để gánh chia sát thương)
-- Rumani (Arena Team 2)
-- Diesel (Solo Raid Team 4 — từ #7 trở xuống chỉ mặc đồ thừa, không cần tốn tài nguyên nâng)
+- Crown
+- Moran
+- Centi
+- Blanc
+- Jackal
+- Rumani
 
 ### SUPPORTER
 
-- Liter (Campaign, Tower To, Missilis, Interception EX & Raid Team 1)
-- Naga (Cặp bài trùng với Crown ở mọi content PvE)
-- Brid: Silent Track (Hỗ trợ chính Elysion Tower & Solo Raid Team 3)
-- Trina (Trụ cột Arena Team 2 & Solo Raid Team 4)
-- Noise (Đứng P1 Arena Team 1 cực cần máu/giáp & Solo Raid Team 5)
-- Dorothy (Pilgrim Tower & Solo Raid Team 2)
-- Pepper (Arena Team 3 & Solo Raid Team 4)
-- Cocoa (Sửa Cover ở Solo Raid Team 5)
-- Admi (Phá khiên Gió & buff thay đạn ở Solo Raid Team 5)
+- Liter
+- Naga
+- Brid: Silent Track
+- Trina
+- Noise
+- Dorothy
+- Pepper
+- Cocoa
+- Admi
 
-## 5. HARMONY CUBES & UNION SHOP
+## 6. HARMONY CUBES
 
-- Resilience (Lv.6 — 4/4 slots): Laplace: Ultimate Hero · Milk: Blooming Bunny · Crown · Sin: Swift Bunny
+- Resilience (Lv.6 — 4/4 slots): Laplace: Ultimate Hero · Milk: Blooming Bunny · Crown · Diesel: Winter Sweets
 - Bastion (Lv.4 — 3/3 slots): Quiry: Blind Rudolph · Modernia · Privaty: Unkind Maid
 - Assault (2/2 slots): Liter · Naga
 - Onslaught (2/2 slots): Maxwell · Bready: Santa Stollen
-- Adjutant (1/1 slot): Helm
+- Adjutant (1/1 slot): Red Hood

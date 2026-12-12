@@ -1,13 +1,13 @@
 {
  "treasure": [
   {
-   "name": "Helm",
+   "name": "Privaty",
    "stars": 2,
    "doll": "SR",
    "lv": 15
   },
   {
-   "name": "Privaty",
+   "name": "Helm",
    "stars": 2,
    "doll": "SR",
    "lv": 15
@@ -16,31 +16,13 @@
    "name": "Moran",
    "stars": 2,
    "doll": "SR",
-   "lv": 15,
-   "interim": "SR Lv.5"
+   "lv": 15
   },
   {
    "name": "Centi",
    "stars": 2,
    "doll": "SR",
-   "lv": 15,
-   "interim": "SR Lv.5",
-   "unranked": true
-  },
-  {
-   "name": "Laplace",
-   "stars": 2,
-   "doll": "SR",
-   "lv": 15,
-   "interim": "no doll",
-   "unranked": true
-  },
-  {
-   "name": "Drake",
-   "stars": 2,
-   "doll": "SR",
-   "lv": 15,
-   "unranked": true
+   "lv": 15
   }
  ],
  "dolls": [
@@ -51,13 +33,19 @@
      "name": "Laplace: Ultimate Hero",
      "doll": "SR",
      "lv": 15,
-     "note": "R15 → SR5 → SR15"
+     "note": ""
     },
     {
-     "name": "Jackal",
+     "name": "Diesel: Winter Sweets",
      "doll": "SR",
      "lv": 5,
-     "note": "At least SR0"
+     "note": ""
+    },
+    {
+     "name": "Centi",
+     "doll": "SR",
+     "lv": 5,
+     "note": ""
     },
     {
      "name": "Trina",
@@ -66,22 +54,22 @@
      "note": ""
     },
     {
+     "name": "Jackal",
+     "doll": "SR",
+     "lv": 5,
+     "note": ""
+    },
+    {
      "name": "Noise",
      "doll": "SR",
      "lv": 5,
-     "note": "At least SR0"
+     "note": ""
     },
     {
      "name": "Rumani",
      "doll": "SR",
      "lv": 0,
-     "note": "SR5 if spare"
-    },
-    {
-     "name": "Anis (SR)",
-     "doll": "SR",
-     "lv": 0,
-     "note": "After the others; R0 for now"
+     "note": ""
     }
    ]
   },
@@ -92,13 +80,25 @@
      "name": "Milk: Blooming Bunny",
      "doll": "SR",
      "lv": 15,
-     "note": "Stop at SR5 while saving kits for Treasure"
+     "note": ""
+    },
+    {
+     "name": "Red Hood",
+     "doll": "SR",
+     "lv": 15,
+     "note": ""
+    },
+    {
+     "name": "Helm",
+     "doll": "SR",
+     "lv": 15,
+     "note": ""
     },
     {
      "name": "Sin: Swift Bunny",
      "doll": "SR",
-     "lv": 5,
-     "note": "SR15 after Helm and Milk"
+     "lv": 15,
+     "note": "SR5 first"
     },
     {
      "name": "Bready: Santa Stollen",
@@ -110,12 +110,6 @@
      "name": "Maxwell",
      "doll": "SR",
      "lv": 5,
-     "note": "SR0 or R15 first"
-    },
-    {
-     "name": "Alice",
-     "doll": "R",
-     "lv": 0,
      "note": ""
     }
    ]
@@ -124,40 +118,40 @@
    "weapon": "MG",
    "items": [
     {
+     "name": "Crown",
+     "doll": "SR",
+     "lv": 15,
+     "note": ""
+    },
+    {
      "name": "Quiry: Blind Rudolph",
      "doll": "SR",
      "lv": 15,
      "note": "SR5 first"
     },
     {
-     "name": "Crown",
-     "doll": "SR",
-     "lv": 5,
-     "note": "10-15 with spare kits"
-    },
-    {
      "name": "Modernia",
      "doll": "SR",
      "lv": 5,
      "note": ""
-    },
-    {
-     "name": "Guillotine",
-     "doll": "R",
-     "lv": 0,
-     "note": ""
-    },
-    {
-     "name": "Elegg",
-     "doll": "R",
-     "lv": 0,
-     "note": "Only with a spare R doll"
     }
    ]
   },
   {
    "weapon": "AR",
    "items": [
+    {
+     "name": "Privaty",
+     "doll": "SR",
+     "lv": 15,
+     "note": ""
+    },
+    {
+     "name": "Moran",
+     "doll": "SR",
+     "lv": 15,
+     "note": "SR5 first"
+    },
     {
      "name": "Asuka",
      "doll": "SR",
@@ -174,7 +168,7 @@
      "name": "Dorothy",
      "doll": "SR",
      "lv": 5,
-     "note": "SR0 or R15 first"
+     "note": ""
     }
    ]
   },
@@ -185,7 +179,7 @@
      "name": "Naga",
      "doll": "SR",
      "lv": 5,
-     "note": "R15, then the spare SR shotgun doll"
+     "note": ""
     },
     {
      "name": "Brid: Silent Track",
@@ -202,14 +196,8 @@
     {
      "name": "Pepper",
      "doll": "SR",
-     "lv": 0,
-     "note": "SR5 if spare"
-    },
-    {
-     "name": "Sugar",
-     "doll": "SR",
-     "lv": 0,
-     "note": ""
+     "lv": 5,
+     "note": "SR0 first"
     }
    ]
   },
@@ -220,13 +208,7 @@
      "name": "Liter",
      "doll": "SR",
      "lv": 5,
-     "note": "R15 → SR5"
-    },
-    {
-     "name": "Volume",
-     "doll": "R",
-     "lv": 0,
-     "note": "Or SR0; combine other spare SMG dolls"
+     "note": ""
     }
    ]
   }

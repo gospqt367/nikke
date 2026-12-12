@@ -21,7 +21,7 @@ def load(name, required=True):
 EL = {"Fire", "Water", "Wind", "Electric", "Iron"}
 MFG = {"Pilgrim", "Elysion", "Missilis", "Tetra", "Abnormal"}
 CLS = {"Attacker", "Defender", "Supporter"}
-BURST = {"I", "II", "III"}
+BURST = {"I", "II", "III", "All"}
 DOLL = {"None", "R", "SR", "Treasure"}
 CAT = {"pve", "pvp", "tower", "raid"}
 SKILL = re.compile(r"^\d+/\d+/\d+")
@@ -41,7 +41,7 @@ if isinstance(nikkers, list):
         if c.get("el") not in EL: err(f"nikkers {n}: el '{c.get('el')}'")
         if c.get("mfg") not in MFG: (warn if c.get("mfg") is None else err)(f"nikkers {n}: mfg '{c.get('mfg')}' unknown/missing")
         if c.get("cls") not in CLS: err(f"nikkers {n}: cls '{c.get('cls')}'")
-        if c.get("burst") not in BURST: err(f"nikkers {n}: burst must be I, II or III")
+        if c.get("burst") not in BURST: err(f"nikkers {n}: burst must be I, II, III or All")
         for k in ("skillBudget", "skillMax"):
             if c.get(k) is not None and not SKILL.match(str(c[k])): err(f"nikkers {n}: {k} must look like 7/4/10")
         if c.get("skillSrc") not in ("prydwen", "estimate", "missing"): err(f"nikkers {n}: skillSrc must be prydwen|estimate|missing")

@@ -17,9 +17,9 @@ All JSON text is English. Nikkers are referenced by exact `name`. Keep `note`/`t
 |---|---|
 | Squads | `data/squads.json`: `{id, cat (pve/pvp/tower/raid), title, badge, members[5], note}`, members in P1-P5 order. SR units are written `Name (SR)` ("tím"), an empty slot `Empty slot (Target)` |
 | Treasure | `data/priorities.json` `treasure[]`: `{name, stars, doll, lv, interim?, unranked?}` = goal to open the Treasure. Order = priority; `unranked` if not numbered; `interim` = doll to use before the goal stars. The site compares with the roster and shows Equipped when `doll` is Treasure |
-| Dolls (targets) | `data/priorities.json` `dolls[]`: `{weapon, items:[{name, doll (R/SR), lv, note}]}`. Treasure units are not repeated here |
+| Dolls (targets) | `data/priorities.json` `dolls[]`: `{weapon, items:[{name, doll (R/SR), lv, note}]}`. |
 | Wishlist | `data/wishlist.json`: 4 groups of exactly 5 `{name, note}` |
-| Gear order | `data/gear.json`: `{name, rank, tip}`. Rank is unique per class |
+| Gear order | `data/gear.json`: `{name, rank, tip}`; tip = Overload priority and stats from the "GEAR PRIO" bullets, in short English. Rank is unique per class |
 | Cubes | `data/cubes.json`: `{name, level?, slots, members[], note}` |
 | Stars, current dolls, new pulls | `data/nikkers.json` (owned SSR only, one record per Nikker): `{name, mfg, el, burst, cls, skillBudget, skillMax, skillSrc, stars 0-3, doll None/R/SR/Treasure, dollLv 0-15}` |
 

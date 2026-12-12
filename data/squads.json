@@ -8,7 +8,7 @@
    "Liter",
    "Crown",
    "Laplace: Ultimate Hero",
-   "Milk: Blooming Bunny",
+   "Modernia",
    "Naga"
   ],
   "note": ""
@@ -67,7 +67,7 @@
    "Liter",
    "Crown",
    "Asuka",
-   "Modernia",
+   "Diesel: Winter Sweets",
    "Naga"
   ],
   "note": "",
@@ -96,8 +96,8 @@
   "members": [
    "Noise",
    "Centi",
-   "Privaty",
    "Laplace: Ultimate Hero",
+   "Privaty",
    "Jackal"
   ],
   "note": ""
@@ -110,8 +110,8 @@
   "members": [
    "Noise",
    "Centi",
-   "Privaty",
    "Laplace: Ultimate Hero",
+   "Privaty",
    "Jackal"
   ],
   "note": ""
@@ -125,8 +125,8 @@
    "Moran",
    "Trina",
    "Privaty: Unkind Maid",
-   "Rumani",
-   "Sin: Swift Bunny"
+   "Sin: Swift Bunny",
+   "Rumani"
   ],
   "note": ""
  },
@@ -137,10 +137,10 @@
   "badge": "PvP High CP",
   "members": [
    "Blanc",
+   "Red Hood",
    "Anis (SR)",
-   "Pepper",
-   "Drake",
-   "Sugar"
+   "Laplace",
+   "Pepper"
   ],
   "note": ""
  },
@@ -182,7 +182,7 @@
    "Brid: Silent Track",
    "Quiry: Blind Rudolph",
    "Privaty",
-   "Helm"
+   "Privaty: Unkind Maid"
   ],
   "note": ""
  },
@@ -194,9 +194,9 @@
   "members": [
    "Dorothy",
    "Crown",
+   "Red Hood",
    "Modernia",
-   "Isabel",
-   "Empty slot (Target)"
+   "Isabel"
   ],
   "note": ""
  },
@@ -223,8 +223,8 @@
    "Dorothy",
    "Bready: Santa Stollen",
    "Milk: Blooming Bunny",
-   "Helm",
-   "Maxwell"
+   "Red Hood",
+   "Privaty"
   ],
   "note": ""
  },
@@ -235,9 +235,9 @@
   "badge": "Nostalgia",
   "members": [
    "Volume",
-   "Blanc",
    "Brid: Silent Track",
    "Asuka",
+   "Diesel: Winter Sweets",
    "Modernia"
   ],
   "note": ""
@@ -252,7 +252,7 @@
    "Trina",
    "Sin: Swift Bunny",
    "Privaty: Unkind Maid",
-   "Diesel"
+   "Drake"
   ],
   "note": ""
  },
@@ -263,10 +263,10 @@
   "badge": "Nostalgia",
   "members": [
    "Noise",
-   "Cocoa",
    "Admi",
    "Alice",
-   "Guillotine"
+   "Maxwell",
+   "Cocoa"
   ],
   "note": ""
  }
