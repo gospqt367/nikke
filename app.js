@@ -8,23 +8,18 @@ function joinUnits(data) {
   return data;
 }
 
-function skillText(u) {
-  if (!u.skillBudget) return "—";
-  return u.skillMax && u.skillMax !== u.skillBudget ? `${u.skillBudget} → ${u.skillMax}` : u.skillBudget;
-}
-
 async function initApp() {
   try {
     const opts = { cache: "no-store" };
-    const files = ["nikkers", "squads", "gear", "wishlist", "priorities", "cubes"];
+    const files = ["nikkers", "squads", "gear", "wishlist", "priorities", "cubes", "skills"];
     const responses = await Promise.all(files.map(f => fetch(`./data/${f}.json`, opts)));
     if (responses.some(r => !r.ok)) {
       throw new Error("Failed to load one or more JSON files in ./data/");
     }
     const texts = await Promise.all(responses.map(r => r.text()));
 
-    const [nikkers, squads, gearPriority, wishlist, priorities, cubes] = texts.map(t => JSON.parse(t));
-    state = joinUnits({ nikkers, squads, gearPriority, wishlist, priorities, cubes });
+    const [nikkers, squads, gearPriority, wishlist, priorities, cubes, skills] = texts.map(t => JSON.parse(t));
+    state = joinUnits({ nikkers, squads, gearPriority, wishlist, priorities, cubes, skills });
     renderAll();
   } catch (err) {
     document.getElementById("mainContainer").innerHTML = `
@@ -125,7 +120,6 @@ function renderSquads() {
             </div>
           </div>
           <div class="nc-bottom">
-            <span class="skill-tag">${skillText(u)}</span>
             ${dollHTML(u.doll)}
           </div>
         </div>`;
@@ -216,7 +210,6 @@ function renderRoster() {
         </div>
       </div>
       <div class="nc-bottom">
-        <span class="skill-tag">${skillText(u)}</span>
         ${dollHTML(u.doll)}
       </div>
     </div>
@@ -308,12 +301,59 @@ function renderPriorities() {
     group("Cubes", renderCubes());
 }
 
+// Skills tab: recommended upgrade paths from data/skills.json (group order, then item order = priority).
+// Path text such as "4/4/4 → 7/7/7 → 10/7/10 (→ 10/10/10)": the last step before the parentheses is the budget.
+function pathHTML(p) {
+  if (!p) return "—";
+  const m = /^(.*?)(?:\s*\((→\s*[^)]*)\))?$/.exec(p);
+  const steps = m[1].split("→").map(x => x.trim()).filter(Boolean);
+  const last = steps.pop();
+  const head = steps.length ? `<span class="path-pre">${escHTML(steps.join(" → "))} →</span> ` : "";
+  const max = m[2] ? ` <span class="path-max">(${escHTML(m[2])})</span>` : "";
+  return `${head}<b class="path-last">${escHTML(last)}</b>${max}`;
+}
+
+function pathCell(side) {
+  if (!side) return "—";
+  return `<div>${pathHTML(side.base)}</div>` +
+    (side.treasure ? `<div class="path-tr"><span class="pri-tag ok">Treasure</span> ${pathHTML(side.treasure)}</div>` : "");
+}
+
+function renderSkills() {
+  const wrap = document.getElementById("skillsContainer");
+  const groups = state.skills?.groups || [];
+  let rank = 0;
+  wrap.innerHTML = groups.map(g => {
+    let body;
+    if (g.compact) {
+      body = `<div class="skill-chips">${g.items.map(it => `
+        <div class="skill-chip" title="${escHTML(it.note || "")}">${avatarHTML(it.name, (findUnit(it.name) || {}).el)}
+          <div><div class="pri-name">${escHTML(it.name)}</div>${it.note ? `<div class="pri-sub">${escHTML(it.note)}</div>` : ""}</div></div>`).join("")}</div>`;
+    } else {
+      const rows = g.items.map(it => `<tr>
+        <td class="num">#${++rank}</td>
+        <td>${unitCell(it.name)}</td>
+        <td class="path">${pathCell(it.pve)}</td>
+        <td class="path">${pathCell(it.pvp)}</td>
+        <td class="pri-sub">${escHTML(it.note || "")}</td>
+      </tr>`).join("");
+      body = `<div class="tbl-scroll"><table class="tbl"><thead><tr><th>#</th><th>Nikker</th><th>PvE (budget → max)</th><th>PvP (budget → max)</th><th>Note</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+    }
+    return `<div class="wl-group">
+      <div class="wl-title"><span>${escHTML(g.title)}</span></div>
+      ${g.note ? `<div class="pri-sub" style="margin-bottom:8px">${escHTML(g.note)}</div>` : ""}
+      ${body}
+    </div>`;
+  }).join("");
+}
+
 function renderAll() {
   renderSquads();
   renderGear();
   renderWishlist();
   renderRoster();
   renderPriorities();
+  renderSkills();
 }
 
 initApp();

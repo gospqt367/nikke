@@ -1,0 +1,466 @@
+{
+ "groups": [
+  {
+   "title": "1. Main #1",
+   "items": [
+    {
+     "name": "Laplace: Ultimate Hero",
+     "pve": {
+      "base": "4/4/4 → 7/7/7 → 10/7/10 (→ 10/10/10)"
+     },
+     "pvp": {
+      "base": "4/4/4 → 7/7/7 → 10/7/10 (→ 10/10/10)"
+     },
+     "note": "Priority for both. S1 and Burst to 10 first; used in every content."
+    },
+    {
+     "name": "Crown",
+     "pve": {
+      "base": "4/4/4 → 7/7/7 → 10/10/10"
+     },
+     "pvp": {
+      "base": "4/4/4 → 7/4/7 → 10/4/10"
+     },
+     "note": "PvE priority. S1 must reach 10 to pair with Resilience Lv.7+."
+    },
+    {
+     "name": "Liter",
+     "pve": {
+      "base": "4/4/4 → 7/4/7 → 7/4/10 (→ 10/4/10)"
+     },
+     "pvp": {
+      "base": "4/4/4 → 4/4/7 → 7/4/10 (→ 10/4/10)"
+     },
+     "note": "PvE priority; the same breakpoints serve PvP."
+    },
+    {
+     "name": "Naga",
+     "pve": {
+      "base": "1/1/1 → 4/4/4 → 7/7/7 (→ 10/10/10)"
+     },
+     "pvp": {
+      "base": "1/1/1"
+     },
+     "note": "PvE priority (pairs with Crown); not used in PvP."
+    },
+    {
+     "name": "Red Hood",
+     "pve": {
+      "base": "4/4/4 → 7/7/7 → 10/10/10"
+     },
+     "pvp": {
+      "base": "4/4/4 → 7/7/7 → 10/10/10"
+     },
+     "note": "Priority for both; raise Burst and S2 before S1."
+    },
+    {
+     "name": "Milk: Blooming Bunny",
+     "pve": {
+      "base": "4/4/4 → 4/7/7 → 10/10/10"
+     },
+     "pvp": {
+      "base": "4/4/4 → 4/4/10 → 4/10/10"
+     },
+     "note": "PvE priority; all three skills to 10 (Burst >= S2 = S1)."
+    }
+   ]
+  },
+  {
+   "title": "2. Main #2 & Treasure",
+   "items": [
+    {
+     "name": "Modernia",
+     "pve": {
+      "base": "4/4/4 → 7/7/4 → 10/10/4"
+     },
+     "pvp": {
+      "base": "4/4/4"
+     },
+     "note": "PvE priority; keep Burst at 4 for single-boss fights."
+    },
+    {
+     "name": "Diesel: Winter Sweets",
+     "pve": {
+      "base": "4/4/4 → 4/7/7 → 7/10/10 (→ 10/10/10)"
+     },
+     "pvp": {
+      "base": "4/4/4 → 4/7/7 → 7/10/10 (→ 10/10/10)"
+     },
+     "note": "PvE (boss) priority; S2 and Burst to 10 first."
+    },
+    {
+     "name": "Quiry: Blind Rudolph",
+     "pve": {
+      "base": "4/4/4 → 4/10/10 (→ 7/10/10)"
+     },
+     "pvp": {
+      "base": "1/1/1"
+     },
+     "note": "PvE priority. Prydwen has no skill table yet; path taken from the Wind Raid guide."
+    },
+    {
+     "name": "Sin: Swift Bunny",
+     "pve": {
+      "base": "4/4/4 → 7/7/7 → 10/10/7 (→ 10/10/10)"
+     },
+     "pvp": {
+      "base": "4/4/4 → 7/7/7 → 7/10/10 (→ 10/10/10)"
+     },
+     "note": "PvE first, then PvP; for PvP push S2 and Burst to 10."
+    },
+    {
+     "name": "Privaty",
+     "pve": {
+      "base": "4/1/1 → 7/1/1 (→ 10/4/4)",
+      "treasure": "4/4/4 → 7/7/7 → 10/10/7 (→ 10/10/10)"
+     },
+     "pvp": {
+      "base": "4/1/1 → 7/7/4 (→ 7/10/4)",
+      "treasure": "4/4/4 → 7/7/7 (→ 10/10/10)"
+     },
+     "note": "Priority for both. At 2★ open the Treasure (Flex Buffer, SS); take S1 and S2 to 10 right away."
+    },
+    {
+     "name": "Helm",
+     "pve": {
+      "base": "1/1/4 → 4/4/4 → 4/4/7 (→ 7/7/7)",
+      "treasure": "4/4/4 → 7/7/7 → 7/10/10 (→ 10/10/10)"
+     },
+     "pvp": {
+      "base": "1/1/4",
+      "treasure": "4/4/4 → 7/7/7 → 10/7/7 (→ 10/10/10)"
+     },
+     "note": "PvE priority. Treasure makes her Healer/Buffer/Pin in PvE and PvP (PvP: S1 = 10 first)."
+    },
+    {
+     "name": "Brid: Silent Track",
+     "pve": {
+      "base": "4/4/4 → 7/7/7 (→ 10/10/10)"
+     },
+     "pvp": {
+      "base": "4/4/4 → 7/4/7 → 10/7/10 (→ 10/10/10)"
+     },
+     "note": "PvE priority; S1/S2 for Fire bosses, Burst buffs ATK for Diesel: Winter Sweets."
+    },
+    {
+     "name": "Privaty: Unkind Maid",
+     "pve": {
+      "base": "1/1/4 → 4/4/4 → 7/7/4 (→ 10/10/7)"
+     },
+     "pvp": {
+      "base": "1/1/4 → 4/4/4 → 4/4/7 (→ 4/4/10)"
+     },
+     "note": "Prioritize by Arena Team 2 (PvP) if the SG Raid team is not used; PvP only needs Burst."
+    }
+   ]
+  },
+  {
+   "title": "3. Raid & Tower",
+   "items": [
+    {
+     "name": "Bready: Santa Stollen",
+     "pve": {
+      "base": "4/4/4 → 7/7/7 → 7/10/7 (→ 10/10/7)"
+     },
+     "pvp": {
+      "base": "1/1/1 → 4/4/4 (→ 7/7/7)"
+     },
+     "note": "PvE priority; S2 to 10 first, S1 and Burst stop at 7."
+    },
+    {
+     "name": "Asuka",
+     "pve": {
+      "base": "1/1/1 → 4/4/7 → 7/7/7 (→ 10/10/10)"
+     },
+     "pvp": {
+      "base": "1/1/1 → 4/4/7"
+     },
+     "note": "PvE priority (Alteisen and Raid Team 3)."
+    },
+    {
+     "name": "Dorothy",
+     "pve": {
+      "base": "4/4/4 → 7/4/7 → 10/4/10 (→ 10/7/10)"
+     },
+     "pvp": {
+      "base": "4/4/4"
+     },
+     "note": "PvE priority (Pilgrim Tower and Raid Team 2)."
+    },
+    {
+     "name": "Blanc",
+     "pve": {
+      "base": "1/1/4 → 4/4/7 → 4/4/10"
+     },
+     "pvp": {
+      "base": "1/1/4 → 4/4/7 → 4/4/10"
+     },
+     "note": "Priority for both; push Burst to 10, S1/S2 stop at 4."
+    },
+    {
+     "name": "Alice",
+     "pve": {
+      "base": "1/1/1 → 10/4/10"
+     },
+     "pvp": {
+      "base": "1/1/1 → 10/4/10"
+     },
+     "note": "PvE priority; raise late (Auto only: keep 1/1/1 or 4/4/4 first)."
+    },
+    {
+     "name": "Maxwell",
+     "pve": {
+      "base": "4/1/4 → 7/1/4 → 10/1/7 (→ 10/4/10)"
+     },
+     "pvp": {
+      "base": "4/1/4 → 7/4/4 (→ 10/4/4)"
+     },
+     "note": "PvE priority; S1 to 10 to buff Alice in Raid Team 5."
+    },
+    {
+     "name": "Volume",
+     "pve": {
+      "base": "1/1/1 → 1/1/4 → 1/4/4 (→ 1/7/7)"
+     },
+     "pvp": {
+      "base": "1/1/1"
+     },
+     "note": "PvE priority; scales low, stopping at 1/4/4 is enough."
+    },
+    {
+     "name": "Drake",
+     "pve": {
+      "base": "1/1/1 → 4/4/4",
+      "treasure": "1/1/1 → 4/4/4 → 10/4/7 (→ 10/10/10)"
+     },
+     "pvp": {
+      "base": "1/1/1 → 4/4/4",
+      "treasure": "1/1/1 → 4/4/4 → 10/4/7 (→ 10/10/10)"
+     },
+     "note": "Not a priority; base stops at 4/4/4. Treasure is only strong in a dedicated SG team."
+    },
+    {
+     "name": "Admi",
+     "pve": {
+      "base": "1/1/1 → 1/1/5"
+     },
+     "pvp": {
+      "base": "1/1/1"
+     },
+     "note": "PvE priority; Raid Team 5 stops Burst at 5."
+    },
+    {
+     "name": "Cocoa",
+     "pve": {
+      "base": "1/1/1 → 4/4/4"
+     },
+     "pvp": {
+      "base": "1/1/1"
+     },
+     "note": "PvE priority; Raid Team 5 stops at 4/4/4."
+    }
+   ]
+  },
+  {
+   "title": "4. PvP specialists",
+   "items": [
+    {
+     "name": "Noise",
+     "pve": {
+      "base": "1/4/4 → 4/4/4"
+     },
+     "pvp": {
+      "base": "1/4/4 → 4/4/7 (→ 7/7/10)"
+     },
+     "note": "PvP priority; no need to go past 4/4/4 if only used in Raid Team 5."
+    },
+    {
+     "name": "Centi",
+     "pve": {
+      "base": "1/1/1 → 4/4/4",
+      "treasure": "4/4/4 → 7/7/4 → 10/10/4 (→ 10/10/7)"
+     },
+     "pvp": {
+      "base": "1/1/1 → 4/4/4",
+      "treasure": "4/4/4 → 7/4/4 → 10/4/4 (→ 10/4/10)"
+     },
+     "note": "PvP priority. Treasure makes the whole team invincible for the first 5s in PvP (SSS); still weak in PvE."
+    },
+    {
+     "name": "Jackal",
+     "pve": {
+      "base": "1/1/1"
+     },
+     "pvp": {
+      "base": "1/1/1 → 4/4/4"
+     },
+     "note": "PvP priority; stopping at 4/4/4 is very cheap."
+    },
+    {
+     "name": "Moran",
+     "pve": {
+      "base": "1/1/1 → 4/4/4",
+      "treasure": "4/4/4 → 4/7/7 → 7/10/10 (→ 10/10/10)"
+     },
+     "pvp": {
+      "base": "1/1/1 → 4/4/4 → 4/7/7 (→ 4/7/10)",
+      "treasure": "4/4/4 → 4/7/7 (→ 10/10/10)"
+     },
+     "note": "Base is a PvP priority. At 2★ open the Treasure: B1 CDR 20s, SS in PvE and SSS in PvP."
+    },
+    {
+     "name": "Trina",
+     "pve": {
+      "base": "1/1/1 → 4/4/4 → 4/7/7 (→ 4/10/10)"
+     },
+     "pvp": {
+      "base": "1/1/1 → 4/4/4 → 4/7/7 (→ 4/10/10)"
+     },
+     "note": "PvP first (pairs with Privaty: Unkind Maid in Arena Team 2); stopping at 4/7/7 is strong enough."
+    },
+    {
+     "name": "Rumani",
+     "pve": {
+      "base": "1/1/1 → 4/4/4"
+     },
+     "pvp": {
+      "base": "1/1/1 → 4/4/4"
+     },
+     "note": "PvP priority; only used for Burst charge, so stop at 4/4/4."
+    },
+    {
+     "name": "Pepper",
+     "pve": {
+      "base": "1/1/1 → 4/4/4"
+     },
+     "pvp": {
+      "base": "1/1/1 → 4/4/4 → 4/4/7 (→ 4/4/10)"
+     },
+     "note": "PvP priority (Arena Team 3)."
+    },
+    {
+     "name": "Laplace",
+     "pve": {
+      "base": "1/1/1 → 4/4/4",
+      "treasure": "1/1/1 → 4/4/7 → 4/7/10 (→ 4/10/10)"
+     },
+     "pvp": {
+      "base": "1/1/1 → 4/4/4",
+      "treasure": "1/1/1 → 4/4/7 → 4/7/7 (→ 4/10/10)"
+     },
+     "note": "PvP priority (only Burst charge for Arena Team 3; no need to open the Treasure)."
+    }
+   ]
+  },
+  {
+   "title": "5. Reserve (1/1/1) — keep in Synchro",
+   "compact": true,
+   "items": [
+    {
+     "name": "Isabel",
+     "note": "Useless without Arcana. Fills the 5th Pilgrim Tower slot."
+    },
+    {
+     "name": "Yan",
+     "note": ""
+    },
+    {
+     "name": "Rei",
+     "note": ""
+    }
+   ],
+   "note": "Keep in Synchro only if locked into the 5 base Lv.200 slots. Do not raise skills."
+  },
+  {
+   "title": "5. Reserve (1/1/1) — remove from Synchro",
+   "compact": true,
+   "items": [
+    {
+     "name": "Anne: Miracle Fairy",
+     "note": ""
+    },
+    {
+     "name": "Elegg",
+     "note": ""
+    },
+    {
+     "name": "Diesel",
+     "note": ""
+    },
+    {
+     "name": "Poli",
+     "note": "Weak even with a Treasure."
+    },
+    {
+     "name": "Novel",
+     "note": ""
+    },
+    {
+     "name": "Sugar",
+     "note": ""
+    },
+    {
+     "name": "Rupee",
+     "note": ""
+    },
+    {
+     "name": "Yulha",
+     "note": ""
+    },
+    {
+     "name": "Epinel",
+     "note": ""
+    },
+    {
+     "name": "Guillotine",
+     "note": ""
+    },
+    {
+     "name": "Emma",
+     "note": ""
+    },
+    {
+     "name": "Exia",
+     "note": "Has a Treasure, not needed."
+    },
+    {
+     "name": "Frima",
+     "note": "Has a Treasure, not needed."
+    },
+    {
+     "name": "Mary",
+     "note": ""
+    },
+    {
+     "name": "Crow",
+     "note": ""
+    },
+    {
+     "name": "Yuni",
+     "note": ""
+    },
+    {
+     "name": "Brid",
+     "note": ""
+    },
+    {
+     "name": "Eunhwa",
+     "note": ""
+    },
+    {
+     "name": "Julia",
+     "note": ""
+    },
+    {
+     "name": "D",
+     "note": ""
+    },
+    {
+     "name": "Soline",
+     "note": ""
+    }
+   ],
+   "note": "Budget stays at 1/1/1."
+  }
+ ]
+}

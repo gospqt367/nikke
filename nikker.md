@@ -1,22 +1,22 @@
 # NIKKER — GOSPQT
 
-## 0. QUY TẮC LÀM VIỆC
+## 0. WORKING RULES
 
-### 0.1. Lối chơi & xếp đội
+### 0.1. Playstyle & team building
 
-- Chơi Auto là chính: ưu tiên đội auto hơn bắn tay; xếp thứ tự trái → phải để AI nổ Burst đúng nhịp.
-- Không kẹt vòng Burst: luôn xoay 20 giây/nhịp ở cả B1, B2, B3 (không để B nào chỉ có 1 tướng hồi 40s hoặc 60s).
-- Đội phải đủ 4 tiêu chí: mạnh nhất trong kho hiện có; có synergy; đúng cơ chế, nguyên tố, loại súng của content; không trùng tướng ở chế độ nhiều đội (Special Arena, Solo Raid, Lost Sector).
+- Mostly Auto: prefer auto teams over manual play; order left → right so the AI bursts on rhythm.
+- No stuck Burst cycle: always rotate on 20s in every B1, B2 and B3 (never leave a B slot with a single 40s or 60s unit).
+- A team must meet all 4 criteria: strongest with the current roster; has synergy; fits the content's mechanics, element and weapon type; no repeated unit in multi-team modes (Special Arena, Solo Raid, Lost Sector).
 
-### 0.2. Cách trả lời & nguồn
+### 0.2. Answering & sources
 
-- Chốt 1 đội tối ưu nhất, hạn chế đội phụ.
-- Dựa trên nguồn uy tín và mới nhất: tier list, kỹ năng, hệ yếu theo Prydwen, Nikke.gg, Wiki Fandom; không nhớ mang máng.
-- Khi sửa `nikker.md`: mỗi mục có thay đổi là một đoạn Markdown riêng; phần giải thích để bên dưới, không bọc Markdown.
+- Settle on 1 optimal team, avoid backup teams.
+- Rely on reputable and up-to-date sources: tier lists, skills and elemental weaknesses from Prydwen, Nikke.gg, Fandom Wiki; never from vague memory.
+- When editing `nikker.md`: each changed section is its own Markdown block; put explanations below it, not wrapped in Markdown.
 
-### 0.3. Mốc tài khoản
+### 0.3. Account milestone
 
-- Đã qua Lv.160, đang trước Chương 18: dùng 1 Đá xanh ép T9M chuẩn hãng lên Overload cho DPS chủ lực, chưa tốn thêm Đá xanh để quay dòng.
+- Past Lv.160, before Chapter 18: spend 1 Blue Stone to upgrade a manufacturer-matched T9M piece to Overload for the main DPS; do not spend extra Blue Stones on rerolling lines yet.
 
 ## 1. SQUADS
 
@@ -26,15 +26,15 @@
 
 ### 1.2. Interception EX — 5 Boss
 
-- Blacksmith (Yếu Nước): Liter – Crown – Laplace: Ultimate Hero – Sin: Swift Bunny – Naga
-- Chatterbox (Yếu Nước): Liter – Crown – Laplace: Ultimate Hero – Sin: Swift Bunny – Naga
-- Modernia (Yếu Gió): Liter – Crown – Laplace: Ultimate Hero – Quiry: Blind Rudolph – Naga
-- Alteisen Mk.VI (Yếu Lửa): Liter – Crown – Asuka – Diesel: Winter Sweets – Naga
-- Grave Digger (Yếu Sắt): Liter – Crown – Laplace: Ultimate Hero – Privaty: Unkind Maid – Naga
+- Blacksmith (Weak: Water): Liter – Crown – Laplace: Ultimate Hero – Sin: Swift Bunny – Naga
+- Chatterbox (Weak: Water): Liter – Crown – Laplace: Ultimate Hero – Sin: Swift Bunny – Naga
+- Modernia (Weak: Wind): Liter – Crown – Laplace: Ultimate Hero – Quiry: Blind Rudolph – Naga
+- Alteisen Mk.VI (Weak: Fire): Liter – Crown – Asuka – Diesel: Winter Sweets – Naga
+- Grave Digger (Weak: Iron): Liter – Crown – Laplace: Ultimate Hero – Privaty: Unkind Maid – Naga
 
 ### 1.3. 4 Tribe Tower
 
-- Elysion: Neon (tím) – Brid: Silent Track – Quiry: Blind Rudolph – Privaty – Privaty: Unkind Maid
+- Elysion: Neon (SR) – Brid: Silent Track – Quiry: Blind Rudolph – Privaty – Privaty: Unkind Maid
 - Missilis: Liter – Naga – Laplace: Ultimate Hero – Sin: Swift Bunny – Maxwell
 - Tetra: Volume – Blanc – Bready: Santa Stollen – Milk: Blooming Bunny – Alice
 - Pilgrim: Dorothy – Crown – Red Hood – Modernia – Isabel
@@ -47,7 +47,7 @@
 
 - Team 1: Noise – Centi – Laplace: Ultimate Hero – Privaty – Jackal
 - Team 2: Moran – Trina – Privaty: Unkind Maid – Sin: Swift Bunny – Rumani
-- Team 3: Blanc – Red Hood – Anis (tím) – Laplace – Pepper
+- Team 3: Blanc – Red Hood – Anis (SR) – Laplace – Pepper
 
 ### 1.6. Solo Raid (currently Nostalgia)
 
@@ -59,14 +59,14 @@
 
 ## 2. TREASURE
 
-1. Privaty (đủ 2 sao)
-2. Helm (chờ đủ 2 sao)
-3. Moran (chờ đủ 2 sao)
-4. Centi (đủ 3 sao — chỉ mở cho PvP sau nhóm PvE)
+1. Privaty (needs 2★)
+2. Helm (waiting for 2★)
+3. Moran (waiting for 2★)
+4. Centi (needs 3★ — open only for PvP, after the PvE group)
 
-## 3. DOLL
+## 3. DOLLS
 
-### RL (Phóng lựu)
+### RL (Rocket Launcher)
 
 - Laplace: Ultimate Hero: SR Lv.15
 - Diesel: Winter Sweets: SR Lv.5
@@ -75,7 +75,7 @@
 - Noise: SR Lv.5
 - Rumani: SR Lv.0
 
-### SR (Bắn tỉa)
+### SR (Sniper Rifle)
 
 - Milk: Blooming Bunny: SR Lv.15
 - Red Hood: SR Lv.15
@@ -83,13 +83,13 @@
 - Bready: Santa Stollen: SR Lv.5
 - Maxwell: SR Lv.5
 
-### MG (Súng máy)
+### MG (Machine Gun)
 
 - Crown: SR Lv.15
 - Quiry: Blind Rudolph: SR Lv.5 → SR Lv.15
 - Modernia: SR Lv.5
 
-### AR (Súng trường)
+### AR (Assault Rifle)
 
 - Asuka: SR Lv.5
 - Blanc: SR Lv.5
@@ -101,7 +101,7 @@
 - Brid: Silent Track: SR Lv.5
 - Pepper: SR Lv.0 → SR Lv.5
 
-### SMG (Tiểu liên)
+### SMG (SMG)
 
 - Liter: SR Lv.5
 
@@ -114,10 +114,10 @@
 
 ## 5. GEAR PRIO
 
-- OL ưu tiên #1: Laplace: Ultimate Hero (Max Ammo, ELE, Crit) · Red Hood (ELE, ATK, Charge Speed / Max Ammo) · Milk: Blooming Bunny (Max Ammo, ELE, ATK)
-- OL ưu tiên #2: Modernia (ELE, ATK, Max Ammo) · Diesel: Winter Sweets (ELE, ATK, Max Ammo) · Quiry: Blind Rudolph (ELE, Crit, ATK, Max Ammo) · Privaty (ATK, ELE — tránh Max Ammo) · Helm (ELE, ATK, Charge Speed)
-- OL lấy CP/HP (chỉ ép T10, không quay dòng): Crown
-- OL muộn: Sin: Swift Bunny · Privaty: Unkind Maid · Asuka · Bready: Santa Stollen · Alice · Maxwell · Brid: Silent Track · Dorothy (tránh Max Ammo)
+- OL priority #1: Laplace: Ultimate Hero (Max Ammo, ELE, Crit) · Red Hood (ELE, ATK, Charge Speed / Max Ammo) · Milk: Blooming Bunny (Max Ammo, ELE, ATK)
+- OL priority #2: Modernia (ELE, ATK, Max Ammo) · Diesel: Winter Sweets (ELE, ATK, Max Ammo) · Quiry: Blind Rudolph (ELE, Crit, ATK, Max Ammo) · Privaty (ATK, ELE — avoid Max Ammo) · Helm (ELE, ATK, Charge Speed)
+- OL for CP/HP (T10 only, no line rerolling): Crown
+- OL later: Sin: Swift Bunny · Privaty: Unkind Maid · Asuka · Bready: Santa Stollen · Alice · Maxwell · Brid: Silent Track · Dorothy (avoid Max Ammo)
 
 ### ATTACKER
 
@@ -168,3 +168,28 @@
 - Assault (2/2 slots): Liter · Naga
 - Onslaught (2/2 slots): Maxwell · Bready: Santa Stollen
 - Adjutant (1/1 slot): Red Hood
+
+## 7. SKILL PRIORITY
+
+Order = upgrade priority (group order, then order inside the group). The skill numbers themselves live in `data/skills.json`.
+
+### 1. Main #1
+
+- Laplace: Ultimate Hero · Crown · Liter · Naga · Red Hood · Milk: Blooming Bunny
+
+### 2. Main #2 & Treasure
+
+- Modernia · Diesel: Winter Sweets · Quiry: Blind Rudolph · Sin: Swift Bunny · Privaty · Helm · Brid: Silent Track · Privaty: Unkind Maid
+
+### 3. Raid & Tower
+
+- Bready: Santa Stollen · Asuka · Dorothy · Blanc · Alice · Maxwell · Volume · Drake · Admi · Cocoa
+
+### 4. PvP specialists
+
+- Noise · Centi · Jackal · Moran · Trina · Rumani · Pepper · Laplace
+
+### 5. Reserve (1/1/1)
+
+- Keep in Synchro: Isabel · Yan · Rei
+- Remove from Synchro: Anne: Miracle Fairy · Elegg · Diesel · Poli · Novel · Sugar · Rupee · Yulha · Epinel · Guillotine · Emma · Exia · Frima · Mary · Crow · Yuni · Brid · Eunhwa · Julia · D · Soline
