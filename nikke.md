@@ -137,8 +137,8 @@
 
 ## 5. HARMONY CUBES & UNION SHOP
 
-- Resilience (Lv.5 — 3/3 slots): Laplace: Ultimate Hero · Milk: Blooming Bunny · Crown
+- Resilience (Lv.6 — 4/4 slots): Laplace: Ultimate Hero · Milk: Blooming Bunny · Crown · Sin: Swift Bunny
 - Bastion (Lv.4 — 3/3 slots): Quiry: Blind Rudolph · Modernia · Privaty: Unkind Maid
 - Assault (2/2 slots): Liter · Naga
-- Onslaught (2/2 slots): Sin: Swift Bunny · Maxwell
+- Onslaught (2/2 slots): Maxwell · Bready: Santa Stollen
 - Adjutant (1/1 slot): Helm
