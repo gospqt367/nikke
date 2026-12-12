@@ -11,21 +11,21 @@ Read-only account tracker on GitHub Pages (https://gospqt367.github.io/nikke/). 
 6. Report what changed in a few lines. If the two files contradict each other or something is unclear, ask instead of guessing.
 
 ## Where things go
-All JSON text is English. Nikkers are referenced by exact `name`. Keep `note`/`tip` empty unless it changes what the owner does.
+All JSON text, `nikker.md` and the site are English (only chat replies are Vietnamese). Nikkers are referenced by exact `name`. Keep `note`/`tip` empty unless it changes what the owner does.
 
 | In `nikker.md` / `change.md` | File |
 |---|---|
-| Squads | `data/squads.json`: `{id, cat (pve/pvp/tower/raid), title, badge, members[5], note}`, members in P1-P5 order. SR units are written `Name (SR)` ("tím"), an empty slot `Empty slot (Target)` |
+| Squads | `data/squads.json`: `{id, cat (pve/pvp/tower/raid), title, badge, members[5], note}`, members in P1-P5 order. SR units are written `Name (SR)`, an empty slot `Empty slot (Target)` |
 | Treasure | `data/priorities.json` `treasure[]`: `{name, stars, doll, lv, interim?, unranked?}` = goal to open the Treasure. Order = priority; `unranked` if not numbered; `interim` = doll to use before the goal stars. The site compares with the roster and shows Equipped when `doll` is Treasure |
 | Dolls (targets) | `data/priorities.json` `dolls[]`: `{weapon, items:[{name, doll (R/SR), lv, note}]}`. Nikkers listed under Treasure are not repeated here. |
 | Wishlist | `data/wishlist.json`: 4 groups of exactly 5 `{name, note}` |
 | Gear order | `data/gear.json`: `{name, rank, tip}`; tip = Overload priority and stats from the "GEAR PRIO" bullets, in short English. Rank is unique per class |
 | Cubes | `data/cubes.json`: `{name, level?, slots, members[], note}` |
-| Stars, current dolls, new pulls | `data/nikkers.json` (owned SSR only, one record per Nikker): `{name, mfg, el, burst, cls, skillBudget, skillMax, skillSrc, stars 0-3, doll None/R/SR/Treasure, dollLv 0-15}` |
+| Skill priority (section 7) | `data/skills.json`: `{groups:[{title, note?, compact?, items:[{name, pve:{base, treasure?}, pvp:{base, treasure?}, note}]}]}`. Group order, then item order = priority. `nikker.md` section 7 only lists the order; the numbers live here. Path format `4/4/4 → 7/7/7 → 10/7/10 (→ 10/10/10)`: the last step before the parentheses is the budget, the parenthesized step is the max. `compact` groups (reserve, 1/1/1) have items `{name, note}` only. Notes are short English |
+| Stars, current dolls, new pulls | `data/nikkers.json` (owned SSR only, one record per Nikker): `{name, mfg, el, burst, cls, stars 0-3, doll None/R/SR/Treasure, dollLv 0-15}`. No skill fields |
 
 ## New Nikker
-Add a record to `data/nikkers.json` with the static facts (`name, mfg, el, burst, cls, skillBudget, skillMax, skillSrc`) read from the Prydwen.gg character page, plus `stars, doll, dollLv` from `change.md`.
-Skills come from Prydwen's PvE path, e.g. `4/4/4 -> 7/4/10 (-> 10/4/10)`: budget `7/4/10`, max `10/4/10` (null if there is no parenthesized step). `skillSrc` is `prydwen`, `estimate` or `missing`.
+Add a record to `data/nikkers.json` with the static facts (`name, mfg, el, burst, cls`) read from the Prydwen.gg character page, plus `stars, doll, dollLv` from `change.md`. Then add the Nikker to a group in `data/skills.json` (position from `nikker.md` section 7; paths from `change.md`/Prydwen, never guessed; reserve groups need no path).
 Icons are fetched by a workflow after the push (never edit `icons/` by hand); check the run for MISSING names.
 
 ## Site

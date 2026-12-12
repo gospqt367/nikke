@@ -5,9 +5,6 @@
   "el": "Iron",
   "burst": "I",
   "cls": "Supporter",
-  "skillBudget": "7/4/10",
-  "skillMax": "10/4/10",
-  "skillSrc": "prydwen",
   "stars": 3,
   "doll": "R",
   "dollLv": 15
@@ -18,9 +15,6 @@
   "el": "Electric",
   "burst": "II",
   "cls": "Supporter",
-  "skillBudget": "7/7/7",
-  "skillMax": "10/10/10",
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -31,9 +25,6 @@
   "el": "Fire",
   "burst": "I",
   "cls": "Supporter",
-  "skillBudget": "1/1/1",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 1,
   "doll": "None",
   "dollLv": 0
@@ -44,9 +35,6 @@
   "el": "Water",
   "burst": "I",
   "cls": "Supporter",
-  "skillBudget": "10/4/10",
-  "skillMax": "10/7/10",
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -57,9 +45,6 @@
   "el": "Electric",
   "burst": "I",
   "cls": "Supporter",
-  "skillBudget": "4/4/4",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -70,9 +55,6 @@
   "el": "Fire",
   "burst": "I",
   "cls": "Supporter",
-  "skillBudget": "1/1/1",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 3,
   "doll": "None",
   "dollLv": 0
@@ -83,9 +65,6 @@
   "el": "Wind",
   "burst": "I",
   "cls": "Supporter",
-  "skillBudget": "4/4/4",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -96,9 +75,6 @@
   "el": "Electric",
   "burst": "II",
   "cls": "Supporter",
-  "skillBudget": "4/7/7",
-  "skillMax": "4/10/10",
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -109,9 +85,6 @@
   "el": "Fire",
   "burst": "II",
   "cls": "Supporter",
-  "skillBudget": "7/7/7",
-  "skillMax": "10/10/10",
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -122,9 +95,6 @@
   "el": "Wind",
   "burst": "II",
   "cls": "Supporter",
-  "skillBudget": "4/4/4",
-  "skillMax": "4/4/7",
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -135,9 +105,6 @@
   "el": "Wind",
   "burst": "II",
   "cls": "Supporter",
-  "skillBudget": "1/1/5",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 1,
   "doll": "None",
   "dollLv": 0
@@ -148,9 +115,6 @@
   "el": "Water",
   "burst": "I",
   "cls": "Supporter",
-  "skillBudget": "1/1/1",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -161,9 +125,6 @@
   "el": "Electric",
   "burst": "I",
   "cls": "Supporter",
-  "skillBudget": "1/1/1",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -174,9 +135,6 @@
   "el": "Iron",
   "burst": "I",
   "cls": "Supporter",
-  "skillBudget": "1/1/1",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -187,9 +145,6 @@
   "el": "Fire",
   "burst": "I",
   "cls": "Supporter",
-  "skillBudget": "4/4/4",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -200,9 +155,6 @@
   "el": "Electric",
   "burst": "II",
   "cls": "Supporter",
-  "skillBudget": "4/4/7",
-  "skillMax": "7/7/10",
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -213,9 +165,6 @@
   "el": "Iron",
   "burst": "II",
   "cls": "Defender",
-  "skillBudget": "10/10/10",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "R",
   "dollLv": 15
@@ -226,9 +175,6 @@
   "el": "Iron",
   "burst": "II",
   "cls": "Defender",
-  "skillBudget": "4/4/4",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 3,
   "doll": "None",
   "dollLv": 0
@@ -239,9 +185,6 @@
   "el": "Wind",
   "burst": "II",
   "cls": "Defender",
-  "skillBudget": "4/4/10",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 1,
   "doll": "None",
   "dollLv": 0
@@ -252,9 +195,6 @@
   "el": "Electric",
   "burst": "I",
   "cls": "Defender",
-  "skillBudget": "4/4/4",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -265,9 +205,6 @@
   "el": "Wind",
   "burst": "II",
   "cls": "Defender",
-  "skillBudget": "4/4/4",
-  "skillMax": "4/10/4",
-  "skillSrc": "prydwen",
   "stars": 1,
   "doll": "None",
   "dollLv": 0
@@ -278,9 +215,6 @@
   "el": "Water",
   "burst": "II",
   "cls": "Defender",
-  "skillBudget": "4/4/7",
-  "skillMax": "4/4/10",
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -291,9 +225,6 @@
   "el": "Iron",
   "burst": "I",
   "cls": "Defender",
-  "skillBudget": "1/1/1",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -304,9 +235,6 @@
   "el": "Fire",
   "burst": "I",
   "cls": "Defender",
-  "skillBudget": "4/4/4",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -317,9 +245,6 @@
   "el": "Water",
   "burst": "I",
   "cls": "Defender",
-  "skillBudget": "1/1/1",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 3,
   "doll": "None",
   "dollLv": 0
@@ -330,9 +255,6 @@
   "el": "Fire",
   "burst": "III",
   "cls": "Defender",
-  "skillBudget": "1/1/1",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 2,
   "doll": "None",
   "dollLv": 0
@@ -343,9 +265,6 @@
   "el": "Iron",
   "burst": "II",
   "cls": "Defender",
-  "skillBudget": "1/1/7",
-  "skillMax": "4/4/10",
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -356,9 +275,6 @@
   "el": "Fire",
   "burst": "II",
   "cls": "Defender",
-  "skillBudget": "1/1/1",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -369,9 +285,6 @@
   "el": "Water",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "4/4/7",
-  "skillMax": "7/7/7",
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "SR",
   "dollLv": 15
@@ -382,9 +295,6 @@
   "el": "Fire",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "7/7/7",
-  "skillMax": "10/10/10",
-  "skillSrc": "prydwen",
   "stars": 1,
   "doll": "None",
   "dollLv": 0
@@ -395,9 +305,6 @@
   "el": "Fire",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "10/10/4",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -408,9 +315,6 @@
   "el": "Water",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "7/1/1",
-  "skillMax": "10/4/4",
-  "skillSrc": "prydwen",
   "stars": 2,
   "doll": "R",
   "dollLv": 15
@@ -421,9 +325,6 @@
   "el": "Wind",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "10/7/10",
-  "skillMax": null,
-  "skillSrc": "estimate",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -434,9 +335,6 @@
   "el": "Fire",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "4/4/4",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 2,
   "doll": "None",
   "dollLv": 0
@@ -447,9 +345,6 @@
   "el": "Iron",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "10/10/10",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -460,9 +355,6 @@
   "el": "Fire",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "10/4/10",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -473,9 +365,6 @@
   "el": "Water",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "7/7/7",
-  "skillMax": "10/10/7",
-  "skillSrc": "estimate",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -486,9 +375,6 @@
   "el": "Iron",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "10/1/7",
-  "skillMax": "10/4/10",
-  "skillSrc": "prydwen",
   "stars": 3,
   "doll": "None",
   "dollLv": 0
@@ -499,9 +385,6 @@
   "el": "Iron",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "4/4/4",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 1,
   "doll": "None",
   "dollLv": 0
@@ -512,9 +395,6 @@
   "el": "Water",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "1/1/1",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 2,
   "doll": "None",
   "dollLv": 0
@@ -525,9 +405,6 @@
   "el": "Iron",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "1/5/5",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -538,9 +415,6 @@
   "el": "Electric",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "7/7/4",
-  "skillMax": "10/10/7",
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -551,9 +425,6 @@
   "el": "Wind",
   "burst": "II",
   "cls": "Attacker",
-  "skillBudget": "7/7/7",
-  "skillMax": null,
-  "skillSrc": "estimate",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -564,9 +435,6 @@
   "el": "Fire",
   "burst": "II",
   "cls": "Attacker",
-  "skillBudget": "1/1/1",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 2,
   "doll": "None",
   "dollLv": 0
@@ -577,9 +445,6 @@
   "el": "Electric",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "7/7/7",
-  "skillMax": "10/10/10",
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -590,9 +455,6 @@
   "el": "Iron",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "1/1/1",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -603,9 +465,6 @@
   "el": "Wind",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "1/1/1",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 1,
   "doll": "None",
   "dollLv": 0
@@ -616,9 +475,6 @@
   "el": "Iron",
   "burst": "II",
   "cls": "Attacker",
-  "skillBudget": "4/4/4",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -629,9 +485,6 @@
   "el": "Fire",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "1/7/1",
-  "skillMax": "1/10/1",
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -642,9 +495,6 @@
   "el": "Wind",
   "burst": "I",
   "cls": "Attacker",
-  "skillBudget": "1/4/4",
-  "skillMax": "1/7/7",
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -655,9 +505,6 @@
   "el": "Iron",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "1/1/1",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -668,9 +515,6 @@
   "el": "Wind",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "4/4/4",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -681,9 +525,6 @@
   "el": "Electric",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "4/7/4",
-  "skillMax": "4/10/4",
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -694,9 +535,6 @@
   "el": "Wind",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "7/7/7",
-  "skillMax": "10/10/10",
-  "skillSrc": "estimate",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -707,9 +545,6 @@
   "el": "Iron",
   "burst": "All",
   "cls": "Attacker",
-  "skillBudget": "10/10/10",
-  "skillMax": null,
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0
@@ -720,9 +555,6 @@
   "el": "Fire",
   "burst": "III",
   "cls": "Attacker",
-  "skillBudget": "7/10/10",
-  "skillMax": "10/10/10",
-  "skillSrc": "prydwen",
   "stars": 0,
   "doll": "None",
   "dollLv": 0

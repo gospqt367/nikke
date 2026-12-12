@@ -24,11 +24,12 @@ CLS = {"Attacker", "Defender", "Supporter"}
 BURST = {"I", "II", "III", "All"}
 DOLL = {"None", "R", "SR", "Treasure"}
 CAT = {"pve", "pvp", "tower", "raid"}
-SKILL = re.compile(r"^\d+/\d+/\d+")
+PATH = re.compile(r"^\d+/\d+/\d+( → \d+/\d+/\d+)*( \(→ \d+/\d+/\d+\))?$")
 
 nikkers = load("nikkers.json"); squads = load("squads.json"); gear = load("gear.json")
 wish = load("wishlist.json"); pri = load("priorities.json", required=False)
 cubes = load("cubes.json", required=False)
+skills = load("skills.json")
 
 cat = {}
 if isinstance(nikkers, list):
@@ -42,14 +43,29 @@ if isinstance(nikkers, list):
         if c.get("mfg") not in MFG: (warn if c.get("mfg") is None else err)(f"nikkers {n}: mfg '{c.get('mfg')}' unknown/missing")
         if c.get("cls") not in CLS: err(f"nikkers {n}: cls '{c.get('cls')}'")
         if c.get("burst") not in BURST: err(f"nikkers {n}: burst must be I, II, III or All")
-        for k in ("skillBudget", "skillMax"):
-            if c.get(k) is not None and not SKILL.match(str(c[k])): err(f"nikkers {n}: {k} must look like 7/4/10")
-        if c.get("skillSrc") not in ("prydwen", "estimate", "missing"): err(f"nikkers {n}: skillSrc must be prydwen|estimate|missing")
-        if c.get("skillSrc") != "prydwen": warn(f"nikkers {n}: skill path is {c.get('skillSrc')} (not confirmed on Prydwen)")
+        for k in ("skillBudget", "skillMax", "skillSrc"):
+            if k in c: err(f"nikkers {n}: remove '{k}' (skills live in skills.json)")
         if not (isinstance(c.get("stars"), int) and 0 <= c["stars"] <= 3): err(f"nikkers {n}: stars must be an integer 0-3")
         if c.get("doll") not in DOLL: err(f"nikkers {n}: doll '{c.get('doll')}' not in {sorted(DOLL)}")
         if not (isinstance(c.get("dollLv"), int) and 0 <= c["dollLv"] <= 15): err(f"nikkers {n}: dollLv must be 0-15")
 owned = cat
+
+if isinstance(skills, dict):
+    seen = set()
+    for g in skills.get("groups", []):
+        for it in g.get("items", []):
+            n = it.get("name")
+            if n not in owned: err(f"skills {n}: not in nikkers.json")
+            if n in seen: err(f"skills: duplicate '{n}'")
+            seen.add(n)
+            if g.get("compact"): continue
+            for side in ("pve", "pvp"):
+                s = it.get(side) or {}
+                for k in ("base", "treasure"):
+                    if k in s and not PATH.match(s[k]): err(f"skills {n}: {side}.{k} '{s[k]}' must look like 4/4/4 → 7/7/7 (→ 10/10/10)")
+                if "base" not in s: err(f"skills {n}: {side}.base missing")
+    for n in owned:
+        if n not in seen: warn(f"skills: '{n}' is not listed (add it to a group)")
 
 if isinstance(cubes, list):
     for c in cubes:
