@@ -115,9 +115,9 @@
 ## 5. GEAR PRIO
 
 - OL priority #1: Laplace: Ultimate Hero (Max Ammo, ELE, Crit) · Red Hood (ELE, ATK, Charge Speed / Max Ammo) · Milk: Blooming Bunny (Max Ammo, ELE, ATK)
-- OL priority #2: Modernia (ELE, ATK, Max Ammo) · Diesel: Winter Sweets (ELE, ATK, Max Ammo) · Quiry: Blind Rudolph (ELE, Crit, ATK, Max Ammo) · Privaty (ATK, ELE — avoid Max Ammo) · Helm (ELE, ATK, Charge Speed)
+- OL priority #2: Modernia (ELE, ATK, Max Ammo) · Diesel: Winter Sweets (ELE, ATK, Max Ammo) · Quiry: Blind Rudolph (ELE, Crit DMG, ATK, Max Ammo — avoid Crit Rate) · Privaty (ATK, ELE — avoid Max Ammo) · Helm (ELE, ATK, Charge Speed — invest once 2★ opens the Treasure)
 - OL for CP/HP (T10 only, no line rerolling): Crown
-- OL later: Sin: Swift Bunny · Privaty: Unkind Maid · Asuka · Bready: Santa Stollen · Alice · Maxwell · Brid: Silent Track · Dorothy (avoid Max Ammo)
+- OL later: Sin: Swift Bunny (ELE, ATK, Max Ammo — avoid Charge Speed) · Privaty: Unkind Maid · Asuka · Bready: Santa Stollen · Alice · Maxwell · Brid: Silent Track · Dorothy (avoid Max Ammo)
 
 ### ATTACKER
 
@@ -136,7 +136,6 @@
 - Alice
 - Maxwell
 - Laplace
-- Drake
 - Volume
 - Isabel
 
@@ -148,6 +147,7 @@
 - Blanc
 - Jackal
 - Rumani
+- Novel
 
 ### SUPPORTER
 
@@ -158,8 +158,6 @@
 - Noise
 - Dorothy
 - Pepper
-- Cocoa
-- Admi
 
 ## 6. HARMONY CUBES
 

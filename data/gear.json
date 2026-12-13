@@ -27,7 +27,7 @@
  {
   "name": "Quiry: Blind Rudolph",
   "rank": 6,
-  "tip": "OL #2 · ELE, Crit, ATK, Max Ammo"
+  "tip": "OL #2 · ELE, Crit DMG, ATK, Max Ammo (avoid Crit Rate)"
  },
  {
   "name": "Privaty",
@@ -37,7 +37,7 @@
  {
   "name": "Sin: Swift Bunny",
   "rank": 8,
-  "tip": "OL later"
+  "tip": "OL later · ELE, ATK, Max Ammo (avoid Charge Speed)"
  },
  {
   "name": "Privaty: Unkind Maid",
@@ -47,7 +47,7 @@
  {
   "name": "Helm",
   "rank": 10,
-  "tip": "OL #2 · ELE, ATK, Charge Speed"
+  "tip": "OL #2 · ELE, ATK, Charge Speed (invest once 2★ opens the Treasure)"
  },
  {
   "name": "Asuka",
@@ -75,18 +75,13 @@
   "tip": ""
  },
  {
-  "name": "Drake",
+  "name": "Volume",
   "rank": 16,
   "tip": ""
  },
  {
-  "name": "Volume",
-  "rank": 17,
-  "tip": ""
- },
- {
   "name": "Isabel",
-  "rank": 18,
+  "rank": 17,
   "tip": ""
  },
  {
@@ -117,6 +112,11 @@
  {
   "name": "Rumani",
   "rank": 6,
+  "tip": ""
+ },
+ {
+  "name": "Novel",
+  "rank": 7,
   "tip": ""
  },
  {
@@ -152,16 +152,6 @@
  {
   "name": "Pepper",
   "rank": 7,
-  "tip": ""
- },
- {
-  "name": "Cocoa",
-  "rank": 8,
-  "tip": ""
- },
- {
-  "name": "Admi",
-  "rank": 9,
   "tip": ""
  }
 ]
