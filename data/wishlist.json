@@ -5,10 +5,6 @@
    "note": ""
   },
   {
-   "name": "Rapi: Red Hood",
-   "note": ""
-  },
-  {
    "name": "Marian: Queen",
    "note": ""
   },
@@ -17,19 +13,15 @@
    "note": ""
   },
   {
-   "name": "Nayuta",
+   "name": "Snow White: Heavy Arms",
+   "note": ""
+  },
+  {
+   "name": "Rapi: Red Hood",
    "note": ""
   }
  ],
  "Elysion": [
-  {
-   "name": "Helm",
-   "note": ""
-  },
-  {
-   "name": "D: Killer Wife",
-   "note": ""
-  },
   {
    "name": "Mast: Romantic Maid",
    "note": ""
@@ -41,6 +33,14 @@
   {
    "name": "Vesti: Tactical Upgrade",
    "note": ""
+  },
+  {
+   "name": "Helm",
+   "note": ""
+  },
+  {
+   "name": "D: Killer Wife",
+   "note": ""
   }
  ],
  "Missilis": [
@@ -49,7 +49,7 @@
    "note": ""
   },
   {
-   "name": "Laplace: Ultimate Hero",
+   "name": "Ein",
    "note": ""
   },
   {
@@ -57,11 +57,11 @@
    "note": ""
   },
   {
-   "name": "Ein",
+   "name": "Guilty: Mighty Bunny",
    "note": ""
   },
   {
-   "name": "Neon: Vision Eye",
+   "name": "Quency: Escape Queen",
    "note": ""
   }
  ],

@@ -16,7 +16,9 @@
 
 ### 0.3. Account milestone
 
-- Past Lv.160, before Chapter 18: spend 1 Blue Stone to upgrade a manufacturer-matched T9M piece to Overload for the main DPS; do not spend extra Blue Stones on rerolling lines yet.
+- Cleared Chapter 18 (18-33 unlocks Surface Mode); next push: 20-31 (Nihilister), 21-32 (Mother Whale), 22-36 (Anomaly Interception), plus Hard Mode stages to raise Outpost Defense.
+- Before 22-36: use Blue Stones to Overload manufacturer T9M pieces for core DPS (`Laplace: Ultimate Hero`, `Red Hood`, `Milk: Blooming Bunny`, `Modernia`), saving heavy rerolling until Anomaly Interception provides steady Custom Modules and Custom Locks.
+- Save Core Dust cases until stuck on a wall; clear biweekly Simulation Room Overclock and lock Favorite Item targets on the Bulletin Board (`Privaty`, then `Helm`).
 
 ## 1. SQUADS
 
@@ -107,9 +109,9 @@
 
 ## 4. WISHLIST
 
-- Pilgrim / Over-Spec: Anis: Star, Rapi: Red Hood, Marian: Queen, Scarlet: Goddeath, Nayuta
-- Elysion: Helm, D: Killer Wife, Mast: Romantic Maid, Anchor: Innocent Maid, Vesti: Tactical Upgrade
-- Missilis: Flora, Laplace: Ultimate Hero, Maxwell: Ordinary Mechanic, Ein, Neon: Vision Eye
+- Pilgrim / Over-Spec: Anis: Star, Marian: Queen, Scarlet: Goddeath, Snow White: Heavy Arms, Rapi: Red Hood
+- Elysion: Mast: Romantic Maid, Anchor: Innocent Maid, Vesti: Tactical Upgrade, Helm, D: Killer Wife
+- Missilis: Flora, Ein, Maxwell: Ordinary Mechanic, Guilty: Mighty Bunny, Quency: Escape Queen
 - Tetra: Rouge, Biscuit, Mint, Prika, Moran
 
 ## 5. GEAR PRIO
