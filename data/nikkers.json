@@ -16,8 +16,8 @@
   "burst": "II",
   "cls": "Supporter",
   "stars": 0,
-  "doll": "None",
-  "dollLv": 0
+  "doll": "SR",
+  "dollLv": 5
  },
  {
   "name": "Emma",
@@ -546,8 +546,8 @@
   "burst": "All",
   "cls": "Attacker",
   "stars": 0,
-  "doll": "None",
-  "dollLv": 0
+  "doll": "SR",
+  "dollLv": 5
  },
  {
   "name": "Diesel: Winter Sweets",
