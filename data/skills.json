@@ -228,16 +228,14 @@
      "note": "PvE priority; scales low, stopping at 1/4/4 is enough."
     },
     {
-     "name": "Drake",
+     "name": "Novel",
      "pve": {
-      "base": "1/1/1 → 4/4/4",
-      "treasure": "1/1/1 → 4/4/4 → 10/4/7 (→ 10/10/10)"
+      "base": "1/1/1 → 1/1/7 (→ 4/4/10)"
      },
      "pvp": {
-      "base": "1/1/1 → 4/4/4",
-      "treasure": "1/1/1 → 4/4/4 → 10/4/7 (→ 10/10/10)"
+      "base": "1/1/1"
      },
-     "note": "Not a priority; base stops at 4/4/4. Treasure is only strong in a dedicated SG team."
+     "note": "PvE only (Raid Team 5 Burst II debuffer). Keep in Synchro."
     },
     {
      "name": "Admi",
@@ -337,18 +335,6 @@
       "base": "1/1/1 → 4/4/4 → 4/4/7 (→ 4/4/10)"
      },
      "note": "PvP priority (Arena Team 3)."
-    },
-    {
-     "name": "Laplace",
-     "pve": {
-      "base": "1/1/1 → 4/4/4",
-      "treasure": "1/1/1 → 4/4/7 → 4/7/10 (→ 4/10/10)"
-     },
-     "pvp": {
-      "base": "1/1/1 → 4/4/4",
-      "treasure": "1/1/1 → 4/4/7 → 4/7/7 (→ 4/10/10)"
-     },
-     "note": "PvP priority (only Burst charge for Arena Team 3; no need to open the Treasure)."
     }
    ]
   },
@@ -392,10 +378,6 @@
      "note": "Weak even with a Treasure."
     },
     {
-     "name": "Novel",
-     "note": ""
-    },
-    {
      "name": "Sugar",
      "note": ""
     },
@@ -413,6 +395,14 @@
     },
     {
      "name": "Guillotine",
+     "note": ""
+    },
+    {
+     "name": "Drake",
+     "note": ""
+    },
+    {
+     "name": "Laplace",
      "note": ""
     },
     {

@@ -36,7 +36,7 @@
 
 ### 1.3. 4 Tribe Tower
 
-- Elysion: Neon (SR) – Brid: Silent Track – Quiry: Blind Rudolph – Privaty – Privaty: Unkind Maid
+- Elysion: Neon (SR) – Brid: Silent Track – Quiry: Blind Rudolph – Privaty – Diesel: Winter Sweets
 - Missilis: Liter – Naga – Laplace: Ultimate Hero – Sin: Swift Bunny – Maxwell
 - Tetra: Volume – Blanc – Bready: Santa Stollen – Milk: Blooming Bunny – Alice
 - Pilgrim: Dorothy – Crown – Red Hood – Modernia – Isabel
@@ -137,7 +137,6 @@
 - Bready: Santa Stollen
 - Alice
 - Maxwell
-- Laplace
 - Volume
 - Isabel
 
@@ -183,13 +182,13 @@ Order = upgrade priority (group order, then order inside the group). The skill n
 
 ### 3. Raid & Tower
 
-- Bready: Santa Stollen · Asuka · Dorothy · Blanc · Alice · Maxwell · Volume · Drake · Admi · Cocoa
+- Bready: Santa Stollen · Asuka · Dorothy · Blanc · Alice · Maxwell · Volume · Novel · Admi · Cocoa
 
 ### 4. PvP specialists
 
-- Noise · Centi · Jackal · Moran · Trina · Rumani · Pepper · Laplace
+- Noise · Centi · Jackal · Moran · Trina · Rumani · Pepper
 
 ### 5. Reserve (1/1/1)
 
-- Keep in Synchro: Isabel · Yan · Rei
-- Remove from Synchro: Anne: Miracle Fairy · Elegg · Diesel · Poli · Novel · Sugar · Rupee · Yulha · Epinel · Guillotine · Emma · Exia · Frima · Mary · Crow · Yuni · Brid · Eunhwa · Julia · D · Soline
+- Keep in Synchro: Isabel · Yan · Rei · Novel
+- Remove from Synchro: Anne: Miracle Fairy · Elegg · Diesel · Poli · Sugar · Rupee · Yulha · Epinel · Guillotine · Drake · Laplace · Emma · Exia · Frima · Mary · Crow · Yuni · Brid · Eunhwa · Julia · D · Soline
