@@ -48,8 +48,8 @@
 ### 1.5. Special Arena
 
 - Team 1: Noise – Centi – Laplace: Ultimate Hero – Privaty – Jackal
-- Team 2: Moran – Trina – Privaty: Unkind Maid – Sin: Swift Bunny – Rumani
-- Team 3: Blanc – Red Hood – Anis (SR) – Laplace – Pepper
+- Team 2: Moran – Trina – Sin: Swift Bunny – Privaty: Unkind Maid – Rumani
+- Team 3: Blanc – Pepper – Red Hood – Diesel: Winter Sweets – Anis (SR)
 
 ### 1.6. Solo Raid (currently Nostalgia)
 
