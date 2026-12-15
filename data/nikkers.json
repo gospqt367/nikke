@@ -558,5 +558,15 @@
   "stars": 0,
   "doll": "None",
   "dollLv": 0
+ },
+ {
+  "name": "Sky",
+  "mfg": "Elysion",
+  "el": "Iron",
+  "burst": "I",
+  "cls": "Supporter",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  }
 ]
