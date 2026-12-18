@@ -36,7 +36,7 @@
 
 ### 1.3. 4 Tribe Tower
 
-- Elysion: Neon (SR) – Brid: Silent Track – Quiry: Blind Rudolph – Privaty – Diesel: Winter Sweets
+- Elysion: D: Killer Wife – Brid: Silent Track – Quiry: Blind Rudolph – Privaty – Diesel: Winter Sweets
 - Missilis: Liter – Naga – Laplace: Ultimate Hero – Sin: Swift Bunny – Maxwell
 - Tetra: Volume – Blanc – Bready: Santa Stollen – Milk: Blooming Bunny – Alice
 - Pilgrim: Dorothy – Crown – Red Hood – Modernia – Isabel
@@ -57,7 +57,7 @@
 - Team 2: Dorothy – Bready: Santa Stollen – Milk: Blooming Bunny – Red Hood – Privaty
 - Team 3: Volume – Brid: Silent Track – Helm – Diesel: Winter Sweets – Modernia
 - Team 4: Pepper – Trina – Sin: Swift Bunny – Privaty: Unkind Maid – Asuka
-- Team 5: Rumani – Blanc – Novel – Alice – Maxwell
+- Team 5: D: Killer Wife – Blanc – Novel – Alice – Maxwell
 
 ## 2. TREASURE
 
@@ -110,16 +110,15 @@
 ## 4. WISHLIST
 
 - Pilgrim / Over-Spec: Anis: Star, Marian: Queen, Scarlet: Goddeath, Snow White: Heavy Arms, Rapi: Red Hood
-- Elysion: Mast: Romantic Maid, Anchor: Innocent Maid, Vesti: Tactical Upgrade, Helm, D: Killer Wife
+- Elysion: Mast: Romantic Maid, Anchor: Innocent Maid, Vesti: Tactical Upgrade, Helm, Soline: Frost Ticket
 - Missilis: Flora, Ein, Maxwell: Ordinary Mechanic, Guilty: Mighty Bunny, Quency: Escape Queen
 - Tetra: Rouge, Biscuit, Mint, Prika, Moran
 
 ## 5. GEAR PRIO
 
-- OL priority #1: Laplace: Ultimate Hero (Max Ammo, ELE, Crit) · Red Hood (ELE, ATK, Charge Speed / Max Ammo) · Milk: Blooming Bunny (Max Ammo, ELE, ATK)
-- OL priority #2: Modernia (ELE, ATK, Max Ammo) · Diesel: Winter Sweets (ELE, ATK, Max Ammo) · Quiry: Blind Rudolph (ELE, Crit DMG, ATK, Max Ammo — avoid Crit Rate) · Privaty (ATK, ELE — avoid Max Ammo) · Helm (ELE, ATK, Charge Speed — invest once 2★ opens the Treasure)
+- OL priority #1: Laplace: Ultimate Hero (Max Ammo, ELE, Crit) · Red Hood (ELE, ATK, Charge Speed / Max Ammo) · Milk: Blooming Bunny (Max Ammo, ELE, ATK) · Modernia (ELE, ATK, Max Ammo)
+- OL priority #2: Quiry: Blind Rudolph (ELE, Crit DMG, ATK, Max Ammo — avoid Crit Rate) · Diesel: Winter Sweets (ELE, ATK, Max Ammo) · Privaty (ATK, ELE — avoid Max Ammo; invest once Treasure opens)
 - OL for CP/HP (T10 only, no line rerolling): Crown
-- OL later: Sin: Swift Bunny (ELE, ATK, Max Ammo — avoid Charge Speed) · Privaty: Unkind Maid · Asuka · Bready: Santa Stollen · Alice · Maxwell · Brid: Silent Track · Dorothy (avoid Max Ammo)
 
 ### ATTACKER
 
@@ -155,6 +154,7 @@
 - Liter
 - Naga
 - Brid: Silent Track
+- D: Killer Wife
 - Trina
 - Noise
 - Dorothy
@@ -182,7 +182,7 @@ Order = upgrade priority (group order, then order inside the group). The skill n
 
 ### 3. Raid & Tower
 
-- Bready: Santa Stollen · Asuka · Dorothy · Blanc · Alice · Maxwell · Volume · Novel · Admi · Cocoa
+- Bready: Santa Stollen · Asuka · D: Killer Wife · Dorothy · Blanc · Alice · Maxwell · Volume · Novel · Admi · Cocoa
 
 ### 4. PvP specialists
 

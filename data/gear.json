@@ -17,7 +17,7 @@
  {
   "name": "Modernia",
   "rank": 4,
-  "tip": "OL #2 · ELE, ATK, Max Ammo"
+  "tip": "OL #1 · ELE, ATK, Max Ammo"
  },
  {
   "name": "Diesel: Winter Sweets",
@@ -32,42 +32,42 @@
  {
   "name": "Privaty",
   "rank": 7,
-  "tip": "OL #2 · ATK, ELE (avoid Max Ammo)"
+  "tip": "OL #2 · ATK, ELE (avoid Max Ammo; invest once Treasure opens)"
  },
  {
   "name": "Sin: Swift Bunny",
   "rank": 8,
-  "tip": "OL later · ELE, ATK, Max Ammo (avoid Charge Speed)"
+  "tip": ""
  },
  {
   "name": "Privaty: Unkind Maid",
   "rank": 9,
-  "tip": "OL later"
+  "tip": ""
  },
  {
   "name": "Helm",
   "rank": 10,
-  "tip": "OL #2 · ELE, ATK, Charge Speed (invest once 2★ opens the Treasure)"
+  "tip": ""
  },
  {
   "name": "Asuka",
   "rank": 11,
-  "tip": "OL later"
+  "tip": ""
  },
  {
   "name": "Bready: Santa Stollen",
   "rank": 12,
-  "tip": "OL later"
+  "tip": ""
  },
  {
   "name": "Alice",
   "rank": 13,
-  "tip": "OL later"
+  "tip": ""
  },
  {
   "name": "Maxwell",
   "rank": 14,
-  "tip": "OL later"
+  "tip": ""
  },
  {
   "name": "Volume",
@@ -127,26 +127,31 @@
  {
   "name": "Brid: Silent Track",
   "rank": 3,
-  "tip": "OL later"
+  "tip": ""
  },
  {
-  "name": "Trina",
+  "name": "D: Killer Wife",
   "rank": 4,
   "tip": ""
  },
  {
-  "name": "Noise",
+  "name": "Trina",
   "rank": 5,
   "tip": ""
  },
  {
-  "name": "Dorothy",
+  "name": "Noise",
   "rank": 6,
-  "tip": "OL later (avoid Max Ammo)"
+  "tip": ""
+ },
+ {
+  "name": "Dorothy",
+  "rank": 7,
+  "tip": ""
  },
  {
   "name": "Pepper",
-  "rank": 7,
+  "rank": 8,
   "tip": ""
  }
 ]

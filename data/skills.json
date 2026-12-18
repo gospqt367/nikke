@@ -178,6 +178,16 @@
      "note": "PvE priority (Alteisen and Raid Team 3)."
     },
     {
+     "name": "D: Killer Wife",
+     "pve": {
+      "base": "4/4/4 → 4/7/4 → 7/10/4 (→ 10/10/7)"
+     },
+     "pvp": {
+      "base": "4/4/4"
+     },
+     "note": "PvE priority; Elysion Tower and Raid Team 5 CDR."
+    },
+    {
      "name": "Dorothy",
      "pve": {
       "base": "4/4/4 → 7/4/7 → 10/4/10 (→ 10/7/10)"
