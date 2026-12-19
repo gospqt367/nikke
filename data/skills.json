@@ -158,6 +158,16 @@
    "title": "3. Raid & Tower",
    "items": [
     {
+     "name": "Mint",
+     "pve": {
+      "base": "4/4/4 → 7/4/7 → 10/7/10 (→ 10/10/10)"
+     },
+     "pvp": {
+      "base": "4/4/4 → 4/1/4 → 7/1/7 (→ 10/4/10)"
+     },
+     "note": "Tetra Tower and Raid Team 5 buffer."
+    },
+    {
      "name": "Bready: Santa Stollen",
      "pve": {
       "base": "4/4/4 → 7/7/7 → 7/10/7 (→ 10/10/7)"

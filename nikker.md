@@ -38,7 +38,7 @@
 
 - Elysion: D: Killer Wife – Brid: Silent Track – Quiry: Blind Rudolph – Privaty – Diesel: Winter Sweets
 - Missilis: Liter – Naga – Laplace: Ultimate Hero – Sin: Swift Bunny – Maxwell
-- Tetra: Volume – Blanc – Bready: Santa Stollen – Milk: Blooming Bunny – Alice
+- Tetra: Volume – Mint – Bready: Santa Stollen – Alice – Milk: Blooming Bunny
 - Pilgrim: Dorothy – Crown – Red Hood – Modernia – Isabel
 
 ### 1.4. Rookie Arena
@@ -57,7 +57,7 @@
 - Team 2: Dorothy – Bready: Santa Stollen – Milk: Blooming Bunny – Red Hood – Privaty
 - Team 3: Volume – Brid: Silent Track – Helm – Diesel: Winter Sweets – Modernia
 - Team 4: Pepper – Trina – Sin: Swift Bunny – Privaty: Unkind Maid – Asuka
-- Team 5: D: Killer Wife – Blanc – Novel – Alice – Maxwell
+- Team 5: D: Killer Wife – Mint – Blanc – Maxwell – Alice
 
 ## 2. TREASURE
 
@@ -72,6 +72,7 @@
 
 - Laplace: Ultimate Hero: SR Lv.15
 - Diesel: Winter Sweets: SR Lv.5
+- Mint: SR Lv.5
 - Trina: SR Lv.5
 - Jackal: SR Lv.5
 - Noise: SR Lv.5
@@ -112,7 +113,7 @@
 - Pilgrim / Over-Spec: Anis: Star, Marian: Queen, Scarlet: Goddeath, Snow White: Heavy Arms, Rapi: Red Hood
 - Elysion: Mast: Romantic Maid, Anchor: Innocent Maid, Vesti: Tactical Upgrade, Helm, Soline: Frost Ticket
 - Missilis: Flora, Ein, Maxwell: Ordinary Mechanic, Guilty: Mighty Bunny, Quency: Escape Queen
-- Tetra: Rouge, Biscuit, Mint, Prika, Moran
+- Tetra: Rouge, Biscuit, Prika, Ade: Agent Bunny, Moran
 
 ## 5. GEAR PRIO
 
@@ -153,6 +154,7 @@
 
 - Liter
 - Naga
+- Mint
 - Brid: Silent Track
 - D: Killer Wife
 - Trina
@@ -182,7 +184,7 @@ Order = upgrade priority (group order, then order inside the group). The skill n
 
 ### 3. Raid & Tower
 
-- Bready: Santa Stollen · Asuka · D: Killer Wife · Dorothy · Blanc · Alice · Maxwell · Volume · Novel · Admi · Cocoa
+- Mint · Bready: Santa Stollen · Asuka · D: Killer Wife · Dorothy · Blanc · Alice · Maxwell · Volume · Novel · Admi · Cocoa
 
 ### 4. PvP specialists
 

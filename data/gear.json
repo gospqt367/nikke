@@ -125,33 +125,38 @@
   "tip": ""
  },
  {
-  "name": "Brid: Silent Track",
+  "name": "Mint",
   "rank": 3,
   "tip": ""
  },
  {
-  "name": "D: Killer Wife",
+  "name": "Brid: Silent Track",
   "rank": 4,
   "tip": ""
  },
  {
-  "name": "Trina",
+  "name": "D: Killer Wife",
   "rank": 5,
   "tip": ""
  },
  {
-  "name": "Noise",
+  "name": "Trina",
   "rank": 6,
   "tip": ""
  },
  {
-  "name": "Dorothy",
+  "name": "Noise",
   "rank": 7,
   "tip": ""
  },
  {
-  "name": "Pepper",
+  "name": "Dorothy",
   "rank": 8,
+  "tip": ""
+ },
+ {
+  "name": "Pepper",
+  "rank": 9,
   "tip": ""
  }
 ]
