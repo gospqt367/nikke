@@ -148,7 +148,6 @@
 - Blanc
 - Jackal
 - Rumani
-- Novel
 
 ### SUPPORTER
 
