@@ -246,36 +246,6 @@
       "base": "1/1/1"
      },
      "note": "PvE priority; scales low, stopping at 1/4/4 is enough."
-    },
-    {
-     "name": "Novel",
-     "pve": {
-      "base": "1/1/1 → 1/1/7 (→ 4/4/10)"
-     },
-     "pvp": {
-      "base": "1/1/1"
-     },
-     "note": "PvE only (Burst II debuffer). Out of Synchro."
-    },
-    {
-     "name": "Admi",
-     "pve": {
-      "base": "1/1/1 → 1/1/5"
-     },
-     "pvp": {
-      "base": "1/1/1"
-     },
-     "note": "Out of Synchro; not in any current team."
-    },
-    {
-     "name": "Cocoa",
-     "pve": {
-      "base": "1/1/1 → 4/4/4"
-     },
-     "pvp": {
-      "base": "1/1/1"
-     },
-     "note": "Out of Synchro; not in any current team."
     }
    ]
   },
@@ -471,6 +441,18 @@
     },
     {
      "name": "Rei",
+     "note": ""
+    },
+    {
+     "name": "Novel",
+     "note": ""
+    },
+    {
+     "name": "Admi",
+     "note": ""
+    },
+    {
+     "name": "Cocoa",
      "note": ""
     }
    ],
