@@ -255,7 +255,7 @@
      "pvp": {
       "base": "1/1/1"
      },
-     "note": "PvE only (Raid Team 5 Burst II debuffer). Keep in Synchro."
+     "note": "PvE only (Burst II debuffer). Out of Synchro."
     },
     {
      "name": "Admi",
@@ -265,7 +265,7 @@
      "pvp": {
       "base": "1/1/1"
      },
-     "note": "PvE priority; Raid Team 5 stops Burst at 5."
+     "note": "Out of Synchro; not in any current team."
     },
     {
      "name": "Cocoa",
@@ -275,7 +275,7 @@
      "pvp": {
       "base": "1/1/1"
      },
-     "note": "PvE priority; Raid Team 5 stops at 4/4/4."
+     "note": "Out of Synchro; not in any current team."
     }
    ]
   },
@@ -364,18 +364,18 @@
    "items": [
     {
      "name": "Isabel",
-     "note": "Useless without Arcana. Fills the 5th Pilgrim Tower slot."
+     "note": ""
     },
     {
      "name": "Yan",
      "note": ""
     },
     {
-     "name": "Rei",
+     "name": "Drake",
      "note": ""
     }
    ],
-   "note": "Keep in Synchro only if locked into the 5 base Lv.200 slots. Do not raise skills."
+   "note": "Yan and Drake fill the base Lv.200 slots; Isabel is used in Pilgrim Tower. Do not raise skills."
   },
   {
    "title": "5. Reserve (1/1/1) — remove from Synchro",
@@ -415,10 +415,6 @@
     },
     {
      "name": "Guillotine",
-     "note": ""
-    },
-    {
-     "name": "Drake",
      "note": ""
     },
     {
@@ -471,6 +467,10 @@
     },
     {
      "name": "Sky",
+     "note": ""
+    },
+    {
+     "name": "Rei",
      "note": ""
     }
    ],

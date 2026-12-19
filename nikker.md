@@ -192,5 +192,11 @@ Order = upgrade priority (group order, then order inside the group). The skill n
 
 ### 5. Reserve (1/1/1)
 
-- Keep in Synchro: Isabel · Yan · Rei · Novel
-- Remove from Synchro: Anne: Miracle Fairy · Elegg · Diesel · Poli · Sugar · Rupee · Yulha · Epinel · Guillotine · Drake · Laplace · Emma · Exia · Frima · Mary · Crow · Yuni · Brid · Eunhwa · Julia · D · Soline · Sky
+- Keep in Synchro: Isabel · Yan · Drake
+- Remove from Synchro: Anne: Miracle Fairy · Elegg · Diesel · Poli · Sugar · Rupee · Yulha · Epinel · Guillotine · Laplace · Rei · Emma · Exia · Frima · Mary · Crow · Yuni · Brid · Eunhwa · Julia · D · Soline · Sky
+
+### Synchro summary (59 SSR)
+
+- 5 base slots (3★ MLB): Liter · Maxwell · Centi · Yan · Drake
+- 28 active (in teams 1.1–1.6): Crown · Laplace: Ultimate Hero · Modernia · Naga · Red Hood · Milk: Blooming Bunny · Quiry: Blind Rudolph · Diesel: Winter Sweets · Sin: Swift Bunny · Asuka · Privaty: Unkind Maid · Helm · D: Killer Wife · Brid: Silent Track · Privaty · Volume · Mint · Bready: Santa Stollen · Alice · Dorothy · Isabel · Noise · Jackal · Moran · Trina · Rumani · Blanc · Pepper
+- 26 out: Rei · Novel · Admi · Cocoa · plus the "Remove from Synchro" list above (except Rei)
