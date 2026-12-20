@@ -4,9 +4,9 @@
   "slots": 4,
   "members": [
    "Laplace: Ultimate Hero",
-   "Milk: Blooming Bunny",
    "Crown",
-   "Diesel: Winter Sweets"
+   "Milk: Blooming Bunny",
+   "Mint"
   ],
   "note": "",
   "level": 6
@@ -42,10 +42,21 @@
  },
  {
   "name": "Adjutant",
+  "slots": 2,
+  "members": [
+   "Red Hood",
+   "Alice"
+  ],
+  "note": "",
+  "level": 3
+ },
+ {
+  "name": "Wingman",
   "slots": 1,
   "members": [
-   "Red Hood"
+   "Sin: Swift Bunny"
   ],
-  "note": ""
+  "note": "",
+  "level": 1
  }
 ]

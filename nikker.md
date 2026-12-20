@@ -163,11 +163,12 @@
 
 ## 6. HARMONY CUBES
 
-- Resilience (Lv.6 — 4/4 slots): Laplace: Ultimate Hero · Milk: Blooming Bunny · Crown · Diesel: Winter Sweets
+- Resilience (Lv.6 — 4/4 slots): Laplace: Ultimate Hero · Crown · Milk: Blooming Bunny · Mint
 - Bastion (Lv.4 — 3/3 slots): Quiry: Blind Rudolph · Modernia · Privaty: Unkind Maid
 - Assault (2/2 slots): Liter · Naga
 - Onslaught (2/2 slots): Maxwell · Bready: Santa Stollen
-- Adjutant (1/1 slot): Red Hood
+- Adjutant (Lv.3 — 2/2 slots): Red Hood · Alice
+- Wingman (Lv.1 — 1/1 slot): Sin: Swift Bunny
 
 ## 7. SKILL PRIORITY
 
