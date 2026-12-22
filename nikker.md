@@ -193,7 +193,7 @@ Order = upgrade priority (group order, then order inside the group). The skill n
 ### 5. Reserve (1/1/1)
 
 - Keep in Synchro: Isabel · Yan · Drake
-- Remove from Synchro: Anne: Miracle Fairy · Elegg · Diesel · Poli · Sugar · Rupee · Yulha · Epinel · Guillotine · Laplace · Rei · Novel · Admi · Cocoa · Emma · Exia · Frima · Mary · Crow · Yuni · Brid · Eunhwa · Julia · D · Soline · Sky · Zwei
+- Remove from Synchro: Admi · Anne: Miracle Fairy · Brid · Cocoa · Crow · D · Diesel · Elegg · Emma · Epinel · Eunhwa · Exia · Frima · Guillotine · Julia · Laplace · Mary · Novel · Poli · Rei · Rupee · Sky · Soline · Sugar · Yulha · Yuni · Zwei
 
 ### Synchro summary (60 SSR)
 

@@ -352,11 +352,27 @@
    "compact": true,
    "items": [
     {
+     "name": "Admi",
+     "note": ""
+    },
+    {
      "name": "Anne: Miracle Fairy",
      "note": ""
     },
     {
-     "name": "Elegg",
+     "name": "Brid",
+     "note": ""
+    },
+    {
+     "name": "Cocoa",
+     "note": ""
+    },
+    {
+     "name": "Crow",
+     "note": ""
+    },
+    {
+     "name": "D",
      "note": ""
     },
     {
@@ -364,19 +380,11 @@
      "note": ""
     },
     {
-     "name": "Poli",
-     "note": "Weak even with a Treasure."
-    },
-    {
-     "name": "Sugar",
+     "name": "Elegg",
      "note": ""
     },
     {
-     "name": "Rupee",
-     "note": ""
-    },
-    {
-     "name": "Yulha",
+     "name": "Emma",
      "note": ""
     },
     {
@@ -384,15 +392,7 @@
      "note": ""
     },
     {
-     "name": "Guillotine",
-     "note": ""
-    },
-    {
-     "name": "Laplace",
-     "note": ""
-    },
-    {
-     "name": "Emma",
+     "name": "Eunhwa",
      "note": ""
     },
     {
@@ -404,23 +404,7 @@
      "note": "Has a Treasure, not needed."
     },
     {
-     "name": "Mary",
-     "note": ""
-    },
-    {
-     "name": "Crow",
-     "note": ""
-    },
-    {
-     "name": "Yuni",
-     "note": ""
-    },
-    {
-     "name": "Brid",
-     "note": ""
-    },
-    {
-     "name": "Eunhwa",
+     "name": "Guillotine",
      "note": ""
     },
     {
@@ -428,19 +412,11 @@
      "note": ""
     },
     {
-     "name": "D",
+     "name": "Laplace",
      "note": ""
     },
     {
-     "name": "Soline",
-     "note": ""
-    },
-    {
-     "name": "Sky",
-     "note": ""
-    },
-    {
-     "name": "Rei",
+     "name": "Mary",
      "note": ""
     },
     {
@@ -448,11 +424,35 @@
      "note": ""
     },
     {
-     "name": "Admi",
+     "name": "Poli",
+     "note": "Weak even with a Treasure."
+    },
+    {
+     "name": "Rei",
      "note": ""
     },
     {
-     "name": "Cocoa",
+     "name": "Rupee",
+     "note": ""
+    },
+    {
+     "name": "Sky",
+     "note": ""
+    },
+    {
+     "name": "Soline",
+     "note": ""
+    },
+    {
+     "name": "Sugar",
+     "note": ""
+    },
+    {
+     "name": "Yulha",
+     "note": ""
+    },
+    {
+     "name": "Yuni",
      "note": ""
     },
     {
