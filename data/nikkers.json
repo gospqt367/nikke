@@ -588,5 +588,15 @@
   "stars": 0,
   "doll": "None",
   "dollLv": 0
+ },
+ {
+  "name": "Zwei",
+  "mfg": "Elysion",
+  "el": "Electric",
+  "burst": "I",
+  "cls": "Supporter",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  }
 ]
