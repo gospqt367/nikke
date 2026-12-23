@@ -14,40 +14,25 @@
   "note": ""
  },
  {
-  "id": "ex_blacksmith",
+  "id": "anomaly_ultra",
   "cat": "pve",
-  "title": "Special Interception (EX) — Blacksmith",
-  "badge": "Weak: Water",
+  "title": "Anomaly Interception — Ultra",
+  "badge": "Weak: Iron → Helmet",
   "members": [
    "Liter",
    "Crown",
-   "Laplace: Ultimate Hero",
-   "Sin: Swift Bunny",
+   "Red Hood",
+   "Milk: Blooming Bunny",
    "Naga"
   ],
   "note": "",
   "swaps": []
  },
  {
-  "id": "ex_chatterbox",
+  "id": "anomaly_kraken",
   "cat": "pve",
-  "title": "Special Interception (EX) — Chatterbox",
-  "badge": "Weak: Water",
-  "members": [
-   "Liter",
-   "Crown",
-   "Laplace: Ultimate Hero",
-   "Sin: Swift Bunny",
-   "Naga"
-  ],
-  "note": "",
-  "swaps": []
- },
- {
-  "id": "ex_modernia",
-  "cat": "pve",
-  "title": "Special Interception (EX) — Modernia",
-  "badge": "Weak: Wind",
+  "title": "Anomaly Interception — Kraken",
+  "badge": "Weak: Wind → Custom Modules / Shards",
   "members": [
    "Liter",
    "Crown",
@@ -59,30 +44,45 @@
   "swaps": []
  },
  {
-  "id": "ex_alteisen",
+  "id": "anomaly_indivilia",
   "cat": "pve",
-  "title": "Special Interception (EX) — Alteisen Mk.VI (Train)",
-  "badge": "Weak: Fire",
+  "title": "Anomaly Interception — Indivilia",
+  "badge": "Weak: Fire → Torso",
   "members": [
-   "Liter",
+   "D: Killer Wife",
    "Crown",
+   "Modernia",
    "Asuka",
-   "Diesel: Winter Sweets",
    "Naga"
   ],
   "note": "",
   "swaps": []
  },
  {
-  "id": "ex_gravedigger",
+  "id": "anomaly_harvester",
   "cat": "pve",
-  "title": "Special Interception (EX) — Grave Digger",
-  "badge": "Weak: Iron",
+  "title": "Anomaly Interception — Harvester",
+  "badge": "Weak: Water → Boots",
+  "members": [
+   "Dorothy",
+   "Crown",
+   "Sin: Swift Bunny",
+   "Privaty",
+   "Naga"
+  ],
+  "note": "",
+  "swaps": []
+ },
+ {
+  "id": "anomaly_mirror",
+  "cat": "pve",
+  "title": "Anomaly Interception — Mirror Container",
+  "badge": "Weak: Electric → Gloves",
   "members": [
    "Liter",
    "Crown",
-   "Laplace: Ultimate Hero",
    "Privaty: Unkind Maid",
+   "Red Hood",
    "Naga"
   ],
   "note": "",

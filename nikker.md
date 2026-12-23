@@ -26,13 +26,13 @@
 
 - Liter – Crown – Laplace: Ultimate Hero – Modernia – Naga
 
-### 1.2. Interception EX — 5 Boss
+### 1.2. Anomaly Interception — 5 Boss
 
-- Blacksmith (Weak: Water): Liter – Crown – Laplace: Ultimate Hero – Sin: Swift Bunny – Naga
-- Chatterbox (Weak: Water): Liter – Crown – Laplace: Ultimate Hero – Sin: Swift Bunny – Naga
-- Modernia (Weak: Wind): Liter – Crown – Laplace: Ultimate Hero – Quiry: Blind Rudolph – Naga
-- Alteisen Mk.VI (Weak: Fire): Liter – Crown – Asuka – Diesel: Winter Sweets – Naga
-- Grave Digger (Weak: Iron): Liter – Crown – Laplace: Ultimate Hero – Privaty: Unkind Maid – Naga
+- Ultra (Weak: Iron → Helmet): Liter – Crown – Red Hood – Milk: Blooming Bunny – Naga
+- Kraken (Weak: Wind → Custom Modules / Shards): Liter – Crown – Laplace: Ultimate Hero – Quiry: Blind Rudolph – Naga
+- Indivilia (Weak: Fire → Torso): D: Killer Wife – Crown – Modernia – Asuka – Naga
+- Harvester (Weak: Water → Boots): Dorothy – Crown – Sin: Swift Bunny – Privaty – Naga
+- Mirror Container (Weak: Electric → Gloves): Liter – Crown – Privaty: Unkind Maid – Red Hood – Naga
 
 ### 1.3. 4 Tribe Tower
 
