@@ -135,23 +135,28 @@
   "tip": ""
  },
  {
-  "name": "Trina",
+  "name": "Rouge",
   "rank": 6,
-  "tip": ""
+  "tip": "OL #2 · 1× Max Ammo only (unlocks S1 CDR rotation)"
  },
  {
-  "name": "Noise",
+  "name": "Trina",
   "rank": 7,
   "tip": ""
  },
  {
-  "name": "Dorothy",
+  "name": "Noise",
   "rank": 8,
   "tip": ""
  },
  {
-  "name": "Pepper",
+  "name": "Dorothy",
   "rank": 9,
+  "tip": ""
+ },
+ {
+  "name": "Pepper",
+  "rank": 10,
   "tip": ""
  }
 ]

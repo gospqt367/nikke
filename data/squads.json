@@ -164,11 +164,11 @@
   "title": "Tetra Tribe Tower",
   "badge": "Tetra",
   "members": [
-   "Volume",
-   "Mint",
-   "Bready: Santa Stollen",
    "Alice",
-   "Milk: Blooming Bunny"
+   "Rouge",
+   "Milk: Blooming Bunny",
+   "Blanc",
+   "Bready: Santa Stollen"
   ],
   "note": ""
  },
@@ -248,10 +248,10 @@
   "title": "Solo Raid — Team 4",
   "badge": "Nostalgia",
   "members": [
-   "Pepper",
-   "Trina",
    "Sin: Swift Bunny",
+   "Rouge",
    "Privaty: Unkind Maid",
+   "Blanc",
    "Asuka"
   ],
   "note": ""
@@ -264,9 +264,9 @@
   "members": [
    "D: Killer Wife",
    "Mint",
-   "Blanc",
    "Maxwell",
-   "Alice"
+   "Alice",
+   "Pepper"
   ],
   "note": ""
  }

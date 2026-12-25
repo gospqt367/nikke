@@ -598,5 +598,15 @@
   "stars": 0,
   "doll": "None",
   "dollLv": 0
+ },
+ {
+  "name": "Rouge",
+  "mfg": "Tetra",
+  "el": "Electric",
+  "burst": "I",
+  "cls": "Supporter",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  }
 ]

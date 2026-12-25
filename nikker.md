@@ -16,8 +16,8 @@
 
 ### 0.3. Account milestone
 
-- Cleared Chapter 18 (18-33 unlocks Surface Mode); next push: 20-31 (Nihilister), 21-32 (Mother Whale), 22-36 (Anomaly Interception), plus Hard Mode stages to raise Outpost Defense.
-- Before 22-36: use Blue Stones to Overload manufacturer T9M pieces for core DPS (`Laplace: Ultimate Hero`, `Red Hood`, `Milk: Blooming Bunny`, `Modernia`), saving heavy rerolling until Anomaly Interception provides steady Custom Modules and Custom Locks.
+- Cleared 22-36 (Anomaly Interception unlocked; 18-33 unlocked Surface Mode); next push: Hard Mode stages to raise Outpost Defense.
+- Use Blue Stones to Overload manufacturer T9M pieces for core DPS (`Laplace: Ultimate Hero`, `Red Hood`, `Milk: Blooming Bunny`, `Modernia`), and do heavy rerolling with the Custom Modules and Custom Locks from Anomaly Interception.
 - Save Core Dust cases until stuck on a wall; clear biweekly Simulation Room Overclock and lock Favorite Item targets on the Bulletin Board (`Privaty`, then `Helm`).
 
 ## 1. SQUADS
@@ -38,7 +38,7 @@
 
 - Elysion: D: Killer Wife – Brid: Silent Track – Quiry: Blind Rudolph – Privaty – Diesel: Winter Sweets
 - Missilis: Liter – Naga – Laplace: Ultimate Hero – Sin: Swift Bunny – Maxwell
-- Tetra: Volume – Mint – Bready: Santa Stollen – Alice – Milk: Blooming Bunny
+- Tetra: Alice – Rouge – Milk: Blooming Bunny – Blanc – Bready: Santa Stollen
 - Pilgrim: Dorothy – Crown – Red Hood – Modernia – Isabel
 
 ### 1.4. Rookie Arena
@@ -56,8 +56,8 @@
 - Team 1: Liter – Crown – Laplace: Ultimate Hero – Quiry: Blind Rudolph – Naga
 - Team 2: Dorothy – Bready: Santa Stollen – Milk: Blooming Bunny – Red Hood – Privaty
 - Team 3: Volume – Brid: Silent Track – Helm – Diesel: Winter Sweets – Modernia
-- Team 4: Pepper – Trina – Sin: Swift Bunny – Privaty: Unkind Maid – Asuka
-- Team 5: D: Killer Wife – Mint – Blanc – Maxwell – Alice
+- Team 4: Sin: Swift Bunny – Rouge – Privaty: Unkind Maid – Blanc – Asuka
+- Team 5: D: Killer Wife – Mint – Maxwell – Alice – Pepper
 
 ## 2. TREASURE
 
@@ -84,6 +84,7 @@
 - Red Hood: SR Lv.15
 - Sin: Swift Bunny: SR Lv.5 → SR Lv.15
 - Bready: Santa Stollen: SR Lv.5
+- Rouge: SR Lv.0 → SR Lv.5
 - Maxwell: SR Lv.5
 
 ### MG (Machine Gun)
@@ -113,12 +114,12 @@
 - Pilgrim / Over-Spec: Anis: Star, Marian: Queen, Scarlet: Goddeath, Snow White: Heavy Arms, Rapi: Red Hood
 - Elysion: Mast: Romantic Maid, Anchor: Innocent Maid, Vesti: Tactical Upgrade, Helm, Soline: Frost Ticket
 - Missilis: Flora, Ein, Maxwell: Ordinary Mechanic, Guilty: Mighty Bunny, Quency: Escape Queen
-- Tetra: Rouge, Biscuit, Prika, Ade: Agent Bunny, Moran
+- Tetra: Velvet, Biscuit, Prika, Ade: Agent Bunny, Moran
 
 ## 5. GEAR PRIO
 
 - OL priority #1: Laplace: Ultimate Hero (Max Ammo, ELE, Crit) · Red Hood (ELE, ATK, Charge Speed / Max Ammo) · Milk: Blooming Bunny (Max Ammo, ELE, ATK) · Modernia (ELE, ATK, Max Ammo)
-- OL priority #2: Quiry: Blind Rudolph (ELE, Crit DMG, ATK, Max Ammo — avoid Crit Rate) · Diesel: Winter Sweets (ELE, ATK, Max Ammo) · Privaty (ATK, ELE — avoid Max Ammo; invest once Treasure opens)
+- OL priority #2: Quiry: Blind Rudolph (ELE, Crit DMG, ATK, Max Ammo — avoid Crit Rate) · Diesel: Winter Sweets (ELE, ATK, Max Ammo) · Privaty (ATK, ELE — avoid Max Ammo; invest once Treasure opens) · Rouge (1× Max Ammo only — unlocks smooth S1 CDR rotation)
 - OL for CP/HP (T10 only, no line rerolling): Crown
 
 ### ATTACKER
@@ -156,6 +157,7 @@
 - Mint
 - Brid: Silent Track
 - D: Killer Wife
+- Rouge
 - Trina
 - Noise
 - Dorothy
@@ -169,6 +171,7 @@
 - Onslaught (2/2 slots): Maxwell · Bready: Santa Stollen
 - Adjutant (Lv.3 — 2/2 slots): Red Hood · Alice
 - Wingman (Lv.1 — 1/1 slot): Sin: Swift Bunny
+- Pending — Rouge: Resilience (once she has 1× Max Ammo OL) or Wingman Lv.7+
 
 ## 7. SKILL PRIORITY
 
@@ -184,7 +187,7 @@ Order = upgrade priority (group order, then order inside the group). The skill n
 
 ### 3. Raid & Tower
 
-- Mint · Bready: Santa Stollen · Asuka · D: Killer Wife · Dorothy · Blanc · Alice · Maxwell · Volume
+- Mint · Bready: Santa Stollen · Asuka · D: Killer Wife · Rouge · Dorothy · Blanc · Alice · Maxwell · Volume
 
 ### 4. PvP specialists
 
@@ -195,8 +198,8 @@ Order = upgrade priority (group order, then order inside the group). The skill n
 - Keep in Synchro: Isabel · Yan · Drake
 - Remove from Synchro: Admi · Anne: Miracle Fairy · Brid · Cocoa · Crow · D · Diesel · Elegg · Emma · Epinel · Eunhwa · Exia · Frima · Guillotine · Julia · Laplace · Mary · Novel · Poli · Rei · Rupee · Sky · Soline · Sugar · Yulha · Yuni · Zwei
 
-### Synchro summary (60 SSR)
+### Synchro summary (61 SSR)
 
 - 5 base slots (3★ MLB): Liter · Maxwell · Centi · Yan · Drake
-- 28 active (in teams 1.1–1.6): Crown · Laplace: Ultimate Hero · Modernia · Naga · Red Hood · Milk: Blooming Bunny · Quiry: Blind Rudolph · Diesel: Winter Sweets · Sin: Swift Bunny · Asuka · Privaty: Unkind Maid · Helm · D: Killer Wife · Brid: Silent Track · Privaty · Volume · Mint · Bready: Santa Stollen · Alice · Dorothy · Isabel · Noise · Jackal · Moran · Trina · Rumani · Blanc · Pepper
+- 29 active (in teams 1.1–1.6): Crown · Laplace: Ultimate Hero · Modernia · Naga · Red Hood · Milk: Blooming Bunny · Quiry: Blind Rudolph · Diesel: Winter Sweets · Sin: Swift Bunny · Asuka · Privaty: Unkind Maid · Helm · D: Killer Wife · Brid: Silent Track · Privaty · Volume · Mint · Bready: Santa Stollen · Alice · Dorothy · Isabel · Noise · Jackal · Moran · Trina · Rumani · Blanc · Pepper · Rouge
 - 27 out: the "Remove from Synchro" list above

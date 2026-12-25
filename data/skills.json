@@ -198,6 +198,16 @@
      "note": "PvE priority; Elysion Tower and Raid Team 5 CDR."
     },
     {
+     "name": "Rouge",
+     "pve": {
+      "base": "4/4/4 → 7/4/4 → 10/7/7"
+     },
+     "pvp": {
+      "base": "1/1/1 → 4/4/4"
+     },
+     "note": "PvE priority; S1 first for CDR (Tetra Tower, Raid Team 4)."
+    },
+    {
      "name": "Dorothy",
      "pve": {
       "base": "4/4/4 → 7/4/7 → 10/4/10 (→ 10/7/10)"
