@@ -608,5 +608,15 @@
   "stars": 0,
   "doll": "None",
   "dollLv": 0
+ },
+ {
+  "name": "Guilty",
+  "mfg": "Missilis",
+  "el": "Wind",
+  "burst": "II",
+  "cls": "Attacker",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
  }
 ]
