@@ -18,7 +18,7 @@
      "pve": {
       "base": "4/4/7 → 7/4/10 → 10/7/10"
      },
-     "note": "Burst = S1 > S2; S2 to 10 only with extra healing. PvP not invested.",
+     "note": "Provisional until Prydwen publishes her build. PvP not invested.",
      "pvp": {
       "base": "1/1/1"
      }
@@ -26,12 +26,12 @@
     {
      "name": "Vesti: Tactical Upgrade",
      "pve": {
-      "base": "1/10/10 → 4/10/10 → 7/10/10"
+      "base": "1/1/1 → 4/7/7 → 7/10/10"
      },
      "pvp": {
       "base": "1/1/1 → 4/7/7 → 7/10/10"
      },
-     "note": "S2 = Burst >> S1 (S1 Charge Speed bonus does not scale)."
+     "note": "S1 at 4–7, S2 and Burst to 10."
     },
     {
      "name": "Laplace: Ultimate Hero",
@@ -210,12 +210,12 @@
     {
      "name": "Mint",
      "pve": {
-      "base": "4/7/7 → 7/10/7"
+      "base": "4/4/4 → 7/4/7 → 10/7/10 (→ 10/10/10)"
      },
      "pvp": {
       "base": "4/4/4 → 4/1/4 → 7/1/7 (→ 10/4/10)"
      },
-     "note": "S2 > S1 > Burst. Tetra Tower and Raid Team 5 buffer."
+     "note": "Tetra Tower and Raid Team 5 buffer."
     },
     {
      "name": "Bready: Santa Stollen",

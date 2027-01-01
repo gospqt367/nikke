@@ -121,15 +121,15 @@
 - Pilgrim / Over-Spec: Anis: Star, Marian: Queen, Scarlet: Goddeath, Rapi: Red Hood, Siren
 - Elysion: Mast: Romantic Maid, Anchor: Innocent Maid, Eunhwa: Tactical Upgrade, Helm, Soline: Frost Ticket
 - Missilis: Flora, Ein, Maxwell: Ordinary Mechanic, Guilty: Mighty Bunny, Quency: Escape Queen
-- Tetra: Biscuit, Prika, Ade: Agent Bunny, Moran, Milk: Blooming Bunny
+- Tetra: Biscuit, Prika, Ade: Agent Bunny, Moran, Ark Ranger Black
 
 - Bonus Recruit (100 Exchange Pts, cap 14 redemptions): `Liter`, `Naga`, `Alice`, `Tia`, `Helm`, `Moran`, `Mast: Romantic Maid` — prioritize `Mast: Romantic Maid` first (unlocks B2 duo), or `Helm` if 1 copy away from 2★ Treasure.
 
 ## 5. GEAR PRIO
 
 - OL priority #1: Snow White: Heavy Arms (4× ELE, 4× ATK, 3–4× Crit DMG / 1× Max Ammo — avoid Charge Speed) · Vesti: Tactical Upgrade (4× ELE, 4× ATK, ~15% Charge Speed for PvP, 1–2× Max Ammo) · Dorothy: Goddess (4× ELE, 4× ATK for personal Burst DMG, Crit Rate/DMG — avoid chasing Max Ammo; S1 buff uses base ATK) · Laplace: Ultimate Hero (Max Ammo, ELE, Crit) · Red Hood (ELE, ATK, Charge Speed / Max Ammo) · Milk: Blooming Bunny (Max Ammo, ELE, ATK) · Modernia (ELE, ATK, Max Ammo)
-- OL priority #2: Velvet (Support: 0–2× Max Ammo, 2–4× Charge Speed; DPS: ELE, ATK) · Quiry: Blind Rudolph (ELE, Crit DMG, ATK, Max Ammo — avoid Crit Rate) · Diesel: Winter Sweets (ELE, ATK, Max Ammo) · Privaty (ATK, ELE — avoid Max Ammo; invest once Treasure opens) · Rouge (1× Max Ammo only — unlocks smooth S1 CDR rotation)
-- OL for CP/HP (T10 only, no line rerolling): Crown · Grave
+- OL priority #2: Velvet (Support: 0–2× Max Ammo, 2–4× Charge Speed; DPS: ELE, ATK) · Grave (ELE, ATK, Crit DMG — avoid Crit Rate, no Max Ammo; build after #1 cores) · Quiry: Blind Rudolph (ELE, Crit DMG, ATK, Max Ammo — avoid Crit Rate) · Diesel: Winter Sweets (ELE, ATK, Max Ammo) · Privaty (ATK, ELE — avoid Max Ammo; invest once Treasure opens) · Rouge (1× Max Ammo only — unlocks smooth S1 CDR rotation)
+- OL for CP/HP (T10 only, no line rerolling): Crown
 
 ### ATTACKER
 
