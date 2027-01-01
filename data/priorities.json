@@ -36,6 +36,12 @@
      "note": ""
     },
     {
+     "name": "Vesti: Tactical Upgrade",
+     "doll": "SR",
+     "lv": 15,
+     "note": "SR0 first"
+    },
+    {
      "name": "Diesel: Winter Sweets",
      "doll": "SR",
      "lv": 5,
@@ -89,6 +95,12 @@
      "note": ""
     },
     {
+     "name": "Snow White: Heavy Arms",
+     "doll": "SR",
+     "lv": 15,
+     "note": "SR0 first"
+    },
+    {
      "name": "Sin: Swift Bunny",
      "doll": "SR",
      "lv": 15,
@@ -102,6 +114,12 @@
     },
     {
      "name": "Rouge",
+     "doll": "SR",
+     "lv": 5,
+     "note": "SR0 first"
+    },
+    {
+     "name": "Velvet",
      "doll": "SR",
      "lv": 5,
      "note": "SR0 first"
@@ -157,6 +175,12 @@
      "doll": "SR",
      "lv": 5,
      "note": ""
+    },
+    {
+     "name": "Grave",
+     "doll": "SR",
+     "lv": 5,
+     "note": "SR0 first"
     }
    ]
   },
@@ -197,6 +221,12 @@
      "doll": "SR",
      "lv": 5,
      "note": ""
+    },
+    {
+     "name": "Dorothy: Goddess",
+     "doll": "SR",
+     "lv": 5,
+     "note": "SR0 first"
     }
    ]
   }

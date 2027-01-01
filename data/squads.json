@@ -7,8 +7,8 @@
   "members": [
    "Liter",
    "Crown",
-   "Laplace: Ultimate Hero",
-   "Modernia",
+   "Vesti: Tactical Upgrade",
+   "Snow White: Heavy Arms",
    "Naga"
   ],
   "note": ""
@@ -65,10 +65,10 @@
   "badge": "Weak: Water → Boots",
   "members": [
    "Dorothy",
-   "Crown",
+   "Dorothy: Goddess",
+   "Snow White: Heavy Arms",
    "Sin: Swift Bunny",
-   "Privaty",
-   "Naga"
+   "Privaty"
   ],
   "note": "",
   "swaps": []
@@ -96,8 +96,8 @@
   "members": [
    "Noise",
    "Centi",
-   "Laplace: Ultimate Hero",
-   "Privaty",
+   "Vesti: Tactical Upgrade",
+   "Snow White: Heavy Arms",
    "Jackal"
   ],
   "note": ""
@@ -110,7 +110,7 @@
   "members": [
    "Noise",
    "Centi",
-   "Laplace: Ultimate Hero",
+   "Vesti: Tactical Upgrade",
    "Privaty",
    "Jackal"
   ],
@@ -124,7 +124,7 @@
   "members": [
    "Moran",
    "Trina",
-   "Sin: Swift Bunny",
+   "Snow White: Heavy Arms",
    "Privaty: Unkind Maid",
    "Rumani"
   ],
@@ -136,10 +136,10 @@
   "title": "Special Arena — Team 3",
   "badge": "PvP High CP",
   "members": [
-   "Blanc",
    "Pepper",
+   "Blanc",
+   "Laplace: Ultimate Hero",
    "Red Hood",
-   "Diesel: Winter Sweets",
    "Anis (SR)"
   ],
   "note": ""
@@ -168,7 +168,7 @@
    "Rouge",
    "Milk: Blooming Bunny",
    "Blanc",
-   "Bready: Santa Stollen"
+   "Velvet"
   ],
   "note": ""
  },
@@ -180,9 +180,9 @@
   "members": [
    "D: Killer Wife",
    "Brid: Silent Track",
-   "Quiry: Blind Rudolph",
-   "Privaty",
-   "Diesel: Winter Sweets"
+   "Vesti: Tactical Upgrade",
+   "Diesel: Winter Sweets",
+   "Quiry: Blind Rudolph"
   ],
   "note": ""
  },
@@ -193,10 +193,10 @@
   "badge": "Pilgrim",
   "members": [
    "Dorothy",
-   "Crown",
+   "Dorothy: Goddess",
+   "Snow White: Heavy Arms",
    "Red Hood",
-   "Modernia",
-   "Isabel"
+   "Modernia"
   ],
   "note": ""
  },
@@ -221,9 +221,9 @@
   "badge": "Nostalgia",
   "members": [
    "Dorothy",
-   "Bready: Santa Stollen",
-   "Milk: Blooming Bunny",
-   "Red Hood",
+   "Dorothy: Goddess",
+   "Snow White: Heavy Arms",
+   "Sin: Swift Bunny",
    "Privaty"
   ],
   "note": ""
@@ -234,11 +234,11 @@
   "title": "Solo Raid — Team 3",
   "badge": "Nostalgia",
   "members": [
-   "Volume",
-   "Brid: Silent Track",
-   "Helm",
-   "Diesel: Winter Sweets",
-   "Modernia"
+   "D: Killer Wife",
+   "Grave",
+   "Red Hood",
+   "Asuka",
+   "Pepper"
   ],
   "note": ""
  },
@@ -248,11 +248,11 @@
   "title": "Solo Raid — Team 4",
   "badge": "Nostalgia",
   "members": [
-   "Sin: Swift Bunny",
+   "Alice",
    "Rouge",
-   "Privaty: Unkind Maid",
+   "Milk: Blooming Bunny",
    "Blanc",
-   "Asuka"
+   "Velvet"
   ],
   "note": ""
  },
@@ -262,11 +262,11 @@
   "title": "Solo Raid — Team 5",
   "badge": "Nostalgia",
   "members": [
-   "D: Killer Wife",
-   "Mint",
-   "Maxwell",
-   "Alice",
-   "Pepper"
+   "Volume",
+   "Brid: Silent Track",
+   "Vesti: Tactical Upgrade",
+   "Modernia",
+   "Maxwell"
   ],
   "note": ""
  }

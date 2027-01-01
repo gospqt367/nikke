@@ -135,7 +135,7 @@
   "el": "Iron",
   "burst": "I",
   "cls": "Supporter",
-  "stars": 0,
+  "stars": 1,
   "doll": "None",
   "dollLv": 0
  },
@@ -575,7 +575,7 @@
   "el": "Fire",
   "burst": "I",
   "cls": "Supporter",
-  "stars": 0,
+  "stars": 1,
   "doll": "None",
   "dollLv": 0
  },
@@ -615,6 +615,56 @@
   "el": "Wind",
   "burst": "II",
   "cls": "Attacker",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
+ },
+ {
+  "name": "Vesti: Tactical Upgrade",
+  "mfg": "Elysion",
+  "el": "Fire",
+  "burst": "III",
+  "cls": "Attacker",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
+ },
+ {
+  "name": "Snow White: Heavy Arms",
+  "mfg": "Pilgrim",
+  "el": "Water",
+  "burst": "III",
+  "cls": "Attacker",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
+ },
+ {
+  "name": "Dorothy: Goddess",
+  "mfg": "Pilgrim",
+  "el": "Water",
+  "burst": "II",
+  "cls": "Supporter",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
+ },
+ {
+  "name": "Grave",
+  "mfg": "Pilgrim",
+  "el": "Fire",
+  "burst": "II",
+  "cls": "Supporter",
+  "stars": 0,
+  "doll": "None",
+  "dollLv": 0
+ },
+ {
+  "name": "Velvet",
+  "mfg": "Tetra",
+  "el": "Wind",
+  "burst": "II",
+  "cls": "Supporter",
   "stars": 0,
   "doll": "None",
   "dollLv": 0

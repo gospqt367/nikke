@@ -24,40 +24,40 @@
 
 ### 1.1. Campaign
 
-- Liter – Crown – Laplace: Ultimate Hero – Modernia – Naga
+- Liter – Crown – Vesti: Tactical Upgrade – Snow White: Heavy Arms – Naga
 
 ### 1.2. Anomaly Interception — 5 Boss
 
 - Ultra (Weak: Iron → Helmet): Liter – Crown – Red Hood – Milk: Blooming Bunny – Naga
 - Kraken (Weak: Wind → Custom Modules / Shards): Liter – Crown – Laplace: Ultimate Hero – Quiry: Blind Rudolph – Naga
 - Indivilia (Weak: Fire → Torso): D: Killer Wife – Crown – Modernia – Asuka – Naga
-- Harvester (Weak: Water → Boots): Dorothy – Crown – Sin: Swift Bunny – Privaty – Naga
+- Harvester (Weak: Water → Boots): Dorothy – Dorothy: Goddess – Snow White: Heavy Arms – Sin: Swift Bunny – Privaty
 - Mirror Container (Weak: Electric → Gloves): Liter – Crown – Privaty: Unkind Maid – Red Hood – Naga
 
 ### 1.3. 4 Tribe Tower
 
-- Elysion: D: Killer Wife – Brid: Silent Track – Quiry: Blind Rudolph – Privaty – Diesel: Winter Sweets
+- Elysion: D: Killer Wife – Brid: Silent Track – Vesti: Tactical Upgrade – Diesel: Winter Sweets – Quiry: Blind Rudolph
 - Missilis: Liter – Naga – Laplace: Ultimate Hero – Sin: Swift Bunny – Maxwell
-- Tetra: Alice – Rouge – Milk: Blooming Bunny – Blanc – Bready: Santa Stollen
-- Pilgrim: Dorothy – Crown – Red Hood – Modernia – Isabel
+- Tetra: Alice – Rouge – Milk: Blooming Bunny – Blanc – Velvet
+- Pilgrim: Dorothy – Dorothy: Goddess – Snow White: Heavy Arms – Red Hood – Modernia
 
 ### 1.4. Rookie Arena
 
-- Noise – Centi – Laplace: Ultimate Hero – Privaty – Jackal
+- Noise – Centi – Vesti: Tactical Upgrade – Snow White: Heavy Arms – Jackal
 
 ### 1.5. Special Arena
 
-- Team 1: Noise – Centi – Laplace: Ultimate Hero – Privaty – Jackal
-- Team 2: Moran – Trina – Sin: Swift Bunny – Privaty: Unkind Maid – Rumani
-- Team 3: Blanc – Pepper – Red Hood – Diesel: Winter Sweets – Anis (SR)
+- Team 1: Noise – Centi – Vesti: Tactical Upgrade – Privaty – Jackal
+- Team 2: Moran – Trina – Snow White: Heavy Arms – Privaty: Unkind Maid – Rumani
+- Team 3: Pepper – Blanc – Laplace: Ultimate Hero – Red Hood – Anis (SR)
 
 ### 1.6. Solo Raid (currently Nostalgia)
 
 - Team 1: Liter – Crown – Laplace: Ultimate Hero – Quiry: Blind Rudolph – Naga
-- Team 2: Dorothy – Bready: Santa Stollen – Milk: Blooming Bunny – Red Hood – Privaty
-- Team 3: Volume – Brid: Silent Track – Helm – Diesel: Winter Sweets – Modernia
-- Team 4: Sin: Swift Bunny – Rouge – Privaty: Unkind Maid – Blanc – Asuka
-- Team 5: D: Killer Wife – Mint – Maxwell – Alice – Pepper
+- Team 2: Dorothy – Dorothy: Goddess – Snow White: Heavy Arms – Sin: Swift Bunny – Privaty
+- Team 3: D: Killer Wife – Grave – Red Hood – Asuka – Pepper
+- Team 4: Alice – Rouge – Milk: Blooming Bunny – Blanc – Velvet
+- Team 5: Volume – Brid: Silent Track – Vesti: Tactical Upgrade – Modernia – Maxwell
 
 ## 2. TREASURE
 
@@ -71,6 +71,7 @@
 ### RL (Rocket Launcher)
 
 - Laplace: Ultimate Hero: SR Lv.15
+- Vesti: Tactical Upgrade: SR Lv.0 → SR Lv.15
 - Diesel: Winter Sweets: SR Lv.5
 - Mint: SR Lv.5
 - Trina: SR Lv.5
@@ -82,9 +83,11 @@
 
 - Milk: Blooming Bunny: SR Lv.15
 - Red Hood: SR Lv.15
+- Snow White: Heavy Arms: SR Lv.0 → SR Lv.15
 - Sin: Swift Bunny: SR Lv.5 → SR Lv.15
 - Bready: Santa Stollen: SR Lv.5
 - Rouge: SR Lv.0 → SR Lv.5
+- Velvet: SR Lv.0 → SR Lv.5
 - Maxwell: SR Lv.5
 
 ### MG (Machine Gun)
@@ -98,6 +101,7 @@
 - Asuka: SR Lv.5
 - Blanc: SR Lv.5
 - Dorothy: SR Lv.5
+- Grave: SR Lv.0 → SR Lv.5
 
 ### SG (Shotgun)
 
@@ -108,19 +112,20 @@
 ### SMG (SMG)
 
 - Liter: SR Lv.5
+- Dorothy: Goddess: SR Lv.0 → SR Lv.5
 
 ## 4. WISHLIST
 
-- Pilgrim / Over-Spec: Anis: Star, Marian: Queen, Scarlet: Goddeath, Snow White: Heavy Arms, Rapi: Red Hood
-- Elysion: Mast: Romantic Maid, Anchor: Innocent Maid, Vesti: Tactical Upgrade, Helm, Soline: Frost Ticket
+- Pilgrim / Over-Spec: Anis: Star, Marian: Queen, Scarlet: Goddeath, Siren, Rapi: Red Hood
+- Elysion: Mast: Romantic Maid, Anchor: Innocent Maid, Eunhwa: Tactical Upgrade, Helm, Soline: Frost Ticket
 - Missilis: Flora, Ein, Maxwell: Ordinary Mechanic, Guilty: Mighty Bunny, Quency: Escape Queen
-- Tetra: Velvet, Biscuit, Prika, Ade: Agent Bunny, Moran
+- Tetra: Tove, Biscuit, Prika, Ade: Agent Bunny, Moran
 
 ## 5. GEAR PRIO
 
-- OL priority #1: Laplace: Ultimate Hero (Max Ammo, ELE, Crit) · Red Hood (ELE, ATK, Charge Speed / Max Ammo) · Milk: Blooming Bunny (Max Ammo, ELE, ATK) · Modernia (ELE, ATK, Max Ammo)
-- OL priority #2: Quiry: Blind Rudolph (ELE, Crit DMG, ATK, Max Ammo — avoid Crit Rate) · Diesel: Winter Sweets (ELE, ATK, Max Ammo) · Privaty (ATK, ELE — avoid Max Ammo; invest once Treasure opens) · Rouge (1× Max Ammo only — unlocks smooth S1 CDR rotation)
-- OL for CP/HP (T10 only, no line rerolling): Crown
+- OL priority #1: Laplace: Ultimate Hero (Max Ammo, ELE, Crit) · Red Hood (ELE, ATK, Charge Speed / Max Ammo) · Milk: Blooming Bunny (Max Ammo, ELE, ATK) · Modernia (ELE, ATK, Max Ammo) · Vesti: Tactical Upgrade (ELE, ATK, Charge Speed, Max Ammo) · Snow White: Heavy Arms (ELE, ATK, Crit / 1× Max Ammo — avoid Charge Speed)
+- OL priority #2: Quiry: Blind Rudolph (ELE, Crit DMG, ATK, Max Ammo — avoid Crit Rate) · Diesel: Winter Sweets (ELE, ATK, Max Ammo) · Privaty (ATK, ELE — avoid Max Ammo; invest once Treasure opens) · Rouge (1× Max Ammo only — unlocks smooth S1 CDR rotation) · Dorothy: Goddess (ELE, ATK, Max Ammo — T10 for caster ATK) · Grave (ELE, ATK, Crit DMG — avoid Crit Rate and Max Ammo)
+- OL for CP/HP (T10 only, no line rerolling): Crown · Velvet
 
 ### ATTACKER
 
@@ -128,6 +133,8 @@
 - Red Hood
 - Milk: Blooming Bunny
 - Modernia
+- Vesti: Tactical Upgrade
+- Snow White: Heavy Arms
 - Diesel: Winter Sweets
 - Quiry: Blind Rudolph
 - Privaty
@@ -158,20 +165,23 @@
 - Brid: Silent Track
 - D: Killer Wife
 - Rouge
+- Dorothy: Goddess
+- Grave
 - Trina
 - Noise
 - Dorothy
 - Pepper
+- Velvet
 
 ## 6. HARMONY CUBES
 
-- Resilience (Lv.6 — 4/4 slots): Laplace: Ultimate Hero · Crown · Milk: Blooming Bunny · Mint
+- Resilience (Lv.6 — 4/4 slots): Vesti: Tactical Upgrade · Snow White: Heavy Arms · Crown · Milk: Blooming Bunny
 - Bastion (Lv.4 — 3/3 slots): Quiry: Blind Rudolph · Modernia · Privaty: Unkind Maid
 - Assault (2/2 slots): Liter · Naga
 - Onslaught (2/2 slots): Maxwell · Bready: Santa Stollen
-- Adjutant (Lv.3 — 2/2 slots): Red Hood · Alice
+- Adjutant (Lv.3 — 2/2 slots): Red Hood · Laplace: Ultimate Hero
 - Wingman (Lv.1 — 1/1 slot): Sin: Swift Bunny
-- Pending — Rouge: Resilience (once she has 1× Max Ammo OL) or Wingman Lv.7+
+- Pending: Alice · Dorothy: Goddess · Grave · Velvet · Mint · Rouge
 
 ## 7. SKILL PRIORITY
 
@@ -179,7 +189,7 @@ Order = upgrade priority (group order, then order inside the group). The skill n
 
 ### 1. Main #1
 
-- Laplace: Ultimate Hero · Crown · Liter · Naga · Red Hood · Milk: Blooming Bunny
+- Laplace: Ultimate Hero · Crown · Liter · Naga · Red Hood · Milk: Blooming Bunny · Vesti: Tactical Upgrade · Snow White: Heavy Arms · Dorothy: Goddess
 
 ### 2. Main #2 & Treasure
 
@@ -187,7 +197,7 @@ Order = upgrade priority (group order, then order inside the group). The skill n
 
 ### 3. Raid & Tower
 
-- Mint · Bready: Santa Stollen · Asuka · D: Killer Wife · Rouge · Dorothy · Blanc · Alice · Maxwell · Volume
+- Mint · Bready: Santa Stollen · Asuka · D: Killer Wife · Rouge · Dorothy · Blanc · Alice · Maxwell · Volume · Grave · Velvet
 
 ### 4. PvP specialists
 
@@ -198,8 +208,9 @@ Order = upgrade priority (group order, then order inside the group). The skill n
 - Keep in Synchro: Isabel · Yan · Drake
 - Remove from Synchro: Admi · Anne: Miracle Fairy · Brid · Cocoa · Crow · D · Diesel · Elegg · Emma · Epinel · Eunhwa · Exia · Frima · Guillotine · Guilty · Julia · Laplace · Mary · Novel · Poli · Rei · Rupee · Sky · Soline · Sugar · Yulha · Yuni · Zwei
 
-### Synchro summary (62 SSR)
+### Synchro summary (67 SSR)
 
 - 5 base slots (3★ MLB): Liter · Maxwell · Centi · Yan · Drake
-- 29 active (in teams 1.1–1.6): Crown · Laplace: Ultimate Hero · Modernia · Naga · Red Hood · Milk: Blooming Bunny · Quiry: Blind Rudolph · Diesel: Winter Sweets · Sin: Swift Bunny · Asuka · Privaty: Unkind Maid · Helm · D: Killer Wife · Brid: Silent Track · Privaty · Volume · Mint · Bready: Santa Stollen · Alice · Dorothy · Isabel · Noise · Jackal · Moran · Trina · Rumani · Blanc · Pepper · Rouge
+- 30 active (in teams 1.1–1.6): Crown · Vesti: Tactical Upgrade · Snow White: Heavy Arms · Naga · Red Hood · Milk: Blooming Bunny · Laplace: Ultimate Hero · Quiry: Blind Rudolph · D: Killer Wife · Modernia · Asuka · Dorothy · Dorothy: Goddess · Sin: Swift Bunny · Privaty · Privaty: Unkind Maid · Noise · Jackal · Moran · Trina · Rumani · Pepper · Blanc · Alice · Rouge · Velvet · Brid: Silent Track · Diesel: Winter Sweets · Grave · Volume
+- 4 kept in Synchro, not in current teams: Helm · Mint · Bready: Santa Stollen · Isabel
 - 28 out: the "Remove from Synchro" list above

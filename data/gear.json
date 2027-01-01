@@ -20,63 +20,73 @@
   "tip": "OL #1 · ELE, ATK, Max Ammo"
  },
  {
-  "name": "Diesel: Winter Sweets",
+  "name": "Vesti: Tactical Upgrade",
   "rank": 5,
+  "tip": "OL #1 · ELE, ATK, Charge Speed, Max Ammo"
+ },
+ {
+  "name": "Snow White: Heavy Arms",
+  "rank": 6,
+  "tip": "OL #1 · ELE, ATK, Crit / 1× Max Ammo (avoid Charge Speed)"
+ },
+ {
+  "name": "Diesel: Winter Sweets",
+  "rank": 7,
   "tip": "OL #2 · ELE, ATK, Max Ammo"
  },
  {
   "name": "Quiry: Blind Rudolph",
-  "rank": 6,
+  "rank": 8,
   "tip": "OL #2 · ELE, Crit DMG, ATK, Max Ammo (avoid Crit Rate)"
  },
  {
   "name": "Privaty",
-  "rank": 7,
+  "rank": 9,
   "tip": "OL #2 · ATK, ELE (avoid Max Ammo; invest once Treasure opens)"
  },
  {
   "name": "Sin: Swift Bunny",
-  "rank": 8,
-  "tip": ""
- },
- {
-  "name": "Privaty: Unkind Maid",
-  "rank": 9,
-  "tip": ""
- },
- {
-  "name": "Helm",
   "rank": 10,
   "tip": ""
  },
  {
-  "name": "Asuka",
+  "name": "Privaty: Unkind Maid",
   "rank": 11,
   "tip": ""
  },
  {
-  "name": "Bready: Santa Stollen",
+  "name": "Helm",
   "rank": 12,
   "tip": ""
  },
  {
-  "name": "Alice",
+  "name": "Asuka",
   "rank": 13,
   "tip": ""
  },
  {
-  "name": "Maxwell",
+  "name": "Bready: Santa Stollen",
   "rank": 14,
   "tip": ""
  },
  {
-  "name": "Volume",
+  "name": "Alice",
   "rank": 15,
   "tip": ""
  },
  {
-  "name": "Isabel",
+  "name": "Maxwell",
   "rank": 16,
+  "tip": ""
+ },
+ {
+  "name": "Volume",
+  "rank": 17,
+  "tip": ""
+ },
+ {
+  "name": "Isabel",
+  "rank": 18,
   "tip": ""
  },
  {
@@ -140,23 +150,38 @@
   "tip": "OL #2 · 1× Max Ammo only (unlocks S1 CDR rotation)"
  },
  {
-  "name": "Trina",
+  "name": "Dorothy: Goddess",
   "rank": 7,
-  "tip": ""
+  "tip": "OL #2 · ELE, ATK, Max Ammo (T10 for caster ATK)"
  },
  {
-  "name": "Noise",
+  "name": "Grave",
   "rank": 8,
-  "tip": ""
+  "tip": "OL #2 · ELE, ATK, Crit DMG (avoid Crit Rate and Max Ammo)"
  },
  {
-  "name": "Dorothy",
+  "name": "Trina",
   "rank": 9,
   "tip": ""
  },
  {
-  "name": "Pepper",
+  "name": "Noise",
   "rank": 10,
   "tip": ""
+ },
+ {
+  "name": "Dorothy",
+  "rank": 11,
+  "tip": ""
+ },
+ {
+  "name": "Pepper",
+  "rank": 12,
+  "tip": ""
+ },
+ {
+  "name": "Velvet",
+  "rank": 13,
+  "tip": "OL for CP/HP (T10 only, no reroll)"
  }
 ]

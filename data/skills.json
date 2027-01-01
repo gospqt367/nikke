@@ -62,6 +62,36 @@
       "base": "4/4/4 → 4/4/10 → 4/10/10"
      },
      "note": "PvE priority; all three skills to 10 (Burst >= S2 = S1)."
+    },
+    {
+     "name": "Vesti: Tactical Upgrade",
+     "pve": {
+      "base": "4/7/4 → 4/10/7 → 7/10/10"
+     },
+     "pvp": {
+      "base": "1/1/1 → 4/7/7 → 7/10/10"
+     },
+     "note": ""
+    },
+    {
+     "name": "Snow White: Heavy Arms",
+     "pve": {
+      "base": "4/4/4 → 7/7/7 → 10/10/7 (→ 10/10/10)"
+     },
+     "pvp": {
+      "base": "4/4/4 → 7/7/7 (→ 10/10/10)"
+     },
+     "note": "PvP: Burst to 10 for a guaranteed wipe."
+    },
+    {
+     "name": "Dorothy: Goddess",
+     "pve": {
+      "base": "4/4/4"
+     },
+     "note": "Temporary until tested; no Prydwen data yet. PvP not invested.",
+     "pvp": {
+      "base": "1/1/1"
+     }
     }
    ]
   },
@@ -256,6 +286,26 @@
       "base": "1/1/1"
      },
      "note": "PvE priority; scales low, stopping at 1/4/4 is enough."
+    },
+    {
+     "name": "Grave",
+     "pve": {
+      "base": "4/4/7 → 7/4/10"
+     },
+     "pvp": {
+      "base": "4/4/4 → 4/4/7 → 4/4/10"
+     },
+     "note": "Raid Team 3 B2."
+    },
+    {
+     "name": "Velvet",
+     "pve": {
+      "base": "1/7/1 → 1/10/1"
+     },
+     "pvp": {
+      "base": "1/5/1 → 1/10/1"
+     },
+     "note": "Off-burst; S2 first. Tetra Tower and Raid Team 4."
     }
    ]
   },
