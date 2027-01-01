@@ -30,8 +30,8 @@
 
 - Ultra (Weak: Iron → Helmet): Liter – Crown – Red Hood – Milk: Blooming Bunny – Naga
 - Kraken (Weak: Wind → Custom Modules / Shards): Liter – Crown – Laplace: Ultimate Hero – Quiry: Blind Rudolph – Naga
-- Indivilia (Weak: Fire → Torso): Liter – Dorothy: Goddess – Modernia – Asuka – Red Hood
-- Harvester (Weak: Water → Boots): Dorothy – Dorothy: Goddess – Snow White: Heavy Arms – Privaty – Naga
+- Indivilia (Weak: Fire → Torso): Liter – Dorothy: Goddess – Asuka – Red Hood – Modernia
+- Harvester (Weak: Water → Boots): Dorothy – Dorothy: Goddess – Snow White: Heavy Arms – Red Hood – Privaty
 - Mirror Container (Weak: Electric → Gloves): Liter – Crown – Privaty: Unkind Maid – Red Hood – Naga
 
 ### 1.3. 4 Tribe Tower
