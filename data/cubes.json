@@ -8,7 +8,7 @@
    "Laplace: Ultimate Hero",
    "Milk: Blooming Bunny"
   ],
-  "note": "Upgrading to Lv.7. Pending: Diesel: Winter Sweets (Resilience) · Privaty (Resilience) · Privaty: Unkind Maid (Bastion) · Velvet (Adjutant) · Rouge (Wingman)",
+  "note": "Upgrading to Lv.7.",
   "mode": "PvE",
   "level": 6
  },
@@ -48,8 +48,8 @@
   "name": "Adjutant",
   "slots": 2,
   "members": [
-   "Vesti: Tactical Upgrade",
-   "Red Hood"
+   "Red Hood",
+   "Vesti: Tactical Upgrade"
   ],
   "note": "",
   "mode": "PvE",
@@ -82,8 +82,8 @@
   "name": "Bastion",
   "slots": 3,
   "members": [
+   "Vesti: Tactical Upgrade",
    "Privaty: Unkind Maid",
-   "Blanc",
    "Moran"
   ],
   "note": "",
@@ -94,7 +94,7 @@
   "name": "Adjutant",
   "slots": 2,
   "members": [
-   "Vesti: Tactical Upgrade",
+   "Jackal",
    "Centi"
   ],
   "note": "",
@@ -105,8 +105,8 @@
   "name": "Onslaught",
   "slots": 2,
   "members": [
-   "Jackal",
-   "Noise"
+   "Noise",
+   "Trina"
   ],
   "note": "",
   "mode": "Arena"
@@ -127,7 +127,7 @@
   "members": [
    "Rumani"
   ],
-  "note": "No cube yet: Trina (15th slot — waiting for Wingman Lv.2).",
+  "note": "",
   "mode": "Arena",
   "level": 1
  }

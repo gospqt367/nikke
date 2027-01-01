@@ -171,19 +171,17 @@
 - Bastion (Lv.4 — 3/3 slots): Crown · Quiry: Blind Rudolph · Modernia
 - Assault (2/2 slots): Liter · Naga
 - Onslaught (2/2 slots): Alice · Maxwell
-- Adjutant (Lv.3 — 2/2 slots): Vesti: Tactical Upgrade · Red Hood
+- Adjutant (Lv.3 — 2/2 slots): Red Hood · Vesti: Tactical Upgrade
 - Wingman (Lv.1 — 1/1 slot): Sin: Swift Bunny
-- Pending: Diesel: Winter Sweets (Resilience) · Privaty (Resilience) · Privaty: Unkind Maid (Bastion) · Velvet (Adjutant) · Rouge (Wingman)
 
 ### Arena (Special Arena 15 units — owned cubes only)
 
 - Resilience (Lv.6 — 4/4 slots): Snow White: Heavy Arms · Laplace: Ultimate Hero · Privaty · Red Hood
-- Bastion (Lv.4 — 3/3 slots): Privaty: Unkind Maid · Blanc · Moran
-- Adjutant (Lv.3 — 2/2 slots): Vesti: Tactical Upgrade · Centi
-- Onslaught (2/2 slots): Jackal · Noise
+- Bastion (Lv.4 — 3/3 slots): Vesti: Tactical Upgrade · Privaty: Unkind Maid · Moran
+- Adjutant (Lv.3 — 2/2 slots): Jackal · Centi
+- Onslaught (2/2 slots): Noise · Trina
 - Assault (2/2 slots): Brid: Silent Track · Pepper
 - Wingman (Lv.1 — 1/1 slot): Rumani
-- No cube yet (15th slot — waiting for Wingman Lv.2): Trina
 
 ## 7. SKILL PRIORITY
 
