@@ -3,21 +3,21 @@
   "name": "Resilience",
   "slots": 4,
   "members": [
-   "Vesti: Tactical Upgrade",
    "Snow White: Heavy Arms",
-   "Crown",
+   "Dorothy: Goddess",
+   "Laplace: Ultimate Hero",
    "Milk: Blooming Bunny"
   ],
-  "note": "Waiting for a cube: Alice · Dorothy: Goddess · Grave · Velvet · Mint · Rouge",
+  "note": "Waiting for a cube: Velvet · Grave · Privaty: Unkind Maid · Mint · Bready: Santa Stollen · Rouge",
   "level": 6
  },
  {
   "name": "Bastion",
   "slots": 3,
   "members": [
+   "Crown",
    "Quiry: Blind Rudolph",
-   "Modernia",
-   "Privaty: Unkind Maid"
+   "Modernia"
   ],
   "note": "",
   "level": 4
@@ -35,8 +35,8 @@
   "name": "Onslaught",
   "slots": 2,
   "members": [
-   "Maxwell",
-   "Bready: Santa Stollen"
+   "Alice",
+   "Maxwell"
   ],
   "note": ""
  },
@@ -44,8 +44,8 @@
   "name": "Adjutant",
   "slots": 2,
   "members": [
-   "Red Hood",
-   "Laplace: Ultimate Hero"
+   "Vesti: Tactical Upgrade",
+   "Red Hood"
   ],
   "note": "",
   "level": 3

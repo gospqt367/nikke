@@ -6,10 +6,10 @@
   "badge": "Main PvE (Auto)",
   "members": [
    "Liter",
-   "Crown",
+   "Dorothy: Goddess",
    "Vesti: Tactical Upgrade",
    "Snow White: Heavy Arms",
-   "Naga"
+   "Red Hood"
   ],
   "note": ""
  },
@@ -49,11 +49,11 @@
   "title": "Anomaly Interception — Indivilia",
   "badge": "Weak: Fire → Torso",
   "members": [
-   "D: Killer Wife",
-   "Crown",
+   "Liter",
+   "Dorothy: Goddess",
    "Modernia",
    "Asuka",
-   "Naga"
+   "Red Hood"
   ],
   "note": "",
   "swaps": []
@@ -67,8 +67,8 @@
    "Dorothy",
    "Dorothy: Goddess",
    "Snow White: Heavy Arms",
-   "Sin: Swift Bunny",
-   "Privaty"
+   "Privaty",
+   "Naga"
   ],
   "note": "",
   "swaps": []
@@ -94,11 +94,11 @@
   "title": "Rookie Arena (1 Team)",
   "badge": "PvP 1-Team",
   "members": [
-   "Noise",
-   "Centi",
+   "Jackal",
+   "Blanc",
    "Vesti: Tactical Upgrade",
    "Snow White: Heavy Arms",
-   "Jackal"
+   "Centi"
   ],
   "note": ""
  },
@@ -108,11 +108,11 @@
   "title": "Special Arena — Team 1",
   "badge": "PvP Anchor",
   "members": [
-   "Noise",
-   "Centi",
+   "Jackal",
+   "Blanc",
    "Vesti: Tactical Upgrade",
-   "Privaty",
-   "Jackal"
+   "Centi",
+   "Privaty"
   ],
   "note": ""
  },
@@ -136,11 +136,11 @@
   "title": "Special Arena — Team 3",
   "badge": "PvP High CP",
   "members": [
-   "Pepper",
-   "Blanc",
+   "Noise",
+   "Bready: Santa Stollen",
    "Laplace: Ultimate Hero",
    "Red Hood",
-   "Anis (SR)"
+   "Pepper"
   ],
   "note": ""
  },
@@ -181,8 +181,8 @@
    "D: Killer Wife",
    "Brid: Silent Track",
    "Vesti: Tactical Upgrade",
-   "Diesel: Winter Sweets",
-   "Quiry: Blind Rudolph"
+   "Privaty",
+   "Diesel: Winter Sweets"
   ],
   "note": ""
  },
@@ -204,7 +204,7 @@
   "id": "raid1",
   "cat": "raid",
   "title": "Solo Raid — Team 1",
-  "badge": "Nostalgia",
+  "badge": "General draft",
   "members": [
    "Liter",
    "Crown",
@@ -218,13 +218,13 @@
   "id": "raid2",
   "cat": "raid",
   "title": "Solo Raid — Team 2",
-  "badge": "Nostalgia",
+  "badge": "General draft",
   "members": [
    "Dorothy",
    "Dorothy: Goddess",
    "Snow White: Heavy Arms",
-   "Sin: Swift Bunny",
-   "Privaty"
+   "Privaty",
+   "Sin: Swift Bunny"
   ],
   "note": ""
  },
@@ -232,13 +232,13 @@
   "id": "raid3",
   "cat": "raid",
   "title": "Solo Raid — Team 3",
-  "badge": "Nostalgia",
+  "badge": "General draft",
   "members": [
-   "D: Killer Wife",
+   "Volume",
    "Grave",
+   "Helm",
    "Red Hood",
-   "Asuka",
-   "Pepper"
+   "Diesel: Winter Sweets"
   ],
   "note": ""
  },
@@ -246,7 +246,7 @@
   "id": "raid4",
   "cat": "raid",
   "title": "Solo Raid — Team 4",
-  "badge": "Nostalgia",
+  "badge": "General draft",
   "members": [
    "Alice",
    "Rouge",
@@ -260,13 +260,13 @@
   "id": "raid5",
   "cat": "raid",
   "title": "Solo Raid — Team 5",
-  "badge": "Nostalgia",
+  "badge": "General draft",
   "members": [
-   "Volume",
-   "Brid: Silent Track",
-   "Vesti: Tactical Upgrade",
+   "D: Killer Wife",
+   "Mint",
+   "Maxwell",
    "Modernia",
-   "Maxwell"
+   "Asuka"
   ],
   "note": ""
  }

@@ -1,33 +1,33 @@
 [
  {
-  "name": "Laplace: Ultimate Hero",
+  "name": "Snow White: Heavy Arms",
   "rank": 1,
+  "tip": "OL #1 · 4× ELE, 4× ATK, 3–4× Crit DMG / 1× Max Ammo (avoid Charge Speed)"
+ },
+ {
+  "name": "Vesti: Tactical Upgrade",
+  "rank": 2,
+  "tip": "OL #1 · 4× ELE, 4× ATK, ~15% Charge Speed for PvP, 1–2× Max Ammo"
+ },
+ {
+  "name": "Laplace: Ultimate Hero",
+  "rank": 3,
   "tip": "OL #1 · Max Ammo, ELE, Crit"
  },
  {
   "name": "Red Hood",
-  "rank": 2,
+  "rank": 4,
   "tip": "OL #1 · ELE, ATK, Charge Speed / Max Ammo"
  },
  {
   "name": "Milk: Blooming Bunny",
-  "rank": 3,
+  "rank": 5,
   "tip": "OL #1 · Max Ammo, ELE, ATK"
  },
  {
   "name": "Modernia",
-  "rank": 4,
-  "tip": "OL #1 · ELE, ATK, Max Ammo"
- },
- {
-  "name": "Vesti: Tactical Upgrade",
-  "rank": 5,
-  "tip": "OL #1 · ELE, ATK, Charge Speed, Max Ammo"
- },
- {
-  "name": "Snow White: Heavy Arms",
   "rank": 6,
-  "tip": "OL #1 · ELE, ATK, Crit / 1× Max Ammo (avoid Charge Speed)"
+  "tip": "OL #1 · ELE, ATK, Max Ammo"
  },
  {
   "name": "Diesel: Winter Sweets",
@@ -125,63 +125,63 @@
   "tip": ""
  },
  {
-  "name": "Naga",
+  "name": "Dorothy: Goddess",
   "rank": 2,
-  "tip": ""
+  "tip": "OL #1 · 4× ELE, 4× ATK (personal Burst DMG), Crit Rate/DMG; do not chase Max Ammo (S1 buff uses base ATK)"
  },
  {
-  "name": "Mint",
+  "name": "Naga",
   "rank": 3,
   "tip": ""
  },
  {
-  "name": "Brid: Silent Track",
+  "name": "Velvet",
   "rank": 4,
+  "tip": "OL #2 · Support: 0–2× Max Ammo, 2–4× Charge Speed; DPS: ELE, ATK"
+ },
+ {
+  "name": "Grave",
+  "rank": 5,
+  "tip": "OL for CP/HP (T10 only, no reroll)"
+ },
+ {
+  "name": "Mint",
+  "rank": 6,
+  "tip": ""
+ },
+ {
+  "name": "Brid: Silent Track",
+  "rank": 7,
   "tip": ""
  },
  {
   "name": "D: Killer Wife",
-  "rank": 5,
+  "rank": 8,
   "tip": ""
  },
  {
   "name": "Rouge",
-  "rank": 6,
+  "rank": 9,
   "tip": "OL #2 · 1× Max Ammo only (unlocks S1 CDR rotation)"
  },
  {
-  "name": "Dorothy: Goddess",
-  "rank": 7,
-  "tip": "OL #2 · ELE, ATK, Max Ammo (T10 for caster ATK)"
- },
- {
-  "name": "Grave",
-  "rank": 8,
-  "tip": "OL #2 · ELE, ATK, Crit DMG (avoid Crit Rate and Max Ammo)"
- },
- {
   "name": "Trina",
-  "rank": 9,
-  "tip": ""
- },
- {
-  "name": "Noise",
   "rank": 10,
   "tip": ""
  },
  {
-  "name": "Dorothy",
+  "name": "Noise",
   "rank": 11,
   "tip": ""
  },
  {
-  "name": "Pepper",
+  "name": "Dorothy",
   "rank": 12,
   "tip": ""
  },
  {
-  "name": "Velvet",
+  "name": "Pepper",
   "rank": 13,
-  "tip": "OL for CP/HP (T10 only, no reroll)"
+  "tip": ""
  }
 ]

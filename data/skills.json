@@ -4,6 +4,36 @@
    "title": "1. Main #1",
    "items": [
     {
+     "name": "Snow White: Heavy Arms",
+     "pve": {
+      "base": "4/4/4 → 7/7/7 → 10/10/7 (→ 10/10/10)"
+     },
+     "pvp": {
+      "base": "4/4/4 → 7/7/7 (→ 10/10/10)"
+     },
+     "note": "S1 = S2 > Burst. PvP: Burst to 10 for a guaranteed wipe."
+    },
+    {
+     "name": "Dorothy: Goddess",
+     "pve": {
+      "base": "4/4/7 → 7/4/10 → 10/7/10"
+     },
+     "note": "Burst = S1 > S2; S2 to 10 only with extra healing. PvP not invested.",
+     "pvp": {
+      "base": "1/1/1"
+     }
+    },
+    {
+     "name": "Vesti: Tactical Upgrade",
+     "pve": {
+      "base": "1/10/10 → 4/10/10 → 7/10/10"
+     },
+     "pvp": {
+      "base": "1/1/1 → 4/7/7 → 7/10/10"
+     },
+     "note": "S2 = Burst >> S1 (S1 Charge Speed bonus does not scale)."
+    },
+    {
      "name": "Laplace: Ultimate Hero",
      "pve": {
       "base": "4/4/4 → 7/7/7 → 10/7/10 (→ 10/10/10)"
@@ -62,36 +92,6 @@
       "base": "4/4/4 → 4/4/10 → 4/10/10"
      },
      "note": "PvE priority; all three skills to 10 (Burst >= S2 = S1)."
-    },
-    {
-     "name": "Vesti: Tactical Upgrade",
-     "pve": {
-      "base": "4/7/4 → 4/10/7 → 7/10/10"
-     },
-     "pvp": {
-      "base": "1/1/1 → 4/7/7 → 7/10/10"
-     },
-     "note": ""
-    },
-    {
-     "name": "Snow White: Heavy Arms",
-     "pve": {
-      "base": "4/4/4 → 7/7/7 → 10/10/7 (→ 10/10/10)"
-     },
-     "pvp": {
-      "base": "4/4/4 → 7/7/7 (→ 10/10/10)"
-     },
-     "note": "PvP: Burst to 10 for a guaranteed wipe."
-    },
-    {
-     "name": "Dorothy: Goddess",
-     "pve": {
-      "base": "4/4/4"
-     },
-     "note": "Temporary until tested; no Prydwen data yet. PvP not invested.",
-     "pvp": {
-      "base": "1/1/1"
-     }
     }
    ]
   },
@@ -188,14 +188,34 @@
    "title": "3. Raid & Tower",
    "items": [
     {
+     "name": "Grave",
+     "pve": {
+      "base": "4/4/7 → 4/4/10"
+     },
+     "pvp": {
+      "base": "4/4/4 → 4/4/7 → 4/4/10"
+     },
+     "note": "Burst >> S1 > S2. Raid Team 3."
+    },
+    {
+     "name": "Velvet",
+     "pve": {
+      "base": "1/10/1"
+     },
+     "pvp": {
+      "base": "1/5/1 → 1/10/1"
+     },
+     "note": "Support off-burst: S2 only. Tetra Tower and Raid Team 4."
+    },
+    {
      "name": "Mint",
      "pve": {
-      "base": "4/4/4 → 7/4/7 → 10/7/10 (→ 10/10/10)"
+      "base": "4/7/7 → 7/10/7"
      },
      "pvp": {
       "base": "4/4/4 → 4/1/4 → 7/1/7 (→ 10/4/10)"
      },
-     "note": "Tetra Tower and Raid Team 5 buffer."
+     "note": "S2 > S1 > Burst. Tetra Tower and Raid Team 5 buffer."
     },
     {
      "name": "Bready: Santa Stollen",
@@ -286,26 +306,6 @@
       "base": "1/1/1"
      },
      "note": "PvE priority; scales low, stopping at 1/4/4 is enough."
-    },
-    {
-     "name": "Grave",
-     "pve": {
-      "base": "4/4/7 → 7/4/10"
-     },
-     "pvp": {
-      "base": "4/4/4 → 4/4/7 → 4/4/10"
-     },
-     "note": "Raid Team 3 B2."
-    },
-    {
-     "name": "Velvet",
-     "pve": {
-      "base": "1/7/1 → 1/10/1"
-     },
-     "pvp": {
-      "base": "1/5/1 → 1/10/1"
-     },
-     "note": "Off-burst; S2 first. Tetra Tower and Raid Team 4."
     }
    ]
   },
@@ -393,10 +393,6 @@
    "compact": true,
    "items": [
     {
-     "name": "Isabel",
-     "note": ""
-    },
-    {
      "name": "Yan",
      "note": ""
     },
@@ -405,7 +401,7 @@
      "note": ""
     }
    ],
-   "note": "Yan and Drake fill the base Lv.200 slots; Isabel is used in Pilgrim Tower. Do not raise skills."
+   "note": "Yan and Drake fill the base Lv.200 slots. Do not raise skills."
   },
   {
    "title": "5. Reserve (1/1/1) — remove from Synchro",
@@ -469,6 +465,10 @@
     },
     {
      "name": "Guilty",
+     "note": ""
+    },
+    {
+     "name": "Isabel",
      "note": ""
     },
     {
