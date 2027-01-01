@@ -15,7 +15,7 @@
  },
  {
   "id": "anomaly_ultra",
-  "cat": "pve",
+  "cat": "interception",
   "title": "Anomaly Interception — Ultra",
   "badge": "Weak: Iron → Helmet",
   "members": [
@@ -30,7 +30,7 @@
  },
  {
   "id": "anomaly_kraken",
-  "cat": "pve",
+  "cat": "interception",
   "title": "Anomaly Interception — Kraken",
   "badge": "Weak: Wind → Custom Modules / Shards",
   "members": [
@@ -45,7 +45,7 @@
  },
  {
   "id": "anomaly_indivilia",
-  "cat": "pve",
+  "cat": "interception",
   "title": "Anomaly Interception — Indivilia",
   "badge": "Weak: Fire → Torso",
   "members": [
@@ -60,7 +60,7 @@
  },
  {
   "id": "anomaly_harvester",
-  "cat": "pve",
+  "cat": "interception",
   "title": "Anomaly Interception — Harvester",
   "badge": "Weak: Water → Boots",
   "members": [
@@ -75,7 +75,7 @@
  },
  {
   "id": "anomaly_mirror",
-  "cat": "pve",
+  "cat": "interception",
   "title": "Anomaly Interception — Mirror Container",
   "badge": "Weak: Electric → Gloves",
   "members": [
@@ -145,6 +145,20 @@
   "note": ""
  },
  {
+  "id": "tower_elysion",
+  "cat": "tower",
+  "title": "Elysion Tribe Tower",
+  "badge": "Elysion",
+  "members": [
+   "D: Killer Wife",
+   "Brid: Silent Track",
+   "Vesti: Tactical Upgrade",
+   "Privaty",
+   "Diesel: Winter Sweets"
+  ],
+  "note": ""
+ },
+ {
   "id": "tower_missilis",
   "cat": "tower",
   "title": "Missilis Tribe Tower",
@@ -173,20 +187,6 @@
   "note": ""
  },
  {
-  "id": "tower_elysion",
-  "cat": "tower",
-  "title": "Elysion Tribe Tower",
-  "badge": "Elysion",
-  "members": [
-   "D: Killer Wife",
-   "Brid: Silent Track",
-   "Vesti: Tactical Upgrade",
-   "Privaty",
-   "Diesel: Winter Sweets"
-  ],
-  "note": ""
- },
- {
   "id": "tower_pilgrim",
   "cat": "tower",
   "title": "Pilgrim Tribe Tower",
@@ -197,76 +197,6 @@
    "Snow White: Heavy Arms",
    "Red Hood",
    "Modernia"
-  ],
-  "note": ""
- },
- {
-  "id": "raid1",
-  "cat": "raid",
-  "title": "Solo Raid — Team 1",
-  "badge": "General draft",
-  "members": [
-   "Liter",
-   "Crown",
-   "Laplace: Ultimate Hero",
-   "Quiry: Blind Rudolph",
-   "Naga"
-  ],
-  "note": ""
- },
- {
-  "id": "raid2",
-  "cat": "raid",
-  "title": "Solo Raid — Team 2",
-  "badge": "General draft",
-  "members": [
-   "Dorothy",
-   "Dorothy: Goddess",
-   "Snow White: Heavy Arms",
-   "Privaty",
-   "Sin: Swift Bunny"
-  ],
-  "note": ""
- },
- {
-  "id": "raid3",
-  "cat": "raid",
-  "title": "Solo Raid — Team 3",
-  "badge": "General draft",
-  "members": [
-   "Volume",
-   "Grave",
-   "Helm",
-   "Red Hood",
-   "Diesel: Winter Sweets"
-  ],
-  "note": ""
- },
- {
-  "id": "raid4",
-  "cat": "raid",
-  "title": "Solo Raid — Team 4",
-  "badge": "General draft",
-  "members": [
-   "Alice",
-   "Rouge",
-   "Milk: Blooming Bunny",
-   "Blanc",
-   "Velvet"
-  ],
-  "note": ""
- },
- {
-  "id": "raid5",
-  "cat": "raid",
-  "title": "Solo Raid — Team 5",
-  "badge": "General draft",
-  "members": [
-   "D: Killer Wife",
-   "Mint",
-   "Maxwell",
-   "Modernia",
-   "Asuka"
   ],
   "note": ""
  }

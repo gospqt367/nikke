@@ -195,7 +195,7 @@
      "pvp": {
       "base": "4/4/4 → 4/4/7 → 4/4/10"
      },
-     "note": "Burst >> S1 > S2. Raid Team 3."
+     "note": "Burst >> S1 > S2."
     },
     {
      "name": "Velvet",
@@ -205,7 +205,7 @@
      "pvp": {
       "base": "1/5/1 → 1/10/1"
      },
-     "note": "Support off-burst: S2 only. Tetra Tower and Raid Team 4."
+     "note": "Support off-burst: S2 only. Tetra Tower."
     },
     {
      "name": "Mint",
@@ -215,7 +215,7 @@
      "pvp": {
       "base": "4/4/4 → 4/1/4 → 7/1/7 (→ 10/4/10)"
      },
-     "note": "Tetra Tower and Raid Team 5 buffer."
+     "note": "Tetra Tower buffer."
     },
     {
      "name": "Bready: Santa Stollen",
@@ -235,7 +235,7 @@
      "pvp": {
       "base": "1/1/1 → 4/4/7"
      },
-     "note": "PvE priority (Alteisen and Raid Team 3)."
+     "note": "PvE priority (Alteisen)."
     },
     {
      "name": "D: Killer Wife",
@@ -245,7 +245,7 @@
      "pvp": {
       "base": "4/4/4"
      },
-     "note": "PvE priority; Elysion Tower and Raid Team 5 CDR."
+     "note": "PvE priority; Elysion Tower CDR."
     },
     {
      "name": "Rouge",
@@ -255,7 +255,7 @@
      "pvp": {
       "base": "1/1/1 → 4/4/4"
      },
-     "note": "PvE priority; S1 first for CDR (Tetra Tower, Raid Team 4)."
+     "note": "PvE priority; S1 first for CDR (Tetra Tower)."
     },
     {
      "name": "Dorothy",
@@ -265,7 +265,7 @@
      "pvp": {
       "base": "4/4/4"
      },
-     "note": "PvE priority (Pilgrim Tower and Raid Team 2)."
+     "note": "PvE priority (Pilgrim Tower)."
     },
     {
      "name": "Blanc",
@@ -295,7 +295,7 @@
      "pvp": {
       "base": "4/1/4 → 7/4/4 (→ 10/4/4)"
      },
-     "note": "PvE priority; S1 to 10 to buff Alice in Raid Team 5."
+     "note": "PvE priority; S1 to 10 to buff Alice."
     },
     {
      "name": "Volume",
@@ -320,7 +320,7 @@
      "pvp": {
       "base": "1/4/4 → 4/4/7 (→ 7/7/10)"
      },
-     "note": "PvP priority; no need to go past 4/4/4 if only used in Raid Team 5."
+     "note": "PvP priority; no need to go past 4/4/4 in PvP."
     },
     {
      "name": "Centi",

@@ -23,7 +23,7 @@ MFG = {"Pilgrim", "Elysion", "Missilis", "Tetra", "Abnormal"}
 CLS = {"Attacker", "Defender", "Supporter"}
 BURST = {"I", "II", "III", "All"}
 DOLL = {"None", "R", "SR", "Treasure"}
-CAT = {"pve", "pvp", "tower", "raid"}
+CAT = {"pve", "pvp", "tower", "interception"}
 PATH = re.compile(r"^\d+/\d+/\d+( → \d+/\d+/\d+)*( \(→ \d+/\d+/\d+\))?$")
 
 nikkers = load("nikkers.json"); squads = load("squads.json"); gear = load("gear.json")

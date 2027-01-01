@@ -15,7 +15,7 @@ All JSON text, `nikker.md` and the site are English (only chat replies are Vietn
 
 | In `nikker.md` / `change.md` | File |
 |---|---|
-| Squads | `data/squads.json`: `{id, cat (pve/pvp/tower/raid), title, badge, members[5], note}`, members in P1-P5 order. SR units are written `Name (SR)`, an empty slot `Empty slot (Target)` |
+| Squads | `data/squads.json`: `{id, cat (pve/pvp/tower/interception), title, badge, members[5], note}`, members in P1-P5 order. SR units are written `Name (SR)`, an empty slot `Empty slot (Target)` |
 | Treasure | `data/priorities.json` `treasure[]`: `{name, stars, doll, lv, interim?, unranked?}` = goal to open the Treasure. Order = priority; `unranked` if not numbered; `interim` = doll to use before the goal stars. The site compares with the roster and shows Equipped when `doll` is Treasure |
 | Dolls (targets) | `data/priorities.json` `dolls[]`: `{weapon, items:[{name, doll (R/SR), lv, note}]}`. Nikkers listed under Treasure are not repeated here. |
 | Wishlist | `data/wishlist.json`: 4 groups of exactly 5 `{name, note}` |

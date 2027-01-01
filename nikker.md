@@ -6,7 +6,7 @@
 
 - Mostly Auto: prefer auto teams over manual play; order left → right so the AI bursts on rhythm.
 - No stuck Burst cycle: always rotate on 20s in every B1, B2 and B3 (never leave a B slot with a single 40s or 60s unit).
-- A team must meet all 4 criteria: strongest with the current roster; has synergy; fits the content's mechanics, element and weapon type; no repeated unit in multi-team modes (Special Arena, Solo Raid, Lost Sector).
+- A team must meet all 4 criteria: strongest with the current roster; has synergy; fits the content's mechanics, element and weapon type; no repeated unit in multi-team modes (Special Arena, Lost Sector).
 
 ### 0.2. Answering & sources
 
@@ -50,14 +50,6 @@
 - Team 1: Jackal – Blanc – Vesti: Tactical Upgrade – Centi – Privaty
 - Team 2: Moran – Trina – Snow White: Heavy Arms – Privaty: Unkind Maid – Rumani
 - Team 3: Noise – Bready: Santa Stollen – Laplace: Ultimate Hero – Red Hood – Pepper
-
-### 1.6. Solo Raid (General 5-team draft — post-Nostalgia)
-
-- Team 1: Liter – Crown – Laplace: Ultimate Hero – Quiry: Blind Rudolph – Naga
-- Team 2: Dorothy – Dorothy: Goddess – Snow White: Heavy Arms – Privaty – Sin: Swift Bunny
-- Team 3: Volume – Grave – Helm – Red Hood – Diesel: Winter Sweets
-- Team 4: Alice – Rouge – Milk: Blooming Bunny – Blanc – Velvet
-- Team 5: D: Killer Wife – Mint – Maxwell – Modernia – Asuka
 
 ## 2. TREASURE
 
@@ -215,5 +207,6 @@ Order = upgrade priority (group order, then order inside the group). The skill n
 ### Synchro summary (67 SSR)
 
 - 5 base slots (3★ MLB): Liter · Maxwell · Centi · Yan · Drake
-- 33 active (in teams 1.1–1.6): Crown · Vesti: Tactical Upgrade · Snow White: Heavy Arms · Dorothy: Goddess · Laplace: Ultimate Hero · Modernia · Naga · Red Hood · Milk: Blooming Bunny · Quiry: Blind Rudolph · Diesel: Winter Sweets · Sin: Swift Bunny · Asuka · Privaty: Unkind Maid · Helm · D: Killer Wife · Brid: Silent Track · Privaty · Volume · Mint · Bready: Santa Stollen · Alice · Dorothy · Noise · Jackal · Moran · Trina · Rumani · Blanc · Pepper · Rouge · Grave · Velvet
+- 29 active (in teams 1.1–1.5): Dorothy: Goddess · Vesti: Tactical Upgrade · Snow White: Heavy Arms · Red Hood · Crown · Milk: Blooming Bunny · Naga · Laplace: Ultimate Hero · Quiry: Blind Rudolph · Modernia · Asuka · Dorothy · Privaty · Privaty: Unkind Maid · Jackal · Blanc · Moran · Trina · Rumani · Noise · Bready: Santa Stollen · Pepper · D: Killer Wife · Brid: Silent Track · Diesel: Winter Sweets · Sin: Swift Bunny · Alice · Rouge · Velvet
+- 4 kept in Synchro, not in current teams: Helm · Volume · Mint · Grave
 - 29 out: the "Remove from Synchro" list above
