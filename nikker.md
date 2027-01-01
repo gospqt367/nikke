@@ -110,10 +110,10 @@
 
 ## 4. WISHLIST
 
-- Pilgrim / Over-Spec: Anis: Star, Marian: Queen, Scarlet: Goddeath, Rapi: Red Hood, Siren
 - Elysion: Mast: Romantic Maid, Anchor: Innocent Maid, Eunhwa: Tactical Upgrade, Helm, Soline: Frost Ticket
 - Missilis: Flora, Ein, Maxwell: Ordinary Mechanic, Guilty: Mighty Bunny, Quency: Escape Queen
 - Tetra: Biscuit, Prika, Ade: Agent Bunny, Moran, Ark Ranger Black
+- Pilgrim / Over-Spec: Anis: Star, Marian: Queen, Scarlet: Goddeath, Rapi: Red Hood, Siren
 
 - Bonus Recruit (100 Exchange Pts, cap 14 redemptions): `Liter`, `Naga`, `Alice`, `Tia`, `Helm`, `Moran`, `Mast: Romantic Maid` — prioritize `Mast: Romantic Maid` first (unlocks B2 duo), or `Helm` if 1 copy away from 2★ Treasure.
 
