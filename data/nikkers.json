@@ -636,8 +636,8 @@
   "burst": "III",
   "cls": "Attacker",
   "stars": 0,
-  "doll": "None",
-  "dollLv": 0
+  "doll": "R",
+  "dollLv": 15
  },
  {
   "name": "Dorothy: Goddess",
@@ -646,8 +646,8 @@
   "burst": "II",
   "cls": "Supporter",
   "stars": 0,
-  "doll": "None",
-  "dollLv": 0
+  "doll": "R",
+  "dollLv": 15
  },
  {
   "name": "Grave",

@@ -239,7 +239,6 @@ function renderCubeGrid(cubes) {
       <div class="cube-head"><span class="pri-name">${escHTML(c.name)}</span>
         <span class="pri-tag ${free ? "warn" : ""}">${c.level ? `Lv.${c.level} · ` : ""}${c.members.length}/${c.slots}</span></div>
       <div class="cube-members">${members}${empty}</div>
-      ${c.note ? `<div class="pri-why">${escHTML(c.note)}</div>` : ""}
     </div>`;
   }).join("") + `</div>`;
 }
@@ -276,8 +275,30 @@ function renderTreasures(list) {
   return `<div class="tbl-scroll"><table class="tbl"><thead><tr><th>#</th><th>Nikker</th><th>Equipped</th><th>Goal</th><th>Status</th></tr></thead><tbody>${tr}</tbody></table></div>`;
 }
 
+let currentDollWeapon = null;
+let currentSkillGroup = 0;
+
+function tabBar(labels, active, fn) {
+  return `<div class="filter-bar sub-tabs">${labels.map((l, i) =>
+    `<button class="chip ${i === active ? "active" : ""}" onclick="${fn}(${i})">${escHTML(l)}</button>`).join("")}</div>`;
+}
+
+function pickDollWeapon(i) {
+  currentDollWeapon = state.priorities.dolls[i].weapon;
+  renderPriorities();
+}
+
+function pickSkillGroup(i) {
+  currentSkillGroup = i;
+  renderSkills();
+}
+
 function renderDolls(groups) {
-  const tr = groups.map(g => `<tr class="grp"><td colspan="4">${escHTML(g.weapon)}</td></tr>` + g.items.map(it => {
+  let idx = groups.findIndex(g => g.weapon === currentDollWeapon);
+  if (idx < 0) idx = 0;
+  const bar = tabBar(groups.map(g => g.weapon), idx, "pickDollWeapon");
+  groups = [groups[idx]];
+  const tr = groups.map(g => g.items.map(it => {
     const u = findUnit(it.name);
     const met = dollMet(u, it.doll, it.lv);
     return `<tr class="${met ? "done" : ""}">
@@ -287,7 +308,7 @@ function renderDolls(groups) {
       <td><span class="pri-tag ${met ? "ok" : ""}">${met ? "Done" : "To do"}</span></td>
     </tr>`;
   }).join("")).join("");
-  return `<div class="tbl-scroll"><table class="tbl"><thead><tr><th>Nikker</th><th>Equipped</th><th>Goal</th><th>Status</th></tr></thead><tbody>${tr}</tbody></table></div>`;
+  return bar + `<div class="tbl-scroll"><table class="tbl"><thead><tr><th>Nikker</th><th>Equipped</th><th>Goal</th><th>Status</th></tr></thead><tbody>${tr}</tbody></table></div>`;
 }
 
 function renderPriorities() {
@@ -302,8 +323,8 @@ function renderPriorities() {
 
   wrap.innerHTML =
     group("Treasures", pr.treasure?.length ? renderTreasures(pr.treasure) : "") +
-    group("Dolls", pr.dolls?.length ? renderDolls(pr.dolls) : "") +
-    group("Cubes", renderCubes());
+    group("Dolls", pr.dolls?.length ? renderDolls(pr.dolls) : "");
+  document.getElementById("cubesContainer").innerHTML = renderCubes() || empty;
 }
 
 // Skills tab: recommended upgrade paths from data/skills.json (group order, then item order = priority).
@@ -327,29 +348,32 @@ function pathCell(side) {
 function renderSkills() {
   const wrap = document.getElementById("skillsContainer");
   const groups = state.skills?.groups || [];
+  if (!groups.length) { wrap.innerHTML = ""; return; }
+  if (currentSkillGroup >= groups.length) currentSkillGroup = 0;
+  // Ranks run across all non-compact groups, so a tab keeps the same #numbers as the full list.
   let rank = 0;
-  wrap.innerHTML = groups.map(g => {
-    let body;
-    if (g.compact) {
-      body = `<div class="skill-chips">${g.items.map(it => `
-        <div class="skill-chip" title="${escHTML(it.note || "")}">${avatarHTML(it.name, (findUnit(it.name) || {}).el)}
-          <div><div class="pri-name">${escHTML(it.name)}</div>${it.note ? `<div class="pri-sub">${escHTML(it.note)}</div>` : ""}</div></div>`).join("")}</div>`;
-    } else {
-      const rows = g.items.map(it => `<tr>
-        <td class="num">#${++rank}</td>
-        <td>${unitCell(it.name)}</td>
-        <td class="path">${pathCell(it.pve)}</td>
-        <td class="path">${pathCell(it.pvp)}</td>
-        <td class="pri-sub">${escHTML(it.note || "")}</td>
-      </tr>`).join("");
-      body = `<div class="tbl-scroll"><table class="tbl"><thead><tr><th>#</th><th>Nikker</th><th>PvE (budget → max)</th><th>PvP (budget → max)</th><th>Note</th></tr></thead><tbody>${rows}</tbody></table></div>`;
-    }
-    return `<div class="wl-group">
-      <div class="wl-title"><span>${escHTML(g.title)}</span></div>
+  const start = groups.map(g => { const s = rank; if (!g.compact) rank += g.items.length; return s; });
+  const g = groups[currentSkillGroup];
+  let body;
+  if (g.compact) {
+    body = `<div class="skill-chips">${g.items.map(it => `
+      <div class="skill-chip" title="${escHTML(it.note || "")}">${avatarHTML(it.name, (findUnit(it.name) || {}).el)}
+        <div><div class="pri-name">${escHTML(it.name)}</div>${it.note ? `<div class="pri-sub">${escHTML(it.note)}</div>` : ""}</div></div>`).join("")}</div>`;
+  } else {
+    const rows = g.items.map((it, i) => `<tr>
+      <td class="num">#${start[currentSkillGroup] + i + 1}</td>
+      <td>${unitCell(it.name)}</td>
+      <td class="path">${pathCell(it.pve)}</td>
+      <td class="path">${pathCell(it.pvp)}</td>
+      <td class="pri-sub">${escHTML(it.note || "")}</td>
+    </tr>`).join("");
+    body = `<div class="tbl-scroll"><table class="tbl"><thead><tr><th>#</th><th>Nikker</th><th>PvE (budget → max)</th><th>PvP (budget → max)</th><th>Note</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+  }
+  wrap.innerHTML = tabBar(groups.map(x => x.title), currentSkillGroup, "pickSkillGroup") +
+    `<div class="wl-group">
       ${g.note ? `<div class="pri-sub" style="margin-bottom:8px">${escHTML(g.note)}</div>` : ""}
       ${body}
     </div>`;
-  }).join("");
 }
 
 function renderAll() {

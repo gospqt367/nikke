@@ -257,3 +257,7 @@ button { cursor: pointer; }
 
 .cube-mode { margin: 14px 0 8px; font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .cube-mode:first-child { margin-top: 0; }
+
+/* Horizontal sub-tabs (Dolls by weapon, Skills by group) */
+.sub-tabs { margin-bottom: 12px; }
+@media (max-width: 720px) { .sub-tabs { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; } .sub-tabs .chip { flex: 0 0 auto; white-space: nowrap; } }
