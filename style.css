@@ -254,3 +254,6 @@ button { cursor: pointer; }
 .path-tr { margin-top: 4px; }
 .skill-chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; }
 .skill-chip { display: flex; align-items: center; gap: 8px; padding: 6px 8px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg-elev); }
+
+.cube-mode { margin: 14px 0 8px; font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.cube-mode:first-child { margin-top: 0; }

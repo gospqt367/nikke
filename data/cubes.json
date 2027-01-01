@@ -8,7 +8,8 @@
    "Laplace: Ultimate Hero",
    "Milk: Blooming Bunny"
   ],
-  "note": "Waiting for a cube: Velvet · Grave · Privaty: Unkind Maid · Mint · Bready: Santa Stollen · Rouge",
+  "note": "Upgrading to Lv.7. Pending: Diesel: Winter Sweets (Resilience) · Privaty (Resilience) · Privaty: Unkind Maid (Bastion) · Velvet (Adjutant) · Rouge (Wingman)",
+  "mode": "PvE",
   "level": 6
  },
  {
@@ -20,6 +21,7 @@
    "Modernia"
   ],
   "note": "",
+  "mode": "PvE",
   "level": 4
  },
  {
@@ -29,7 +31,8 @@
    "Liter",
    "Naga"
   ],
-  "note": ""
+  "note": "",
+  "mode": "PvE"
  },
  {
   "name": "Onslaught",
@@ -38,7 +41,8 @@
    "Alice",
    "Maxwell"
   ],
-  "note": ""
+  "note": "",
+  "mode": "PvE"
  },
  {
   "name": "Adjutant",
@@ -48,6 +52,7 @@
    "Red Hood"
   ],
   "note": "",
+  "mode": "PvE",
   "level": 3
  },
  {
@@ -57,6 +62,73 @@
    "Sin: Swift Bunny"
   ],
   "note": "",
+  "mode": "PvE",
+  "level": 1
+ },
+ {
+  "name": "Resilience",
+  "slots": 4,
+  "members": [
+   "Snow White: Heavy Arms",
+   "Laplace: Ultimate Hero",
+   "Privaty",
+   "Red Hood"
+  ],
+  "note": "",
+  "mode": "Arena",
+  "level": 6
+ },
+ {
+  "name": "Bastion",
+  "slots": 3,
+  "members": [
+   "Privaty: Unkind Maid",
+   "Blanc",
+   "Moran"
+  ],
+  "note": "",
+  "mode": "Arena",
+  "level": 4
+ },
+ {
+  "name": "Adjutant",
+  "slots": 2,
+  "members": [
+   "Vesti: Tactical Upgrade",
+   "Centi"
+  ],
+  "note": "",
+  "mode": "Arena",
+  "level": 3
+ },
+ {
+  "name": "Onslaught",
+  "slots": 2,
+  "members": [
+   "Jackal",
+   "Noise"
+  ],
+  "note": "",
+  "mode": "Arena"
+ },
+ {
+  "name": "Assault",
+  "slots": 2,
+  "members": [
+   "Brid: Silent Track",
+   "Pepper"
+  ],
+  "note": "",
+  "mode": "Arena"
+ },
+ {
+  "name": "Wingman",
+  "slots": 1,
+  "members": [
+   "Rumani"
+  ],
+  "note": "No cube yet: Trina (15th slot — waiting for Wingman Lv.2).",
+  "mode": "Arena",
   "level": 1
  }
 ]

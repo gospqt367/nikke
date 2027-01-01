@@ -99,6 +99,16 @@
    "title": "2. Main #2 & Treasure",
    "items": [
     {
+     "name": "Brid: Silent Track",
+     "pve": {
+      "base": "4/4/4 → 7/7/7 (→ 10/10/10)"
+     },
+     "pvp": {
+      "base": "4/4/4 → 7/4/7 → 10/7/10 (→ 10/10/10)"
+     },
+     "note": "PvE priority; S1/S2 for Fire bosses, Burst buffs ATK for Diesel: Winter Sweets."
+    },
+    {
      "name": "Modernia",
      "pve": {
       "base": "4/4/4 → 7/7/4 → 10/10/4"
@@ -151,28 +161,6 @@
      "note": "Priority for both. At 2★ open the Treasure (Flex Buffer, SS); take S1 and S2 to 10 right away."
     },
     {
-     "name": "Helm",
-     "pve": {
-      "base": "1/1/4 → 4/4/4 → 4/4/7 (→ 7/7/7)",
-      "treasure": "4/4/4 → 7/7/7 → 7/10/10 (→ 10/10/10)"
-     },
-     "pvp": {
-      "base": "1/1/4",
-      "treasure": "4/4/4 → 7/7/7 → 10/7/7 (→ 10/10/10)"
-     },
-     "note": "PvE priority. Treasure makes her Healer/Buffer/Pin in PvE and PvP (PvP: S1 = 10 first)."
-    },
-    {
-     "name": "Brid: Silent Track",
-     "pve": {
-      "base": "4/4/4 → 7/7/7 (→ 10/10/10)"
-     },
-     "pvp": {
-      "base": "4/4/4 → 7/4/7 → 10/7/10 (→ 10/10/10)"
-     },
-     "note": "PvE priority; S1/S2 for Fire bosses, Burst buffs ATK for Diesel: Winter Sweets."
-    },
-    {
      "name": "Privaty: Unkind Maid",
      "pve": {
       "base": "1/1/4 → 4/4/4 → 7/7/4 (→ 10/10/7)"
@@ -188,16 +176,6 @@
    "title": "3. Raid & Tower",
    "items": [
     {
-     "name": "Grave",
-     "pve": {
-      "base": "4/4/7 → 4/4/10"
-     },
-     "pvp": {
-      "base": "4/4/4 → 4/4/7 → 4/4/10"
-     },
-     "note": "Burst >> S1 > S2."
-    },
-    {
      "name": "Velvet",
      "pve": {
       "base": "1/10/1"
@@ -206,26 +184,6 @@
       "base": "1/5/1 → 1/10/1"
      },
      "note": "Support off-burst: S2 only. Tetra Tower."
-    },
-    {
-     "name": "Mint",
-     "pve": {
-      "base": "4/4/4 → 7/4/7 → 10/7/10 (→ 10/10/10)"
-     },
-     "pvp": {
-      "base": "4/4/4 → 4/1/4 → 7/1/7 (→ 10/4/10)"
-     },
-     "note": "Tetra Tower buffer."
-    },
-    {
-     "name": "Bready: Santa Stollen",
-     "pve": {
-      "base": "4/4/4 → 7/7/7 → 7/10/7 (→ 10/10/7)"
-     },
-     "pvp": {
-      "base": "1/1/1 → 4/4/4 (→ 7/7/7)"
-     },
-     "note": "PvE priority; S2 to 10 first, S1 and Burst stop at 7."
     },
     {
      "name": "Asuka",
@@ -296,16 +254,6 @@
       "base": "4/1/4 → 7/4/4 (→ 10/4/4)"
      },
      "note": "PvE priority; S1 to 10 to buff Alice."
-    },
-    {
-     "name": "Volume",
-     "pve": {
-      "base": "1/1/1 → 1/1/4 → 1/4/4 (→ 1/7/7)"
-     },
-     "pvp": {
-      "base": "1/1/1"
-     },
-     "note": "PvE priority; scales low, stopping at 1/4/4 is enough."
     }
    ]
   },
@@ -416,6 +364,10 @@
      "note": ""
     },
     {
+     "name": "Bready: Santa Stollen",
+     "note": ""
+    },
+    {
      "name": "Brid",
      "note": ""
     },
@@ -460,11 +412,19 @@
      "note": "Has a Treasure, not needed."
     },
     {
+     "name": "Grave",
+     "note": ""
+    },
+    {
      "name": "Guillotine",
      "note": ""
     },
     {
      "name": "Guilty",
+     "note": ""
+    },
+    {
+     "name": "Helm",
      "note": ""
     },
     {
@@ -481,6 +441,10 @@
     },
     {
      "name": "Mary",
+     "note": ""
+    },
+    {
+     "name": "Mint",
      "note": ""
     },
     {
@@ -509,6 +473,10 @@
     },
     {
      "name": "Sugar",
+     "note": ""
+    },
+    {
+     "name": "Volume",
      "note": ""
     },
     {

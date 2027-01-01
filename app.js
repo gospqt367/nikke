@@ -222,6 +222,11 @@ const escHTML = x => String(x ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<
 function renderCubes() {
   const cubes = state.cubes || [];
   if (!cubes.length) return "";
+  const modes = [...new Set(cubes.map(c => c.mode || "PvE"))];
+  return modes.map(mode => (modes.length > 1 ? `<div class="cube-mode">${escHTML(mode)}</div>` : "") + renderCubeGrid(cubes.filter(c => (c.mode || "PvE") === mode))).join("");
+}
+
+function renderCubeGrid(cubes) {
   return `<div class="cube-grid">` + cubes.map(c => {
     const free = Math.max(0, c.slots - c.members.length);
     const members = c.members.map(name => {

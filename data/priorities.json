@@ -7,13 +7,13 @@
    "lv": 15
   },
   {
-   "name": "Helm",
+   "name": "Moran",
    "stars": 2,
    "doll": "SR",
    "lv": 15
   },
   {
-   "name": "Moran",
+   "name": "Helm",
    "stars": 2,
    "doll": "SR",
    "lv": 15
@@ -30,25 +30,19 @@
    "weapon": "RL",
    "items": [
     {
-     "name": "Laplace: Ultimate Hero",
+     "name": "Vesti: Tactical Upgrade",
      "doll": "SR",
      "lv": 15,
      "note": ""
     },
     {
-     "name": "Vesti: Tactical Upgrade",
-     "doll": "SR",
-     "lv": 15,
-     "note": "SR0 first"
-    },
-    {
-     "name": "Diesel: Winter Sweets",
+     "name": "Laplace: Ultimate Hero",
      "doll": "SR",
      "lv": 5,
      "note": ""
     },
     {
-     "name": "Mint",
+     "name": "Diesel: Winter Sweets",
      "doll": "SR",
      "lv": 5,
      "note": ""
@@ -83,7 +77,7 @@
    "weapon": "SR",
    "items": [
     {
-     "name": "Milk: Blooming Bunny",
+     "name": "Snow White: Heavy Arms",
      "doll": "SR",
      "lv": 15,
      "note": ""
@@ -95,34 +89,28 @@
      "note": ""
     },
     {
-     "name": "Snow White: Heavy Arms",
+     "name": "Milk: Blooming Bunny",
      "doll": "SR",
      "lv": 15,
-     "note": "SR0 first"
+     "note": ""
     },
     {
      "name": "Sin: Swift Bunny",
      "doll": "SR",
      "lv": 15,
-     "note": "SR5 first"
-    },
-    {
-     "name": "Bready: Santa Stollen",
-     "doll": "SR",
-     "lv": 5,
      "note": ""
     },
     {
      "name": "Rouge",
      "doll": "SR",
      "lv": 5,
-     "note": "SR0 first"
+     "note": ""
     },
     {
      "name": "Velvet",
      "doll": "SR",
      "lv": 5,
-     "note": "SR0 first"
+     "note": ""
     },
     {
      "name": "Maxwell",
@@ -144,8 +132,8 @@
     {
      "name": "Quiry: Blind Rudolph",
      "doll": "SR",
-     "lv": 15,
-     "note": "SR5 first"
+     "lv": 5,
+     "note": ""
     },
     {
      "name": "Modernia",
@@ -175,12 +163,6 @@
      "doll": "SR",
      "lv": 5,
      "note": ""
-    },
-    {
-     "name": "Grave",
-     "doll": "SR",
-     "lv": 5,
-     "note": "SR0 first"
     }
    ]
   },
@@ -188,19 +170,13 @@
    "weapon": "SG",
    "items": [
     {
-     "name": "Naga",
-     "doll": "SR",
-     "lv": 5,
-     "note": ""
-    },
-    {
      "name": "Brid: Silent Track",
      "doll": "SR",
-     "lv": 5,
+     "lv": 15,
      "note": ""
     },
     {
-     "name": "Privaty: Unkind Maid",
+     "name": "Naga",
      "doll": "SR",
      "lv": 5,
      "note": ""
@@ -209,7 +185,7 @@
      "name": "Pepper",
      "doll": "SR",
      "lv": 5,
-     "note": "SR0 first"
+     "note": ""
     }
    ]
   },
@@ -217,16 +193,16 @@
    "weapon": "SMG",
    "items": [
     {
-     "name": "Liter",
-     "doll": "SR",
-     "lv": 5,
-     "note": ""
-    },
-    {
      "name": "Dorothy: Goddess",
      "doll": "SR",
      "lv": 15,
-     "note": "SR0 first"
+     "note": ""
+    },
+    {
+     "name": "Liter",
+     "doll": "R",
+     "lv": 15,
+     "note": ""
     }
    ]
   }
